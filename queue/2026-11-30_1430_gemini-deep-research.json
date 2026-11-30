@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-11-30/1430_gemini-deep-research.mp4",
+ "caption": "🔬 Google DeepMind kod agentlarini tadqiqotchiga aylantirdi\n\nGoogle DeepMind xodimi Filipp Shmid Gemini 4 Neon uchun eksperimental Deep Research skillini e'lon qildi. Bu bor-yo'g'i 16 qatorlik yo'riqnoma.\n\nQanday ishlaydi:\n• keng mavzu 3–5 ta alohida yo'nalishga bo'linadi;\n• bir nechta subagent parallel qidiradi, har biri 8–12 qadam bilan cheklangan;\n• qidiruv parchalari emas, birlamchi manbalar — rasmiy hujjatlar va PDF'lar o'qiladi;\n• yakuniy hisobotda havolalar va manbalar orasidagi qarama-qarshiliklar ko'rsatiladi.\n\nYuzlab ko'r testlarda skill bilan olingan natijalar 90% dan ortiq holatda afzal ko'rilgan.\n\n💡 Maslahat: o'rnatish uchun bitta buyruq yetarli —\nnpx skills add google-gemini/demolab --skill deep-research\nAntigravity, Claude Code, Codex va Cursor'da ishlaydi. Litsenziya: Apache 2.0.\n\n🔗 GitHub: https://github.com/google-gemini/demolab\n\n#AI #Gemini #Agentlar"
+}

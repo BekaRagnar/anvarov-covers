@@ -1,0 +1,13 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "slideshow",
+ "media": [
+  "2026-11-30/1400_n8n-telegram-bot/01.png",
+  "2026-11-30/1400_n8n-telegram-bot/02.png",
+  "2026-11-30/1400_n8n-telegram-bot/03.png",
+  "2026-11-30/1400_n8n-telegram-bot/04.png",
+  "2026-11-30/1400_n8n-telegram-bot/05.png",
+  "2026-11-30/1400_n8n-telegram-bot/06.png"
+ ],
+ "caption": "🤖 n8n + AI: kod yozmasdan aqlli Telegram bot\n\nO'z AI-botingizni yarating: foydalanuvchi savol yozadi — bot AI yordamida javob qaytaradi. Hammasi n8n'da 3 ta blok bilan yig'iladi: Telegram Trigger → AI Agent → Telegram.\n\nQadamlar slaydlarda: BotFather'dan token olish, triggerni ulash, AI Agent'ga ko'rsatma (promt) yozish va javobni yuborish.\n\n💡 Maslahat: avval botni faqat o'zingiz uchun ishga tushiring — Telegram Trigger'dagi \"Restrict to User IDs\" opsiyasiga ID'ingizni yozing. Shunda begonalar AI limitingizni sarflay olmaydi.\n\n🔗 n8n: https://n8n.io\n🔗 Telegram ulash qo'llanmasi: https://docs.n8n.io/integrations/builtin/credentials/telegram\n\n👉 Slaydlarni varaqlang\n\n#AI #n8n #Avtomatlashtirish"
+}

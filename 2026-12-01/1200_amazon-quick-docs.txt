@@ -1,0 +1,15 @@
+📄 Amazon AI agentlar bilan birga ishlaydigan ofis ilovalarini taqdim etdi
+
+Amazon AWS Quick ish maydoni uchun uchta ilovani e'lon qildi: Quick Docs (hujjatlar), Quick Sheets (jadvallar) va Quick Slides (taqdimotlar). Ularda xodimlar va AI agentlar bitta faylda birga ishlaydi.
+
+Nimalar qila oladi:
+• agentlar ma'lumotlarni yangilaydi, tahrir kiritadi, izoh qoldiradi va izohlarga javob beradi;
+• har bir agentning o'z kursori bor — u hujjatning qaysi qismida ishlayotgani ko'rinib turadi;
+• agent pochta, yozishmalar va korporativ bazalardagi o'zgarishlarni kuzatib, tahrir taklif qiladi: masalan, yangi bitimdan keyin moliyaviy prognozni yangilashni — manbasi bilan;
+• takliflar manbaga bog'langan, yakuniy qarorni inson qabul qiladi.
+
+Quick Docs dekabrda, Quick Sheets va Quick Slides 2027-yil yanvarida preview sifatida chiqadi. AWS Quick'ning Plus va Professional tariflari foydalanuvchi uchun oyiga $20.
+
+🔗 AWS e'loni: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work
+
+#AI #AWS #AIagentlar

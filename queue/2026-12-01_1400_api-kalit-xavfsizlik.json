@@ -1,0 +1,14 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "slideshow",
+ "media": [
+  "2026-12-01/1400_api-kalit-xavfsizlik/01.png",
+  "2026-12-01/1400_api-kalit-xavfsizlik/02.png",
+  "2026-12-01/1400_api-kalit-xavfsizlik/03.png",
+  "2026-12-01/1400_api-kalit-xavfsizlik/04.png",
+  "2026-12-01/1400_api-kalit-xavfsizlik/05.png",
+  "2026-12-01/1400_api-kalit-xavfsizlik/06.png",
+  "2026-12-01/1400_api-kalit-xavfsizlik/07.png"
+ ],
+ "caption": "🔐 API kalitlarni xavfsiz saqlash: 5 qoida\n\nAI bilan ishlaydiganlar uchun API kalit — bu pul. Noyabr oyida Apiiro tadqiqotchilari GitHub'dagi ochiq repolarda 1 122 ta Claude Code sozlama faylida haqiqiy, ishlaydigan kalit va parollarni topdi (TechTimes). Truffle Security ma'lumotiga ko'ra, ular o'tgan yil xabar bergan kalitlarning 81% olti oydan keyin ham ishlab turgan.\n\nSlaydlarda — kalitni kodda emas, .env'da saqlash, .gitignore, GitHub push protection, xarajat limiti va sizib chiqsa nima qilish kerakligi. Oxirida tayyor promt bor.\n\n💡 Maslahat: kalit sizib chiqqan bo'lsa, faylni o'chirish yetmaydi — Git tarixida qoladi. Darhol bekor qilib, yangisini yarating.\n\n🔗 GitHub push protection: https://docs.github.com/en/code-security/concepts/secret-security/about-push-protection\n\n👉 Slaydlarni varaqlang\n#AI #Kiberxavfsizlik #Qollanma"
+}

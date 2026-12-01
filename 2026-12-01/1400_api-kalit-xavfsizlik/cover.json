@@ -1,0 +1,21 @@
+{
+  "tag": "Qo'llanma",
+  "title": "API kalitlarni xavfsiz saqlash: 5 qoida",
+  "accent": "#A855F7",
+  "date": "01.12.2026",
+  "scene": {"type": "settings", "app": "Loyiha sozlamalari", "items": [
+    {"label": "Kalit .env faylida", "hint": "kodda emas", "value": true},
+    {"label": ".env .gitignore'da", "hint": "GitHub'ga chiqmaydi", "value": true},
+    {"label": "Push protection", "hint": "sirli push bloklanadi", "value": true},
+    {"label": "Xarajat limiti", "hint": "oyiga", "value": "$20"},
+    {"label": "Kalitni kodga yozish", "hint": "xavfli", "value": false}
+  ]},
+  "slides": [
+    {"title": "1-qoida: kalit kodda emas", "text": "API kalitni hech qachon kod yoki promt ichiga yozmang. Uni muhit o'zgaruvchisida saqlang.", "bullets": ["Kalitni .env fayliga yozing", "Kod uni o'zgaruvchidan o'qiydi", "Chatga va skrinshotga kalit qo'ymang"]},
+    {"title": "2-qoida: .gitignore", "text": "Maxfiy fayllar GitHub'ga umuman chiqmasligi kerak.", "bullets": [".env faylini .gitignore'ga qo'shing", "AI agent sozlama fayllarini ham", "Masalan: .claude/settings.local.json", "Push'dan oldin git status'ni ko'ring"]},
+    {"title": "3-qoida: avtomatik tekshiruv", "text": "GitHub'da push protection kalitli push'ni oldindan to'xtatadi.", "bullets": ["Shaxsiy akkauntda yoqing", "Repo sozlamalarida secret scanning", "Ogohlantirishni e'tiborsiz qoldirmang"]},
+    {"title": "4-qoida: kam ruxsat, limit", "text": "Kalit o'g'irlansa ham zarar kichik bo'lsin.", "bullets": ["Har loyihaga alohida kalit", "Faqat kerakli ruxsatlar", "Oylik xarajat limitini qo'ying", "Eski kalitlarni o'chiring"]},
+    {"title": "5-qoida: sizdimi - bekor qiling", "text": "Faylni o'chirish yetmaydi: kalit Git tarixida qoladi. Darhol bekor qilib, yangisini yarating.", "bullets": ["Kalitni panelda revoke qiling", "Yangi kalit yarating", "Hisobdagi xarajatni tekshiring"]},
+    {"title": "Bonus: AI bilan tekshiring", "text": "Loyihangizni AI yordamchiga tekshirtiring. Postni saqlab qo'ying.", "prompt": "Loyihadagi fayllarni tekshir: API kalit, parol yoki token ochiq yozilgan joylarni top. Ularni .env ga ko'chirish rejasini ber. Kalitlarning o'zini javobda takrorlama."}
+  ]
+}

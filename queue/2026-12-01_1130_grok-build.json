@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "animation",
+ "media": "2026-12-01/1130_grok-build.mp4",
+ "caption": "🛠 Cursor endi Grok Build: mashhur kod muharriri nomini o'zgartirdi\n\nAI bilan kod yozish uchun eng mashhur vositalardan biri Cursor 30-noyabrdan Grok Build deb ataladi. Avgustda Cursor'ni sotib olgan SpaceX uni o'zining Grok Build terminal vositasi bilan birlashtirdi.\n\n• Agents Window qayta yozildi: tezroq yuklanadi, kamroq xotira oladi va kompaniya ma'lumotiga ko'ra 3 barobar tezroq javob beradi\n• Loyihalarda jamoa bo'lib ishlash, yaratilganni havola orqali ulashish, Agents SDK\n• Terminal versiyasida Anthropic, Google va ochiq modellar, yuzlab parallel agentlar\n• /import-claude buyrug'i Claude Code sozlamalarini ko'chiradi\n\n💡 Maslahat: 7-dekabrdan Slack, GitHub va Jira'da @cursor o'rniga @build deb yozing. IDE va eski sessiyalar avvalgidek ishlaydi.\n\n🔗 Rasmiy e'lon: https://forum.cursor.com/t/cursor-is-now-grok-build/179623\n\n#AI #Dasturlash #GrokBuild"
+}

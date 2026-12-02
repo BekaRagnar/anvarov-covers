@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "animation",
+ "media": "2026-12-02/1130_amazon-ergo.mp4",
+ "caption": "🚀 Amazon ochiq kod modeli Ergo'ni chiqardi\n\nAmazon re:Invent'da Ergo'ni taqdim etdi — dasturlash va uzoq ishlaydigan AI agentlar uchun ochiq vaznli model. Uni yuklab olib, o'z serveringizda ishlatish, sozlash va tijoratda qo'llash mumkin.\n\n• 1,1 trln parametr (har tokenda 55 mlrd faol), 1 mln tokenli kontekst\n• Amazon Bedrock'da: 1 mln token uchun $1 kirish / $3 chiqish\n• Claude Code, Codex va OpenCode bilan ishlaydi (kompaniya ma'lumotiga ko'ra)\n• DeepSWE testida 74,2% — ammo Kimi K3.1 Pro (77,9%) hali oldinda\n\n💬 Nega muhim: kuchli kod modellari endi faqat yopiq API'da emas. Kompaniyalar kodni tashqariga chiqarmasdan o'z agentini yurita oladi. Lekin model fayllari ~626 GB — oddiy kompyuterga sig'maydi.\n\n🔗 Hugging Face: https://huggingface.co/Amazon-FMR/Ergo\n\n#AI #Amazon #Dasturlash"
+}

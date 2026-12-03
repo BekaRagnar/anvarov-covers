@@ -5,3 +5,4 @@
 - 2026-11-30 · Introducing Nod: An Open-Source Personal AI Agent from n8n · n8n · короткое демо (длительность не проверена) · https://www.youtube.com/watch?v=cjEK7V9GucQ · пост: https://t.me/anvarov_si/106
 - 2026-12-01 · Enable push protection for #github #secret #scanning · Mickey Gousset · короткое (длительность не проверена) · https://www.youtube.com/watch?v=-QaVejWhOUQ · пост: https://t.me/anvarov_si/114
 - 2026-12-02 · Debug web apps with browser use in Codex · OpenAI · ~1:30 · https://www.youtube.com/watch?v=bhgYFRZLyKI · пост: https://t.me/anvarov_si/121
+- 2026-12-03 · Pomelli Product Walkthrough | Google Labs · Google Labs · короткое демо (длительность не проверена) · https://www.youtube.com/watch?v=l2rquNXRUWQ · пост: https://t.me/anvarov_si/129

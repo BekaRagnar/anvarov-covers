@@ -104,7 +104,7 @@ def delete_message(chat_id, message_id):
                     "--form-string", f"message_id={message_id}"], capture_output=True, text=True)
 
 
-FOOTER = "📲 Obuna bo'ling: @anvarov_si"
+FOOTER = "@anvarov_si"
 
 
 def with_footer(job):

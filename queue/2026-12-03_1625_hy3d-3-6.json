@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-03/1625_hy3d-3-6.mp4",
+ "caption": "🧊 Tencent Hy3D 3.6: rasmdan 3D modelgacha\n\nTencent 3D generatsiya modelining yangi versiyasi — Hy3D 3.6'ni chiqardi. U oddiy rasmni (yoki 8 tagacha rakursni) batafsil 3D modelga aylantiradi.\n\nNima yangi:\n• poligonlar soni 1 mingdan 2 mln gacha sozlanadi (avval maksimum 1,5 mln edi);\n• PBR teksturalar 2K, 4K va 8K'da — metall, yog'och, mato va teri yaxshiroq ajratiladi;\n• teksturasiz \"toza\" geometriya va eksport: OBJ, GLB, FBX, STL, USDZ.\n\nTencent'ga ko'ra, yuzlab 3D rassomlar ishtirokidagi ko'r testlarda model raqobatchilardan ustun chiqqan, lekin natijalar e'lon qilinmagan.\n\n💡 Maslahat: STL bilan figurka va suvenirlarni 3D printerda chop etish mumkin, lekin chop etishdan oldin modelni Blender yoki Bambu Studio'da devor qalinligi va masshtab bo'yicha tekshiring. Aniq o'lchamli detallar uchun baribir CAD kerak.\n\nVeb-versiyada bepul sinab ko'rish mumkin, API'da teksturasiz model ~$0,50 dan.\n\n🔗 Sinab ko'rish: https://3d.hunyuan.tencent.com/\n\n#AI #3D #Tencent"
+}

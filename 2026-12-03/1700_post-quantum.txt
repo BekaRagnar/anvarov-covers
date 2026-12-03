@@ -1,15 +1,14 @@
-🔐 Texnologiya gigantlari birlashdi: internet kvantga chidamli shifrlashga o'tmoqda
+🔐 Gigantlar birlashdi: internet kvantga chidamli shifrlashga o'tmoqda
 
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI va Oracle 2-dekabr kuni qo'shma bayonot e'lon qildi. Ular AQSh hukumatining tashkilotlarni NIST'ning post-kvant kriptografiya (PQC) standartlariga imkon qadar tezroq o'tkazish haqidagi tavsiyasini qo'llab-quvvatladi.
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI va Oracle 2-dekabr kuni qo'shma bayonot e'lon qildi. Ular AQSh hukumatining NIST post-kvant kriptografiya (PQC) standartlariga tezroq o'tish haqidagi tavsiyasini qo'llab-quvvatladi.
 
 Gap nimada:
-• banklar, yozishmalar va serverlar hozirgi shifrlash algoritmlari bilan himoyalangan;
 • kvant kompyuterlar va AI'dagi yutuqlar bu himoyani kutilganidan tezroq yorib o'tishi mumkin;
 • asosiy xavf — "hozir yig'ib ol, keyin och": bugun o'g'irlangan shifrlangan ma'lumot yillar o'tib o'qilishi mumkin.
 
 Vahimaga asos yo'q — CISA keng ko'lamli tahdid hozircha yo'qligini ta'kidlagan. Lekin yangilanishni oxirgi daqiqaga qoldirish kech bo'ladi.
 
-💡 Maslahat: biznesingiz muhim data bilan ishlasa, NIST PQC standartlariga o'tish rejasini hozirdan tuzing. Oddiy foydalanuvchilarga ilova va qurilmalarni o'z vaqtida yangilash kifoya.
+💡 Maslahat: biznesingiz muhim data bilan ishlasa, NIST PQC standartlariga o'tish rejasini hozirdan tuzing. Oddiy foydalanuvchilarga qurilmalarni o'z vaqtida yangilash kifoya.
 
 🔗 NIST PQC: https://csrc.nist.gov/projects/post-quantum-cryptography
 

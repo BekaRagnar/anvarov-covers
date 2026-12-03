@@ -1,0 +1,15 @@
+🔐 Parol menejeri buzildi: pCloud Pass seyflari xakerlar qo'lida
+
+Shveytsariyaning pCloud kompaniyasi tasdiqladi: 27-noyabr kuni xakerlar pCloud Pass parol menejeriga kirib, foydalanuvchilar email manzillari va parol seyflarining shifrlangan nusxalariga yetib borgan.
+
+• kompaniya ma'lumotiga ko'ra, master-parollar zarar ko'rmagan — pCloud ularni saqlamaydi;
+• hujum bir necha soatda to'xtatilgan, barcha sessiyalar yopilgan;
+• qanday kirishgani hali oshkor qilinmagan.
+
+💡 Maslahat: pCloud Pass ishlatsangiz — master-parolni boshqa joyda ham qo'llagan bo'lsangiz, uni almashtiring, 2FA'ni qayta sozlang, email va bank parollarini yangilang. "pCloud" nomidan kelgan xatlarga ishonmang: kompaniya hech qachon master-parol so'ramaydi.
+
+🔗 pCloud Pass: https://pass.pcloud.com/
+
+#Kiberxavfsizlik #Parol #AI
+
+@anvarov_si

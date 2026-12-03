@@ -84,7 +84,7 @@ def layout(c):
     d.ellipse((pad, S - 62, pad + 20, S - 42), fill=acc + (255,))
     d.text((pad + 32, S - 69), "ANVAROV", font=ff, fill=(255, 255, 255, 255))
     fm = font("med", 24)
-    lab = "Sun'iy intellekt yangiliklari · @anvarov_si"
+    lab = "@anvarov_si"
     d.text((S - pad - d.textlength(lab, font=fm), S - 66), lab, font=fm, fill=(170, 175, 195, 255))
     return img, acc, (pad, top, ww, wh)
 

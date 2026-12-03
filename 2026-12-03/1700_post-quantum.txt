@@ -13,3 +13,5 @@ Vahimaga asos yo'q — CISA keng ko'lamli tahdid hozircha yo'qligini ta'kidlagan
 🔗 NIST PQC: https://csrc.nist.gov/projects/post-quantum-cryptography
 
 #Kiberxavfsizlik #PQC #AI
+
+📲 Obuna bo'ling: @anvarov_si

@@ -104,7 +104,21 @@ def delete_message(chat_id, message_id):
                     "--form-string", f"message_id={message_id}"], capture_output=True, text=True)
 
 
+FOOTER = "📲 Obuna bo'ling: @anvarov_si"
+
+
+def with_footer(job):
+    """Every post in @anvarov_si ends with the channel line (added if missing and it fits)."""
+    cap = (job.get("caption") or "").rstrip()
+    if job.get("chat_id", "@anvarov_si") != "@anvarov_si" or "@anvarov_si" in cap:
+        return job
+    new = (cap + "\n\n" + FOOTER) if cap else FOOTER
+    limit = 4096 if job.get("kind") == "slideshow" else 1024
+    return dict(job, caption=new) if len(new) <= limit else job
+
+
 def send(job):
+    job = with_footer(job)
     kind = job.get("kind", "animation")
     if kind == "slideshow":
         if not TOKEN:

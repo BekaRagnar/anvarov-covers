@@ -1,0 +1,18 @@
+🕵️ Flowsint: bepul OSINT vositasi GitHub'da ommalashdi
+
+Flowsint — kiberxavfsizlik tahlilchilari va tergovchilar uchun ochiq kodli vosita. Email, nik, telefon raqami, domen, IP yoki kripto-hamyon kiritasiz — u bog'liq ijtimoiy tarmoqlar, saytlar, ma'lumotlar sizib chiqishi va tranzaksiyalarni topib, hammasini interaktiv grafga joylaydi.
+
+• email: Gravatar, sizib chiqishlarda bormi, bog'liq domenlar;
+• nik: Maigret orqali turli platformalardagi akkauntlar;
+• domen va IP: DNS, WHOIS, subdomenlar, geolokatsiya;
+• hamyon: tranzaksiyalar tarixi.
+
+Hammasi sizning kompyuteringizda saqlanadi (Docker orqali o'rnatiladi). Litsenziya — Apache 2.0, GitHub'da ~10 ming yulduz.
+
+💡 Maslahat: avval o'zingizni tekshiring — email va raqamingiz qayerda "yonib" qolganini ko'ring. Loyiha qoidalari kuzatuv, ta'qib va doxxingni taqiqlaydi: boshqalarni faqat qonuniy asosda tekshiring.
+
+🔗 GitHub: https://github.com/reconurge/flowsint
+
+#OSINT #Kiberxavfsizlik
+
+@anvarov_si

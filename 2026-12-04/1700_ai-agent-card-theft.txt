@@ -1,0 +1,17 @@
+💳 Xakerlar AI agentlar yordamida 184 ming karta CVV kodini qo'lga kiritdi
+
+SOCRadar jinoyatchilarning ochiq serverini topdi: unda 737 mingdan ortiq Visa va Mastercard raqami, shundan 184 965 tasi CVV/CVC bilan.
+
+• banklar buzilmagan — to'lov shlyuzlari va protsessinglar nishonga olingan;
+• 17–25-noyabrda Strix AI agenti 26 ta tashkilotda 105 ta zaiflik topgan (3 tasi kritik), bitta nishon ~$3 turgan;
+• sabablar oddiy: standart kalitlar, zaif parollar, ochiq repozitoriylardagi maxfiy kalitlar, SQL injection.
+
+Ko'proq Ispaniya va Buyuk Britaniya banklari mijozlari zarar ko'rgan. Kartalardan foydalanilgani tasdiqlanmagan.
+
+💡 Maslahat: SMS-xabarnomani yoqing, onlayn to'lovlarga limit qo'ying, notanish to'lovni ko'rsangiz kartani darhol bloklang.
+
+🔗 The Register: https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012
+
+#Kiberxavfsizlik #AI
+
+@anvarov_si

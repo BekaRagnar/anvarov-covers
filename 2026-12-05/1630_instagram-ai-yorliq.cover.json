@@ -1,0 +1,12 @@
+{
+  "tag": "So'rovnoma",
+  "title": "Instagram: AI rasmga yorliq qo'yasizmi?",
+  "accent": "#0866FF",
+  "date": "05.12.2026",
+  "scene": {"type": "settings", "app": "Instagram — yangi post", "items": [
+    {"label": "Label as made with AI", "hint": "Realistik AI rasm uchun shart", "value": true},
+    {"label": "Yorliqsiz realistik AI", "hint": "Tavsiyalarga chiqmaydi", "value": false},
+    {"label": "Captured with a camera", "hint": "Kamerada olingan foto", "value": true},
+    {"label": "Multfilm va stilizatsiya", "hint": "Yorliq shart emas", "value": "Ixtiyoriy"}
+  ]}
+}

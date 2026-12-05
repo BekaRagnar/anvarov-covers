@@ -1,0 +1,76 @@
+{
+ "tag": "Qo'llanma",
+ "title": "Raqobatchilar tahlili AI bilan 15 daqiqada",
+ "accent": "#A855F7",
+ "date": "05.12.2026",
+ "scene": {
+  "type": "chat",
+  "app": "ChatGPT Deep research",
+  "items": [
+   {
+    "role": "user",
+    "text": "3 ta raqobatchimni narx, taklif va sharhlar bo'yicha solishtir"
+   },
+   {
+    "role": "ai",
+    "text": "Tadqiqot rejasi tayyor: saytlar, narxlar, sharhlar. Boshlaymanmi?"
+   },
+   {
+    "role": "user",
+    "text": "Ha, oxirida 3 ta imkoniyat ham yoz"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "title": "1-qadam: Raqobatchilarni tanlang",
+   "text": "Sizga eng yaqin 3–5 ta raqobatchini yozib chiqing.",
+   "bullets": [
+    "Nomi va sayti yoki sahifasi",
+    "Shahar yoki hudud",
+    "Qaysi mahsulot bo'yicha solishtirish"
+   ]
+  },
+  {
+   "title": "2-qadam: Deep research'ni yoqing",
+   "text": "ChatGPT'da Deep research rejimini tanlang.",
+   "bullets": [
+    "Promtga /Deepresearch yozing",
+    "Yoki + menyusidan Deep research",
+    "Kerak bo'lsa, o'z faylingizni yuklang"
+   ]
+  },
+  {
+   "title": "3-qadam: Tayyor promtni yuboring",
+   "text": "Qavs ichidagilarni o'zingizniki bilan almashtiring.",
+   "prompt": "Men [shahar]dagi [biznes turi] egasiman. Raqobatchilarim: [A], [B], [C]. Har biri bo'yicha jadval tuz: narxlar, asosiy taklif, ijtimoiy tarmoqlardagi faollik, sharhlardagi kuchli va zaif tomonlar. Oxirida men uchun 3 ta imkoniyat yoz va manbalarni ko'rsat."
+  },
+  {
+   "title": "4-qadam: Rejani tekshiring",
+   "text": "ChatGPT avval tadqiqot rejasini ko'rsatadi yoki aniqlashtiruvchi savol beradi.",
+   "bullets": [
+    "Keraksiz bandlarni olib tashlang",
+    "Muhim saytlarni qo'shing",
+    "Jarayonda yo'nalishni o'zgartirish mumkin"
+   ]
+  },
+  {
+   "title": "5-qadam: Natijani tekshiring",
+   "text": "Hisobotda manbalar havolasi bo'ladi. Muhim raqamlarni o'zingiz oching.",
+   "bullets": [
+    "Narxlarni saytdan solishtiring",
+    "Eskirgan ma'lumotni belgilang",
+    "3 ta imkoniyatdan birini sinab ko'ring"
+   ]
+  },
+  {
+   "title": "Saqlab qo'ying",
+   "text": "Tahlilni har oy takrorlang: bozor o'zgaradi, siz esa birinchi bo'lib bilasiz.",
+   "bullets": [
+    "Raqobatchilar ro'yxati",
+    "Tayyor promt",
+    "Manbalarni tekshirish"
+   ]
+  }
+ ]
+}

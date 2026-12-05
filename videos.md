@@ -7,3 +7,4 @@
 - 2026-12-02 · Debug web apps with browser use in Codex · OpenAI · ~1:30 · https://www.youtube.com/watch?v=bhgYFRZLyKI · пост: https://t.me/anvarov_si/121
 - 2026-12-03 · Pomelli Product Walkthrough | Google Labs · Google Labs · короткое демо (длительность не проверена) · https://www.youtube.com/watch?v=l2rquNXRUWQ · пост: https://t.me/anvarov_si/129
 - 2026-12-04 · How to Setup Official Meta Business AI Agent on WhatsApp (Step-by-Step Tutorial) · Software Master Official · 1:26 · https://www.youtube.com/watch?v=Z8PGrFg8_AY · пост: https://t.me/anvarov_si/137
+- 2026-12-05 · How to Use ChatGPT Deep Research Feature 2026 ! · Saral Guide · короткое (длительность не проверена) · https://www.youtube.com/watch?v=o67yi0Bf3Ac · пост: https://t.me/anvarov_si/143

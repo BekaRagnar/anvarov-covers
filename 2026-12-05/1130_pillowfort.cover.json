@@ -1,0 +1,12 @@
+{
+  "tag": "Vosita",
+  "title": "Google Pillowfort matndan 2D va 3D o'yin yasaydi",
+  "accent": "#4C8DFF",
+  "date": "05.12.2026",
+  "scene": {"type": "chat", "app": "Pillowfort", "items": [
+    {"role": "user", "text": "Mushuk yulduzlarni yig'adigan 2D platformer yasab ber"},
+    {"role": "ai", "text": "Zo'r g'oya! O'yinchi nechta jonga ega bo'lsin va uslub qanday: piksel yoki akvarel?"},
+    {"role": "user", "text": "3 ta jon, piksel uslub"},
+    {"role": "ai", "text": "Tayyor! O'ynab ko'ring yoki havola orqali ulashing."}
+  ]}
+}

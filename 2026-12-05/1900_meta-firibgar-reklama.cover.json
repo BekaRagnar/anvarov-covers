@@ -1,0 +1,11 @@
+{
+  "tag": "Kiberxavfsizlik",
+  "title": "Yevropa Meta'ga: firibgar reklamalarni to'xtatmadingiz",
+  "accent": "#E5484D",
+  "date": "05.12.2026",
+  "scene": {"type": "chat", "app": "AI yordamchi", "items": [
+    {"role": "user", "text": "Instagram reklamasida mashhur odam \"kafolatlangan foyda\" va'da qilyapti. Ishonsa bo'ladimi?"},
+    {"role": "ai", "text": "Yo'q. Bu AI bilan yasalgan soxta video bo'lishi mumkin — firibgarlarning keng tarqalgan usuli."},
+    {"role": "ai", "text": "Karta ma'lumotini kiritmang va reklamani \"...\" → \"Shikoyat qilish\" orqali belgilang."}
+  ]}
+}

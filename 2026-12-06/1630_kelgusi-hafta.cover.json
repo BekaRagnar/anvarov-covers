@@ -1,0 +1,12 @@
+{
+  "tag": "Kelgusi hafta",
+  "title": "Kelgusi hafta AI olamida: Gemini ko'zoynagi sotuvga chiqadi",
+  "accent": "#4C8DFF",
+  "date": "06.12.2026",
+  "scene": {"type": "settings", "app": "Hafta taqvimi: 7–13 dekabr", "items": [
+    {"label": "9-dekabr: Nvidia hisoboti", "hint": "Kechiktirilgan 10-Q topshiriladi", "value": "Kutilmoqda"},
+    {"label": "10-dekabr: Gemini ko'zoynagi", "hint": "AQSh va Koreyada sotuvda, $395 dan", "value": true},
+    {"label": "10-dekabr: Jensen Huang", "hint": "Kongressda yopiq eshitish", "value": "Yopiq"},
+    {"label": "12-dekabrgacha: NeurIPS 2026", "hint": "Yangi tadqiqotlar taqdimoti", "value": 0.8}
+  ]}
+}

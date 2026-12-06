@@ -1,0 +1,23 @@
+{
+ "tag": "Haftalik dayjest",
+ "title": "Hafta AI olamida: top-5 yangilik",
+ "accent": "#A855F7",
+ "date": "06.12.2026",
+ "scene": {
+  "type": "chat",
+  "app": "Haftalik dayjest",
+  "items": [
+   {"role": "user", "text": "Bu hafta AI olamida eng muhim nima bo'ldi?"},
+   {"role": "ai", "text": "Top-5: Nvidia senatda, Cognition $78 mlrd, Meta Muse Charm, CellGemma, MolmoWeb 2"},
+   {"role": "user", "text": "Qisqacha tushuntir"}
+  ]
+ },
+ "slides": [
+  {"title": "1. Nvidia: chiplar Xitoyga yashirincha", "text": "3-dekabr kuni Jensen Huang AQSh Senatida Nvidia chiplari o'rnatilgan kompyuterlar Xitoyga kontrabanda qilinayotganiga ishonishini aytdi.", "bullets": ["Nvidia Megaspeed bilan savdoni to'xtatdi", "Megaspeed ayblovni rad etadi", "Senat 2023-yildan beri hujjatlarni saqlashni talab qildi"]},
+  {"title": "2. Cognition $78 mlrd baholandi", "text": "Devin AI dasturchisini yaratgan kompaniya 3 mlrd dollardan ortiq investitsiya oldi.", "bullets": ["Yillik daromad sur'ati $1,4 mlrd dan oshdi", "Sentabrda ~$900 mln edi", "Devin seanslarining ~20% xavfsizlik ishlari", "Kompaniya ma'lumotiga ko'ra"]},
+  {"title": "3. Meta Muse Charm: $299 lik AI gadjet", "text": "Cho'ntakdagi kichik qurilma: tugmani bosasiz va shaxsiy AI-agent Muse'ga topshiriq berasiz.", "bullets": ["2 dyuymli OLED ekran, 2 ta kamera", "24 soatgacha batareya, 5G", "Hozircha faqat AQShda, 18+"]},
+  {"title": "4. Google CellGemma: saraton tadqiqoti uchun", "text": "Hujayralar dorilarga qanday javob berishini bashorat qiladigan ochiq model. Bitta GPU'da ishlaydi.", "bullets": ["564 mln dan ortiq hujayra holatida o'qitilgan", "Apache 2.0, Hugging Face'da bepul", "Bashoratlar laboratoriyada sinaldi"]},
+  {"title": "5. Ai2 MolmoWeb 2: ochiq veb-agent", "text": "Saytlarni skrinshot orqali ko'rib, o'zi bosib vazifa bajaradigan ochiq agentlar.", "bullets": ["4B, 9B va 27B o'lchamlar", "Online-Mind2Web testida 75,3% (27B)", "Natijalar Ai2'ning o'z testlari bo'yicha"]},
+  {"title": "Saqlab qo'ying", "text": "Har hafta eng muhim AI yangiliklarini bitta postda yig'ib beramiz.", "bullets": ["Postni do'stlaringizga ulashing", "Kanal: @anvarov_si"]}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "tag": "Yangi model",
+  "title": "Alibaba kuchli AI'ni oddiy kompyuterga sig'dirdi",
+  "accent": "#FF6A3D",
+  "date": "06.12.2026",
+  "scene": {"type": "chat", "app": "Qwen4-35B-A3B", "items": [
+    {"role": "user", "text": "Shu 2 soatlik videoni qisqacha xulosa qilib ber"},
+    {"role": "ai", "text": "Tayyor: 5 ta asosiy fikr. Hammasi kompyuteringizda, internetsiz"},
+    {"role": "user", "text": "Kontekst qancha sig'adi?"},
+    {"role": "ai", "text": "1 mln tokengacha — butun kitob yoki kod bazasi"}
+  ]}
+}

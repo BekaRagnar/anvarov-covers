@@ -1,0 +1,12 @@
+{
+  "tag": "Qiziq fakt",
+  "title": "YouTube to'liq AI qo'shiqlarga obuna pulini bermaydi",
+  "accent": "#4C8DFF",
+  "date": "06.12.2026",
+  "scene": {"type": "settings", "app": "YouTube Music — AI qoidalari", "items": [
+    {"label": "Obuna to'lovlari", "hint": "To'liq AI treklar chiqariladi", "value": false},
+    {"label": "Reklama daromadi", "hint": "AI treklar uchun saqlanadi", "value": true},
+    {"label": "AI yorlig'i", "hint": "AI katta rol o'ynagan qo'shiqlarda", "value": true},
+    {"label": "Ovoz nusxasini aniqlash", "hint": "Artist o'chirish yoki qoldirishni tanlaydi", "value": true}
+  ]}
+}

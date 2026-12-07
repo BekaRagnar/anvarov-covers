@@ -1,0 +1,79 @@
+{
+ "tag": "Qo'llanma",
+ "title": "Reklama matni AI bilan: AIDA formulasi",
+ "accent": "#A855F7",
+ "date": "07.12.2026",
+ "scene": {
+  "type": "chat",
+  "app": "ChatGPT",
+  "items": [
+   {
+    "role": "user",
+    "text": "Qahvaxonam uchun Instagram reklamasini AIDA bo'yicha yoz"
+   },
+   {
+    "role": "ai",
+    "text": "Diqqat: «Ertalab uyg'onolmayapsizmi?» Qiziqish, istak va harakat qismlari tayyor"
+   },
+   {
+    "role": "user",
+    "text": "Yana 2 ta variant ber, qisqaroq"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "title": "AIDA nima?",
+   "text": "Reklama matnini 4 bosqichda quradigan klassik formula.",
+   "bullets": [
+    "A — Attention: diqqatni tortish",
+    "I — Interest: qiziqtirish",
+    "D — Desire: istak uyg'otish",
+    "A — Action: harakatga chaqirish"
+   ]
+  },
+  {
+   "title": "1-qadam: Ma'lumot yig'ing",
+   "text": "AI sizning biznesingizni bilmaydi. Unga aniq faktlarni bering.",
+   "bullets": [
+    "Mahsulot va uning asosiy foydasi",
+    "Kim uchun: yosh, shahar, muammo",
+    "Taklif: narx, chegirma, muddat",
+    "Qayerga: Instagram, Telegram, banner"
+   ]
+  },
+  {
+   "title": "2-qadam: Tayyor promtni yuboring",
+   "text": "Qavs ichidagilarni o'zingizniki bilan almashtiring.",
+   "prompt": "Sen tajribali kopiraytersan. [Mahsulot] uchun [platforma] reklamasini AIDA formulasi bo'yicha yoz. Auditoriya: [kim, qaysi muammosi bor]. Taklif: [narx/chegirma/muddat]. Ohang: [do'stona/rasmiy]. 3 ta variant ber, har birida A, I, D, A qismlarini belgilab, 400 belgidan oshirma."
+  },
+  {
+   "title": "3-qadam: Variantlarni solishtiring",
+   "text": "Eng kuchli qismlarni birlashtirish mumkin.",
+   "bullets": [
+    "Birinchi qator diqqatni tortadimi?",
+    "Foyda aniq va tushunarlimi?",
+    "Chaqiriq bitta va aniqmi?"
+   ]
+  },
+  {
+   "title": "4-qadam: Tekshiring va sinang",
+   "text": "Oxirgi so'z sizda: AI adashishi mumkin.",
+   "bullets": [
+    "Narx va muddatni tekshiring",
+    "Yolg'on va'da bermang",
+    "2–3 variantni sinab ko'ring",
+    "Ko'proq bosilganini qoldiring"
+   ]
+  },
+  {
+   "title": "Saqlab qo'ying",
+   "text": "Shablonni saqlang va har bir yangi reklama uchun ishlating.",
+   "bullets": [
+    "AIDA: 4 bosqich",
+    "Tayyor promt",
+    "Tekshirish va sinov"
+   ]
+  }
+ ]
+}

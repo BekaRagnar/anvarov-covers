@@ -1,0 +1,12 @@
+{
+  "tag": "Yangi vosita",
+  "title": "Salesforce endi ChatGPT ichida: ChatGPTforce",
+  "accent": "#10A37F",
+  "date": "07.12.2026",
+  "scene": {"type": "chat", "app": "ChatGPT + Salesforce", "items": [
+    {"role": "user", "text": "Bu hafta qaysi bitimlar xavf ostida?"},
+    {"role": "ai", "text": "3 ta bitim: 2 tasida uchrashuv yo'q. Mijozlarga xat tayyorlaymi?"},
+    {"role": "user", "text": "Ha, va taklif narxini yangila"},
+    {"role": "ai", "text": "Tayyor. Yangilashni tasdiqlaysizmi?"}
+  ]}
+}

@@ -1,0 +1,11 @@
+{
+  "tag": "AI startap",
+  "title": "Datology $1 mlrd baholandi: AI uchun toza ma'lumot",
+  "accent": "#7C5CFF",
+  "date": "07.12.2026",
+  "scene": {"type": "chat", "app": "Datology", "items": [
+    {"role": "user", "text": "Modelimizni o'z bulutimizda o'qitmoqchimiz. Ma'lumot juda ko'p."},
+    {"role": "ai", "text": "Eng foydali namunalarni tanlayman va yetishmaganini yarataman."},
+    {"role": "ai", "text": "Kompaniya ma'lumotiga ko'ra: hisoblash 10–150 barobar kam."}
+  ]}
+}

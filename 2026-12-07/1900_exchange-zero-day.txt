@@ -1,0 +1,15 @@
+🚨 Microsoft ogohlantirdi: Exchange pochtasida yamoqsiz zaiflik
+
+Microsoft tasdiqladi: o'z serverida ishlaydigan Exchange pochtasidagi zaiflikdan xakerlar allaqachon foydalanmoqda (CVE-2026-145693, CVSS 9,3). Tuzatuvchi yangilanish hali chiqmagan.
+
+• Xaker maxsus xat yuboradi — u Outlook Web Access'da ochilsa, brauzerda yashirin JavaScript ishga tushadi;
+• shunda begona odam xatlaringizni o'qishi va sizning nomingizdan xat yuborishi mumkin;
+• xavf ostida: Exchange SE, 2016 va 2019. Exchange Online'ga ta'sir qilmaydi.
+
+💡 Maslahat: ishxonangiz pochtasi o'z serverida bo'lsa, IT bo'limiga ayting — Microsoft vaqtinchalik himoyani (EM Service yoki EOMT) yoqishni tavsiya qilmoqda. 2016 va 2019 versiyalar endi yangilanmaydi.
+
+🔗 Microsoft: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693
+
+#Kiberxavfsizlik #Microsoft #AI
+
+@anvarov_si

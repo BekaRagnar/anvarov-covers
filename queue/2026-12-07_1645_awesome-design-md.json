@@ -1,0 +1,9 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "album",
+ "media": [
+  "2026-12-07/1645_awesome-design-md/01.png",
+  "2026-12-07/1645_awesome-design-md/02.png"
+ ],
+ "caption": "🎨 DESIGN.md: AI agentlar endi \"AI-slop\"siz, mashhur brendlar uslubida dizayn qiladi\n\nVoltAgent jamoasining awesome-design-md repozitoriysida o'nlab mashhur servislarning dizayn tizimlari bitta matnli faylda jamlangan: Linear, Stripe, Vercel, Cursor, Claude, Notion, Supabase va boshqalar.\n\nHar bir DESIGN.md ichida:\n• rang palitrasi va ranglarning vazifalari;\n• tipografika, komponentlar, layout va soyalar;\n• \"qilish/qilmaslik\" ro'yxati va agent uchun tayyor ko'rsatma.\n\nFigma maketi ham, plagin ham kerak emas — format istalgan AI kod agenti bilan ishlaydi. Repozitoriy MIT litsenziyasida, bepul.\n\n💡 Maslahat: kerakli brend papkasidan DESIGN.md'ni loyihangiz ildiziga nusxalang va Claude Code, Cursor yoki Codex'ga \"sahifani DESIGN.md qoidalari bo'yicha yasa\" deb yozing. Rasmda — bitta interfeys Linear va Cursor uslubida.\n\n🔗 GitHub: https://github.com/VoltAgent/awesome-design-md\n\n#AI #Dizayn #ClaudeCode\n\n@anvarov_si"
+}

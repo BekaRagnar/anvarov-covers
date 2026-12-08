@@ -1,0 +1,61 @@
+{
+ "tag": "Qo'llanma",
+ "title": "AI bilan taqdimot: 3 vosita va tayyor promt",
+ "accent": "#A855F7",
+ "date": "08.12.2026",
+ "scene": {
+  "type": "chat",
+  "app": "Copilot in PowerPoint",
+  "items": [
+   {"role": "user", "text": "Kichik biznes uchun AI mavzusida 8 slaydlik taqdimot tuz"},
+   {"role": "ai", "text": "Auditoriya kim va qaysi uslub kerak? Javob bersangiz, reja va slaydlarni tayyorlayman"},
+   {"role": "user", "text": "Tadbirkorlar uchun, sodda va yorqin uslubda"}
+  ]
+ },
+ "slides": [
+  {
+   "title": "1-qadam: Gamma 5",
+   "text": "Mavzuni yozing: agent avval savollar beradi, keyin slaydlarni yaratadi.",
+   "bullets": [
+    "Agent yoki erkin kanvasda tahrir",
+    "PowerPoint va PDF'ni import qiladi",
+    "Yangi uslublar palitrasi",
+    "Barcha tariflarda mavjud"
+   ]
+  },
+  {
+   "title": "2-qadam: Copilot in PowerPoint",
+   "text": "Yangi taqdimot oching va pastki o'ng burchakdagi Copilot belgisini bosing.",
+   "bullets": [
+    "Nima kerakligini yozing",
+    "Auditoriya va uslub savollariga javob bering",
+    "Word faylidan ham taqdimot yasaydi",
+    "Microsoft 365 obunasi kerak"
+   ]
+  },
+  {
+   "title": "3-qadam: Gemini in Google Slides",
+   "text": "Bo'sh taqdimotda Ask Gemini tugmasini bosing va mavzuni yozing.",
+   "bullets": [
+    "Drive'dan fayl qo'shish mumkin",
+    "Next: reja va slaydlar ro'yxati",
+    "Rejani tahrirlab, Approve bosing",
+    "Hozircha ingliz tilida, kompyuterda"
+   ]
+  },
+  {
+   "title": "4-qadam: Tayyor promt",
+   "text": "Qavs ichidagilarni almashtiring. Gemini uchun ingliz tilida yozing.",
+   "prompt": "[Mavzu] bo'yicha 8 slaydlik taqdimot tuz. Auditoriya: [kimlar]. Maqsad: [nima qilishlari kerak]. Har slaydda sarlavha, 3 tagacha qisqa punkt va rasm g'oyasi bo'lsin. Oxirida xulosa va savollar slaydi."
+  },
+  {
+   "title": "Saqlab qo'ying",
+   "text": "AI qoralamani tez beradi, oxirgi so'z sizda.",
+   "bullets": [
+    "Raqam va faktlarni tekshiring",
+    "Har slaydda bitta fikr",
+    "Matnni kamaytiring, ko'proq ko'rsating"
+   ]
+  }
+ ]
+}

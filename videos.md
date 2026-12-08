@@ -9,3 +9,4 @@
 - 2026-12-04 · How to Setup Official Meta Business AI Agent on WhatsApp (Step-by-Step Tutorial) · Software Master Official · 1:26 · https://www.youtube.com/watch?v=Z8PGrFg8_AY · пост: https://t.me/anvarov_si/137
 - 2026-12-05 · How to Use ChatGPT Deep Research Feature 2026 ! · Saral Guide · короткое (длительность не проверена) · https://www.youtube.com/watch?v=o67yi0Bf3Ac · пост: https://t.me/anvarov_si/143
 - 2026-12-06 · Google Sheets AI Agent Builds Entire Dashboards in Seconds · Analytics with Adam · ~4 min (по главам; до 10 мин, короткого не нашёл) · https://www.youtube.com/watch?v=vcHyimnrG3I · пост: https://t.me/anvarov_si/149
+- 2026-12-08 · Edit entire presentations with Gemini in Google Slides (official demo) · Google Workspace · короткое демо (длительность не проверена) · https://www.youtube.com/watch?v=lKAXZ6Kl4lo · пост: https://t.me/anvarov_si/164

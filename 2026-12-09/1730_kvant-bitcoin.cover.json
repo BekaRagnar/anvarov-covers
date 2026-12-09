@@ -1,0 +1,9 @@
+{
+  "tag": "Kiberxavfsizlik",
+  "style": "terminal",
+  "title": "Google: kvant kompyuter Bitcoin kalitini ~21 soniyada topishi mumkin",
+  "alert": "ALERT",
+  "icon": "password",
+  "date": "09.12.2026",
+  "lines": ["292 s → 21 s", "Bitcoin: ~61% → ~96%", "Bunday kompyuter hali yo'q"]
+}

@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-09/1930_reelcue.mp4",
+ "caption": "🎵 ReelCue: videongizga o'zi musiqa yozadigan AI agent skill'i\n\nGitHub'da ochiq kodli ReelCue skill'i paydo bo'ldi. U AI agentga videongiz uchun original musiqa va ovoz effektlarini yaratishni o'rgatadi.\n\nQanday ishlaydi:\n➤ Sizga yoqqan musiqali video referens sifatida beriladi — agent shu uslubda yangi kompozitsiya yozadi\n➤ Videongizdagi ritm, davomiylik va kadr dinamikasini tahlil qilib, musiqa qayerda kuchayishi, o'zgarishi va tugashini moslaydi\n➤ Muhim harakatlarga ovoz effektlarini moslaydi, dialoglarni saqlab qoladi\n➤ Musiqani kod (Python, FFmpeg) va haqiqiy cholg'u yozuvlari kutubxonalari yordamida yig'adi\n\nClaude Code, Codex va Antigravity bilan ishlaydi. Reklama roliklari, vloglar va o'quv videolari uchun qulay.\n\n💬 Kodi MIT litsenziyasida. Cholg'u yozuvlari (asosan CC0 va royalty-free) repoga kiritilmagan — ularni o'zingiz yuklab olasiz, har birining litsenziyasini tekshirish tavsiya etiladi.\n\n🔗 https://github.com/bmz404/ReelCue\n\n#AI #Agent #Musiqa\n\n@anvarov_si"
+}

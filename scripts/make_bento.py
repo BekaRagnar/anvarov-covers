@@ -51,19 +51,39 @@ TXT = (236, 238, 244)
 SUB = (148, 153, 168)
 
 
-def background(acc, acc2, seed):
+def background(acc, acc2, seed, c=None):
+    """Neutral canvas + faint accent tint + translucent ornament / illustration layer.
+    cover fields: "bg" (ornament|circuit|network|globe|waves|matrix|none, default ornament),
+    "bg_opacity" (default 0.09), "icon" (optional line illustration from term_icons, top-right behind the header)."""
+    c = c or {}
     img = Image.new("RGB", (S, S), CANVAS)
     tint = Image.new("RGB", (S, S), (0, 0, 0))
     ImageDraw.Draw(tint).ellipse((520, -520, 1500, 380), fill=acc)
-    img = Image.blend(img, tint.filter(ImageFilter.GaussianBlur(220)), 0.16)
-    return img.convert("RGBA")
+    img = Image.blend(img, tint.filter(ImageFilter.GaussianBlur(220)), 0.16).convert("RGBA")
+    from backgrounds import apply as apply_bg
+    img = apply_bg(img, {"title": seed, "bg": c.get("bg", "ornament"),
+                         "bg_opacity": c.get("bg_opacity", 0.09),
+                         **({"bg_image": c["bg_image"]} if c.get("bg_image") else {})}, acc)
+    if c.get("icon"):
+        try:
+            from term_icons import ICONS, _svg
+            import subprocess, io
+            svg = _svg(ICONS[c["icon"]]).replace("#5DCAA5", "#%02x%02x%02x" % acc).replace("#1D9E75", "#%02x%02x%02x" % acc).replace("#F0736E", "#%02x%02x%02x" % acc)
+            png = subprocess.run(["rsvg-convert", "-w", "360", "-h", "360"], input=svg.encode(), capture_output=True, check=True).stdout
+            ill = Image.open(io.BytesIO(png)).convert("RGBA")
+            a = ill.getchannel("A").point(lambda v: int(v * 0.16))
+            ill.putalpha(a)
+            img.alpha_composite(ill, (S - 330, -70))
+        except Exception as e:
+            print("illustration skipped:", e)
+    return img
 
 
 def glass(base, box, radius=22, fill=CARD, border=30, **_):
     x0, y0, x1, y1 = [int(v) for v in box]
     ov = Image.new("RGBA", base.size, (0, 0, 0, 0))
     od = ImageDraw.Draw(ov)
-    od.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=radius, fill=fill + (255,))
+    od.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=radius, fill=fill + (232,))
     od.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=radius, outline=(255, 255, 255, border), width=1)
     od.line((x0 + radius, y0 + 1, x1 - radius, y0 + 1), fill=(255, 255, 255, 16), width=1)
     base.alpha_composite(ov)
@@ -128,7 +148,7 @@ def card(base, box, it, rank, acc, acc2, big=False):
 def build(c, out):
     acc = hex2rgb(c.get("accent", "#4CC2FF"))
     acc2 = hex2rgb(c.get("accent2", "#8B5CF6"))
-    base = background(acc, acc2, c.get("title", "x"))
+    base = background(acc, acc2, c.get("title", "x"), c)
     d = ImageDraw.Draw(base)
     pad = 56
     title = c.get("title", "")

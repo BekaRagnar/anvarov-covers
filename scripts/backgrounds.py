@@ -3,7 +3,7 @@
 apply(img, c, acc, opacity=None) -> img with a themed picture blended in.
 
 cover.json fields:
-  "bg": "matrix" | "circuit" | "network" | "globe" | "waves" | "none"
+  "bg": "ornament" | "matrix" | "circuit" | "network" | "globe" | "waves" | "none"
         (default chosen by tag: Kiberxavfsizlik -> matrix, Yangi model -> network,
          Vosita -> circuit, Qo'llanma -> waves, otherwise globe)
   "bg_image": "<path in repo to a PNG/JPG>"  -- a real picture (e.g. a frame the user sent);
@@ -98,7 +98,25 @@ def _waves(r, col):
     return im
 
 
-PATTERNS = {"matrix": _matrix, "circuit": _circuit, "network": _network, "globe": _globe, "waves": _waves}
+def _ornament(r, col):
+    """Geometric 8-point star lattice (girih-like line ornament)."""
+    im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    step = 120
+    for gy in range(-step, S + step, step):
+        for gx in range(-step, S + step, step):
+            cx, cy = gx + (step // 2 if (gy // step) % 2 else 0), gy
+            R = step * 0.42
+            sq1 = [(cx + R * math.cos(math.radians(a)), cy + R * math.sin(math.radians(a))) for a in (0, 90, 180, 270)]
+            sq2 = [(cx + R * math.cos(math.radians(a)), cy + R * math.sin(math.radians(a))) for a in (45, 135, 225, 315)]
+            d.polygon(sq1, outline=col + (255,), width=2)
+            d.polygon(sq2, outline=col + (255,), width=2)
+            d.ellipse((cx - R * 0.32, cy - R * 0.32, cx + R * 0.32, cy + R * 0.32), outline=col + (200,), width=2)
+            d.line((cx + R, cy, cx + step - R, cy), fill=col + (140,), width=1)
+    return im
+
+
+PATTERNS = {"ornament": _ornament, "matrix": _matrix, "circuit": _circuit, "network": _network, "globe": _globe, "waves": _waves}
 
 
 def default_bg(c):

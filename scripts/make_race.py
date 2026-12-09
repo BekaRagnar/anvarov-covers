@@ -47,6 +47,8 @@ def plabel(p):
 def fmt_val(v, unit):
     if unit == "%":
         return f"{v:.1f}%"
+    if unit.strip() in ("mlrd", "B"):
+        return f"{v:.2f}{unit}"
     if v >= 100:
         return f"{v:.0f}{unit}"
     if v >= 10:
@@ -258,8 +260,9 @@ def build(c, out):
                 for j in range(21):
                     tj = f.start + (t - f.start) * j / 20
                     peak = max(peak, f(tj))
-            target = nice_max(peak * 1.08)
-            ymax_s = target if ymax_s is None else ymax_s + (target - ymax_s) * 0.08
+            target = nice_max(max(peak * 1.08, float(c.get('y_floor', 0))))
+            ymax_s = target if ymax_s is None else ymax_s + (target - ymax_s) * 0.10
+            ymax_s = max(ymax_s, peak * 1.06)  # never clip the leader
             r.frame(t, ymax_s).save(f"{tmp}/f{k:04d}.png", compress_level=1)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", f"{tmp}/f%04d.png",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",

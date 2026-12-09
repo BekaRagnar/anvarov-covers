@@ -3,7 +3,7 @@
 apply(img, c, acc, opacity=None) -> img with a themed picture blended in.
 
 cover.json fields:
-  "bg": "ornament" | "matrix" | "circuit" | "network" | "globe" | "waves" | "none"
+  "bg": "hextech" | "ornament" | "matrix" | "circuit" | "network" | "globe" | "waves" | "none"
         (default chosen by tag: Kiberxavfsizlik -> matrix, Yangi model -> network,
          Vosita -> circuit, Qo'llanma -> waves, otherwise globe)
   "bg_image": "<path in repo to a PNG/JPG>"  -- a real picture (e.g. a frame the user sent);
@@ -116,7 +116,52 @@ def _ornament(r, col):
     return im
 
 
-PATTERNS = {"ornament": _ornament, "matrix": _matrix, "circuit": _circuit, "network": _network, "globe": _globe, "waves": _waves}
+def _hextech(r, col):
+    """Tech ornament: hexagon mesh + PCB-style traces with nodes + small code glyphs."""
+    im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    R = 46
+    w, h = math.sqrt(3) * R, 1.5 * R
+    centers = []
+    row = 0
+    y = -R
+    while y < S + R:
+        x = -w + (w / 2 if row % 2 else 0)
+        while x < S + w:
+            pts = [(x + R * math.cos(math.radians(60 * k - 30)), y + R * math.sin(math.radians(60 * k - 30))) for k in range(6)]
+            d.polygon(pts, outline=col + (210,), width=1)
+            centers.append((x, y))
+            x += w
+        y += h
+        row += 1
+    # traces: right-angle/45° paths between random hex centers, with via nodes
+    for _ in range(18):
+        x, y = r.choice(centers)
+        pts = [(x, y)]
+        for _ in range(r.randint(2, 4)):
+            dx, dy = r.choice([(1, 0), (0, 1), (1, 1), (-1, 1), (1, -1)])
+            L = r.choice([1, 2, 3]) * w
+            x, y = x + dx * L, y + dy * L * 0.866
+            pts.append((x, y))
+        d.line(pts, fill=col + (255,), width=3)
+        for px, py in (pts[0], pts[-1]):
+            d.ellipse((px - 8, py - 8, px + 8, py + 8), outline=col + (255,), width=3)
+            d.ellipse((px - 3, py - 3, px + 3, py + 3), fill=col + (255,))
+    # filled "active" cells
+    for _ in range(10):
+        x, y = r.choice(centers)
+        pts = [(x + R * 0.82 * math.cos(math.radians(60 * k - 30)), y + R * 0.82 * math.sin(math.radians(60 * k - 30))) for k in range(6)]
+        d.polygon(pts, fill=col + (70,))
+    # code glyphs
+    p = os.path.join(_here, "fonts", "JetBrainsMono-Regular.ttf")
+    f = ImageFont.truetype(p if os.path.exists(p) else MONO, 18)
+    for _ in range(14):
+        x, y = r.choice(centers)
+        d.text((x - 16, y - 11), r.choice(["</>", "{ }", "0x1F", "=>", "&&", "fn()", "[ ]", "#!", "01"]), font=f, fill=col + (200,))
+    return im
+
+
+PATTERNS = {"hextech": _hextech, "ornament": _ornament, "matrix": _matrix, "circuit": _circuit, "network": _network, "globe": _globe, "waves": _waves}
 
 
 def default_bg(c):

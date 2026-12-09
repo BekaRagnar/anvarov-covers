@@ -53,7 +53,7 @@ SUB = (148, 153, 168)
 
 def background(acc, acc2, seed, c=None):
     """Neutral canvas + faint accent tint + translucent ornament / illustration layer.
-    cover fields: "bg" (ornament|circuit|network|globe|waves|matrix|none, default ornament),
+    cover fields: "bg" (hextech|ornament|circuit|network|globe|waves|matrix|none, default hextech),
     "bg_opacity" (default 0.09), "icon" (optional line illustration from term_icons, top-right behind the header)."""
     c = c or {}
     img = Image.new("RGB", (S, S), CANVAS)
@@ -61,8 +61,8 @@ def background(acc, acc2, seed, c=None):
     ImageDraw.Draw(tint).ellipse((520, -520, 1500, 380), fill=acc)
     img = Image.blend(img, tint.filter(ImageFilter.GaussianBlur(220)), 0.16).convert("RGBA")
     from backgrounds import apply as apply_bg
-    img = apply_bg(img, {"title": seed, "bg": c.get("bg", "ornament"),
-                         "bg_opacity": c.get("bg_opacity", 0.09),
+    img = apply_bg(img, {"title": seed, "bg": c.get("bg", "hextech"),
+                         "bg_opacity": c.get("bg_opacity", 0.15),
                          **({"bg_image": c["bg_image"]} if c.get("bg_image") else {})}, acc)
     if c.get("icon"):
         try:

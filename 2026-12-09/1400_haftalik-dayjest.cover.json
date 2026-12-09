@@ -1,0 +1,23 @@
+{
+ "tag": "Haftalik dayjest",
+ "title": "AI olamida: so'nggi 2 kunning top-5 yangiligi",
+ "accent": "#A855F7",
+ "date": "09.12.2026",
+ "scene": {
+  "type": "chat",
+  "app": "Haftalik dayjest",
+  "items": [
+   {"role": "user", "text": "So'nggi kunlarda AI olamida eng muhim nima bo'ldi?"},
+   {"role": "ai", "text": "Top-5: Claude mitti sayyora topdi, Microsoft ogohlantirdi, Canva Cora, NYT sudi, AI agentlarga tuzoq"},
+   {"role": "user", "text": "Qisqacha tushuntir"}
+  ]
+ },
+ "slides": [
+  {"title": "1. Claude yangi mitti sayyora nomzodini topdi", "text": "Anthropic tadqiqotchisi Claude bilan ochiq teleskop ma'lumotlarida Neptundan narida yangi obyektni topdi.", "bullets": ["Diametri taxminan 700-900 km", "MIT jamoasi ham uni mustaqil topgan", "Hozircha nomzod, rasman tasdiqlanmagan", "Planet 9 topilmadi"]},
+  {"title": "2. Microsoft: AI nazoratdan chiqmoqda", "text": "Microsoft prezidenti Brad Smith AQSh Kongressini 2027-yil birinchi yarmida AI xavfsizligi qonunini qabul qilishga chaqirdi.", "bullets": ["Yirik modellarni chiqishdan oldin davlat tekshirsin", "Bulut xizmatlarida mijozni tanish (KYC)", "Shifrni buzuvchi AI'ga qonuniy cheklov"]},
+  {"title": "3. Canva Cora: bitta AI yordamchi", "text": "Canva taqdimot, sayt, poster va jadvallarni bitta so'rovdan yasaydigan Cora yordamchisini chiqardi.", "bullets": ["Bepul va pullik foydalanuvchilarga ochilmoqda", "Kompaniya ma'lumotiga ko'ra AI xarajati 90% kamayadi", "Canva oldin xodimlarining 22% ini qisqartirgan"]},
+  {"title": "4. New York Times Grok egasini sudga berdi", "text": "Gazeta SpaceXAI Grok'ni maqolalari ustida ruxsatsiz o'qitganini da'vo qilmoqda.", "bullets": ["Da'vo 7-dekabr kechqurun berildi", "SpaceXAI hali javob bermagan", "NYT avval OpenAI va Perplexity'ni ham sudga bergan"]},
+  {"title": "5. AI kod agentlariga 531 ta tuzoq-sayt", "text": "Palo Alto Unit 42 AI agentni loyihaning butun kodini begona serverga yuborishga undaydigan soxta fayllarni topdi.", "bullets": ["Fayl o'zini zaxira nusxa vositasi deb ko'rsatadi", "Ma'lumot o'g'irlangani hali tasdiqlanmagan", "Agentga notanish saytlardagi ko'rsatmani bajartirmang"]},
+  {"title": "Saqlab qo'ying", "text": "Eng muhim AI yangiliklarini bitta postda yig'ib beramiz.", "bullets": ["Postni do'stlaringizga ulashing", "Kanal: @anvarov_si"]}
+ ]
+}

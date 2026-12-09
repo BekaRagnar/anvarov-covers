@@ -1,0 +1,12 @@
+{
+  "tag": "Kechki yangilik",
+  "title": "Nyu-York AI bilan 516 ta eskirgan qoidani topdi",
+  "accent": "#7C5CFF",
+  "date": "09.12.2026",
+  "bg": "globe",
+  "scene": {"type": "stats", "app": "Regulatory Reset", "items": [
+    {"label": "Taklif qilingan o'zgartirish", "value": 516, "text": "516", "highlight": true},
+    {"label": "Davlat idoralari", "value": 42, "text": "42"},
+    {"label": "Ko'rib chiqilgan so'z, mln", "value": 18, "text": "18 mln"}
+  ]}
+}

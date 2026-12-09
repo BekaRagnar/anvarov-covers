@@ -1,0 +1,7 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-10/1300_anti-slop-skills.mp4",
+ "caption": "🔥 <b>7 ta skill: AI dizayndagi \"slop\"ga qarshi</b>\n\nAgentlar yasagan UI ko'pincha shablon ko'rinadi. Bu skill va MCP'lar agentga haqiqiy referens va dizayn qoidalarini beradi.\n\n1. <a href=\"https://thinkui.xyz\">ThinkUI</a> — MCP: haqiqiy ekranlar, flow, komponent, shrift va animatsiyali ikonkalar\n2. <a href=\"https://uizze.com\">Uizze</a> — Claude Code, Codex, Cursor uchun ilova referenslari, shrift va ikonkalar\n3. <a href=\"https://github.com/Leonxlnx/taste-skill\">Taste Skill</a> — art direction, referens rasmlar va brauzerda tekshiruv. 126k+ ⭐\n4. <a href=\"https://github.com/emilkowalski/skills\">Emil Design Engineering</a> — Emil Kowalski qoidalari: animatsiya, hover/press, UI sayqali\n5. <a href=\"https://github.com/vercel-labs/agent-skills\">Vercel Web Design Guidelines</a> — UI kodini Vercel qoidalari bo'yicha tekshiradi\n6. <a href=\"https://impeccable.style\">Impeccable</a> — dizayn lug'ati: \"slop\"ni topadi, polish va audit buyruqlari\n7. <a href=\"https://github.com/jakubkrehel/make-interfaces-feel-better\">Make Interfaces Feel Better</a> — detallar: animatsiya, tipografiya, soyalar, hit area\n\n💡 Agentga bitta referens manba va bitta review skill bering — hammasini o'rnatsangiz, qoidalar bir-biriga zid keladi.\n\nThinkUI va Uizze'da bepul limit bor, qolganlari bepul.\n\n#Dasturchilar #AI #Dizayn\n\n@anvarov_si",
+ "format": "html"
+}

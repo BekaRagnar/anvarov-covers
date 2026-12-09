@@ -161,6 +161,8 @@ def send(job):
            "-F", f"caption=<{cap}"]
     if kind == "video":
         cmd += ["--form-string", "supports_streaming=true"]
+    if job.get("format") == "html":
+        cmd += ["--form-string", "parse_mode=HTML"]
     return run(cmd)
 
 

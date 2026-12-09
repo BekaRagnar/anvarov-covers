@@ -1,0 +1,87 @@
+{
+ "ok": true,
+ "models": [
+  {
+   "name": "gemini-2.5-flash-image",
+   "displayName": "Nano Banana",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  },
+  {
+   "name": "gemini-3-pro-image-preview",
+   "displayName": "Nano Banana Pro",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  },
+  {
+   "name": "gemini-3-pro-image",
+   "displayName": "Nano Banana Pro",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  },
+  {
+   "name": "nano-banana-pro-preview",
+   "displayName": "Nano Banana Pro",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  },
+  {
+   "name": "gemini-3.1-flash-image-preview",
+   "displayName": "Nano Banana 2",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  },
+  {
+   "name": "gemini-3.1-flash-image",
+   "displayName": "Nano Banana 2",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  },
+  {
+   "name": "gemini-3.1-flash-lite-image",
+   "displayName": "Nano Banana 2 Lite",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  },
+  {
+   "name": "gemini-nano-banana-2.1",
+   "displayName": "Nano Banana 2.1",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  },
+  {
+   "name": "gemini-nano-banana-3",
+   "displayName": "Nano Banana 3",
+   "methods": [
+    "generateContent",
+    "countTokens",
+    "batchGenerateContent"
+   ]
+  }
+ ],
+ "picked": "gemini-nano-banana-3"
+}

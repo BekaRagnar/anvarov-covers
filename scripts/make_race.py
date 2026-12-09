@@ -1,17 +1,17 @@
-"""Animated "race" line chart (MP4) — e.g. monthly users of AI assistants over time.
+"""Animated "race" line chart (MP4, default 1920x1080 @30fps) — e.g. AI assistants' monthly users.
 
 Usage: python3 make_race.py race.json out.mp4
 race.json:
 {
   "title": "AI poygasi", "subtitle": "Oylik foydalanuvchilar (taxminiy)",
-  "unit": "M",                      # suffix for values
-  "periods": ["2023-01", "2023-02", ...],   # x axis labels (months)
-  "period_fmt": "uz",               # show "Yan 2024" style labels
-  "series": [{"name": "ChatGPT", "color": "#10A37F", "values": [..one per period, null = not launched..]}, ...],
-  "source": "Manba: Similarweb, kompaniya ma'lumotlari",
-  "size": [1080, 1350], "seconds": 14
+  "unit": "M",
+  "periods": ["2024-01", ..., "2025-12"],     # >= 24 months (2 years)
+  "series": [{"name": "ChatGPT", "short": "C", "color": "#10A37F", "values": [... null before launch ...]}],
+  "source": "Manba: ...",                        # required for real posts
+  "size": [1920, 1080], "seconds": 18, "fps": 30
 }
-Values must be REAL data from a cited source.
+Smoothness: monotone cubic interpolation between months, supersampled anti-aliased lines,
+eased playback, damped axis rescaling and damped label movement.
 """
 import json
 import math
@@ -25,12 +25,12 @@ from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from make_scenes import font  # noqa: E402
 
-FPS = 24
 CANVAS = (11, 12, 16)
-GRID = (32, 35, 44)
+GRID = (30, 33, 42)
 TXT = (236, 238, 244)
 SUB = (148, 153, 168)
 UZ_M = ["Yan", "Fev", "Mar", "Apr", "May", "Iyun", "Iyul", "Avg", "Sen", "Okt", "Noy", "Dek"]
+SS = 2  # supersampling for lines
 
 
 def hex2rgb(h):
@@ -38,8 +38,8 @@ def hex2rgb(h):
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
-def label(p, fmt):
-    if fmt == "uz" and len(p) >= 7 and p[4] == "-":
+def plabel(p):
+    if len(p) >= 7 and p[4] == "-":
         return f"{UZ_M[int(p[5:7]) - 1]} {p[:4]}"
     return p
 
@@ -62,141 +62,191 @@ def nice_max(v):
     return 10 * e
 
 
-def value_at(vals, t):
-    """Linear interpolation at fractional index t (None before launch)."""
-    i = int(math.floor(t))
-    i = min(i, len(vals) - 1)
-    a = vals[i]
-    b = vals[min(i + 1, len(vals) - 1)]
-    if a is None:
-        return None
-    if b is None:
-        return a
-    f = t - i
-    return a + (b - a) * f
+class Mono:
+    """Fritsch–Carlson monotone cubic interpolation over the non-null tail of a series."""
+
+    def __init__(self, vals):
+        self.start = next((i for i, v in enumerate(vals) if v is not None), None)
+        if self.start is None:
+            return
+        y = [v for v in vals[self.start:]]
+        for i in range(1, len(y)):
+            if y[i] is None:
+                y[i] = y[i - 1]
+        self.y = y
+        n = len(y)
+        d = [y[i + 1] - y[i] for i in range(n - 1)]
+        m = [0.0] * n
+        if n > 1:
+            m[0], m[-1] = d[0], d[-1]
+            for i in range(1, n - 1):
+                m[i] = 0.0 if d[i - 1] * d[i] <= 0 else (d[i - 1] + d[i]) / 2
+            for i in range(n - 1):
+                if d[i] == 0:
+                    m[i] = m[i + 1] = 0.0
+                else:
+                    a, b = m[i] / d[i], m[i + 1] / d[i]
+                    s = a * a + b * b
+                    if s > 9:
+                        tau = 3 / math.sqrt(s)
+                        m[i], m[i + 1] = tau * a * d[i], tau * b * d[i]
+        self.m = m
+
+    def __call__(self, t):
+        if self.start is None or t < self.start:
+            return None
+        x = t - self.start
+        n = len(self.y)
+        if n == 1:
+            return self.y[0]
+        i = min(int(x), n - 2)
+        h = x - i
+        y0, y1, m0, m1 = self.y[i], self.y[i + 1], self.m[i], self.m[i + 1]
+        h2, h3 = h * h, h * h * h
+        return (2 * h3 - 3 * h2 + 1) * y0 + (h3 - 2 * h2 + h) * m0 + (-2 * h3 + 3 * h2) * y1 + (h3 - h2) * m1
 
 
-def smoothstep(x):
-    return x * x * (3 - 2 * x)
+def ease(x):
+    return 0.5 - 0.5 * math.cos(math.pi * min(1, max(0, x)))
 
 
-def render(c, t, ymax, W, H):
-    img = Image.new("RGB", (W, H), CANVAS)
-    d = ImageDraw.Draw(img, "RGBA")
-    pad = 64
-    d.text((pad, 56), c["title"], font=font("bold", 72), fill=TXT)
-    if c.get("subtitle"):
-        d.text((pad, 144), c["subtitle"], font=font("med", 30), fill=SUB)
-    x0, x1 = pad + 70, W - 330
-    y0, y1 = 240, H - 250
-    n = len(c["periods"])
-    unit = c.get("unit", "")
-    # grid + y labels
-    fy = font("med", 22)
-    for k in range(5):
-        v = ymax * k / 4
-        y = y1 - (y1 - y0) * k / 4
-        d.line((x0, y, x1 + 20, y), fill=GRID, width=1)
-        if v:
-            e = 10 ** (math.floor(math.log10(v)) - 1)
-            v = round(v / e) * e
-        d.text((pad - 4, y - 13), fmt_val(v, unit) if v else "0", font=fy, fill=SUB)
-    # x year ticks
-    seen = set()
-    for i, p in enumerate(c["periods"]):
-        if i > t:
-            break
-        yr = p[:4]
-        if yr not in seen and p[5:7] == "01":
-            seen.add(yr)
-            x = x0 + (x1 - x0) * i / max(1, n - 1) * (n - 1) / max(t, 1)
-            if x0 <= x <= x1:
-                d.text((x - 26, y1 + 14), yr, font=fy, fill=SUB)
+class Renderer:
+    def __init__(self, c):
+        self.c = c
+        self.W, self.H = c.get("size", [1920, 1080])
+        self.funcs = [Mono(s["values"]) for s in c["series"]]
+        self.cols = [hex2rgb(s["color"]) for s in c["series"]]
+        self.n = len(c["periods"])
+        self.label_y = {}
+        W, H = self.W, self.H
+        self.pad = 80
+        self.x0, self.x1 = self.pad + 90, W - 420
+        self.y0, self.y1 = 230, H - 130
+        self.f_title, self.f_sub = font("bold", 66), font("med", 30)
+        self.f_ax, self.f_name, self.f_val = font("med", 24), font("semi", 30), font("bold", 34)
+        self.f_period = font("bold", 96)
 
-    def X(i):
-        return x0 + (x1 - x0) * (i / max(t, 1e-6)) if t > 0 else x0
+    def frame(self, t, ymax):
+        c, W, H = self.c, self.W, self.H
+        x0, x1, y0, y1 = self.x0, self.x1, self.y0, self.y1
+        img = Image.new("RGB", (W, H), CANVAS)
+        d = ImageDraw.Draw(img, "RGBA")
+        d.text((self.pad, 60), c["title"], font=self.f_title, fill=TXT)
+        if c.get("subtitle"):
+            d.text((self.pad, 140), c["subtitle"], font=self.f_sub, fill=SUB)
+        # current period, top-right
+        p = c["periods"][min(int(t + 0.5), self.n - 1)]
+        lab = plabel(p)
+        d.text((W - self.pad - d.textlength(lab, font=self.f_period), 52), lab, font=self.f_period, fill=TXT)
+        # grid
+        raw = ymax / 4
+        e = 10 ** math.floor(math.log10(raw))
+        step = next(m * e for m in (1, 2, 2.5, 5, 10) if m * e >= raw)
+        v = 0.0
+        while v <= ymax * 1.001:
+            y = y1 - (y1 - y0) * v / ymax
+            d.line((x0, y, x1 + 30, y), fill=GRID, width=1)
+            txt = "0" if v == 0 else (f"{v:g}" + c.get("unit", ""))
+            d.text((self.pad, y - 14), txt, font=self.f_ax, fill=SUB)
+            v += step
+        tt = max(t, 1e-3)
 
-    ends = []
-    for s in c["series"]:
-        col = hex2rgb(s["color"])
-        pts = []
-        steps = max(2, int(t * 8))
-        for k in range(steps + 1):
-            ti = t * k / steps
-            v = value_at(s["values"], ti)
-            if v is None:
-                if pts:
-                    break
+        def X(i):
+            return x0 + (x1 - x0) * i / tt
+
+        def Y(v):
+            return y1 - (y1 - y0) * min(v, ymax * 1.02) / ymax
+
+        # year ticks
+        for i, per in enumerate(c["periods"]):
+            if per[5:7] == "01" and i <= t:
+                x = X(i)
+                d.line((x, y1, x, y1 + 8), fill=SUB, width=1)
+                d.text((x - 28, y1 + 14), per[:4], font=self.f_ax, fill=SUB)
+        # lines on supersampled layer
+        lw, lh = (x1 - x0 + 60) * SS, (y1 - y0 + 60) * SS
+        layer = Image.new("RGBA", (int(lw), int(lh)), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(layer)
+        ox, oy = x0 - 30, y0 - 30
+        ends = []
+        for f, col, s in zip(self.funcs, self.cols, c["series"]):
+            if f.start is None or f.start > t:
                 continue
-            pts.append((X(ti), y1 - (y1 - y0) * min(v, ymax * 1.05) / ymax))
-        if len(pts) >= 2:
-            glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-            ImageDraw.Draw(glow).line(pts, fill=col + (90,), width=12, joint="curve")
-            img.paste(glow.filter(ImageFilter.GaussianBlur(8)), (0, 0), glow.filter(ImageFilter.GaussianBlur(8)))
-            d = ImageDraw.Draw(img, "RGBA")
-            d.line(pts, fill=col + (255,), width=5, joint="curve")
-        v = value_at(s["values"], t)
-        if v is not None and pts:
-            ex, ey = pts[-1]
-            ends.append([ey, ex, s, v, col])
-    # labels on the right, de-overlapped
-    ends.sort(key=lambda e: e[0])
-    minh = 62
-    for i in range(1, len(ends)):
-        if ends[i][0] - ends[i - 1][0] < minh:
-            ends[i][0] = ends[i - 1][0] + minh
-    over = ends[-1][0] - (y1 + 20) if ends else 0
-    if over > 0:
-        for e in ends:
-            e[0] -= over
-    fn, fv = font("semi", 30), font("bold", 32)
-    for ly, ex, s, v, col in ends:
-        ey = None
-        for e2 in ends:
-            pass
-        lx = x1 + 40
-        # leader line from point to label
-        py = y1 - (y1 - y0) * min(v, ymax * 1.05) / ymax
-        d.line((ex, py, lx - 10, ly), fill=col + (140,), width=2)
-        d.ellipse((ex - 11, py - 11, ex + 11, py + 11), fill=CANVAS, outline=col, width=5)
-        sz = 50
-        d.rounded_rectangle((lx, ly - sz / 2, lx + sz, ly + sz / 2), radius=12, fill=col + (60,), outline=col + (200,), width=2)
-        ch = s.get("short", s["name"][:2] if " " not in s["name"] else "".join(w[0] for w in s["name"].split()[:2]))
-        fch = font("bold", 22 if len(ch) > 1 else 26)
-        d.text((lx + sz / 2 - d.textlength(ch, font=fch) / 2, ly - 14), ch, font=fch, fill=TXT)
-        d.text((lx + sz + 12, ly - 30), s["name"], font=fn, fill=col)
-        d.text((lx + sz + 12, ly + 2), fmt_val(v, unit), font=fv, fill=TXT)
-    # big period label
-    p = c["periods"][min(int(round(t)), n - 1)]
-    lab = label(p, c.get("period_fmt", "uz"))
-    fl = font("bold", 76)
-    d.text((W / 2 - d.textlength(lab, font=fl) / 2, H - 200), lab, font=fl, fill=TXT)
-    if c.get("source"):
-        d.text((pad, H - 64), c["source"], font=font("reg", 20), fill=SUB)
-    fa = font("med", 22)
-    d.text((W - pad - d.textlength("@anvarov_si", font=fa), H - 64), "@anvarov_si", font=fa, fill=SUB)
-    return img
+            steps = max(8, int((t - f.start) * 14))
+            pts = []
+            for k in range(steps + 1):
+                ti = f.start + (t - f.start) * k / steps
+                v = f(ti)
+                pts.append(((X(ti) - ox) * SS, (Y(v) - oy) * SS))
+            if len(pts) >= 2:
+                ld.line(pts, fill=col + (255,), width=5 * SS, joint="curve")
+            ends.append([Y(f(t)), X(t), s, f(t), col])
+        glow = layer.resize((layer.width // 4, layer.height // 4)).filter(ImageFilter.GaussianBlur(4)).resize(layer.size)
+        a = glow.getchannel("A").point(lambda v: int(v * 0.55))
+        glow.putalpha(a)
+        small_glow = glow.resize((layer.width // SS, layer.height // SS), Image.LANCZOS)
+        small = layer.resize((layer.width // SS, layer.height // SS), Image.LANCZOS)
+        img.paste(small_glow, (int(ox), int(oy)), small_glow)
+        img.paste(small, (int(ox), int(oy)), small)
+        d = ImageDraw.Draw(img, "RGBA")
+        # labels: target positions de-overlapped, then damped
+        ends.sort(key=lambda e: e[0])
+        targets = [e[0] for e in ends]
+        minh = 74
+        for i in range(1, len(targets)):
+            targets[i] = max(targets[i], targets[i - 1] + minh)
+        over = (targets[-1] - (y1 + 10)) if targets else 0
+        if over > 0:
+            targets = [v - over for v in targets]
+        lx = x1 + 60
+        for e, ty in zip(ends, targets):
+            py, ex, s, v, col = e
+            key = s["name"]
+            prev = self.label_y.get(key, ty)
+            ly = prev + (ty - prev) * 0.25
+            self.label_y[key] = ly
+            d.line((ex + 12, py, lx - 12, ly), fill=col + (120,), width=2)
+            d.ellipse((ex - 12, py - 12, ex + 12, py + 12), fill=CANVAS, outline=col, width=5)
+            sz = 56
+            d.rounded_rectangle((lx, ly - sz / 2, lx + sz, ly + sz / 2), radius=14, fill=col + (55,), outline=col + (210,), width=2)
+            ch = s.get("short") or s["name"][0]
+            fch = font("bold", 24 if len(ch) > 1 else 28)
+            d.text((lx + sz / 2 - d.textlength(ch, font=fch) / 2, ly - 16), ch, font=fch, fill=TXT)
+            d.text((lx + sz + 14, ly - 34), s["name"], font=self.f_name, fill=col)
+            d.text((lx + sz + 14, ly + 0), fmt_val(v, c.get("unit", "")), font=self.f_val, fill=TXT)
+        if c.get("source"):
+            d.text((self.pad, H - 58), c["source"], font=font("reg", 22), fill=SUB)
+        fa = font("med", 24)
+        d.text((W - self.pad - d.textlength("@anvarov_si", font=fa), H - 58), "@anvarov_si", font=fa, fill=SUB)
+        return img
 
 
 def build(c, out):
-    W, H = c.get("size", [1080, 1350])
-    secs = c.get("seconds", 14)
-    n = len(c["periods"])
-    total = int(secs * FPS)
-    hold = 2 * FPS
+    if len(c["periods"]) < 24:
+        raise SystemExit("race needs at least 24 periods (2 years of data)")
+    fps = c.get("fps", 30)
+    secs = c.get("seconds", 18)
+    r = Renderer(c)
+    n = r.n
+    total = int(secs * fps)
+    hold = int(2.5 * fps)
     anim = total - hold
     ymax_s = None
     with tempfile.TemporaryDirectory() as tmp:
-        for f in range(total):
-            t = (n - 1) * smoothstep(min(1, f / anim)) if anim > 0 else n - 1
-            t = max(t, 0.05)
-            cur = max((value_at(s["values"], t) or 0) for s in c["series"])
-            seen = max((value_at(s["values"], k * t / 40) or 0) for s in c["series"] for k in range(41))
-            target = nice_max(max(cur, seen) * 1.06)
-            ymax_s = target if ymax_s is None else ymax_s + (target - ymax_s) * 0.12
-            render(c, t, ymax_s, W, H).save(f"{tmp}/f{f:04d}.png")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%04d.png",
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
+        for k in range(total):
+            t = max(0.02, (n - 1) * ease(k / anim))
+            peak = 0
+            for f in r.funcs:
+                if f.start is None or f.start > t:
+                    continue
+                for j in range(21):
+                    tj = f.start + (t - f.start) * j / 20
+                    peak = max(peak, f(tj))
+            target = nice_max(peak * 1.08)
+            ymax_s = target if ymax_s is None else ymax_s + (target - ymax_s) * 0.08
+            r.frame(t, ymax_s).save(f"{tmp}/f{k:04d}.png", compress_level=1)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", f"{tmp}/f%04d.png",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                         "-movflags", "+faststart", "-an", out], check=True)
     return out
 

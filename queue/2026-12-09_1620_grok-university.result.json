@@ -1,1 +1,0 @@
-{"ok": false, "error": "TypeError: stat: path should be string, bytes, os.PathLike or integer, not list"}

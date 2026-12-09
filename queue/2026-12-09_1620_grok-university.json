@@ -1,8 +1,6 @@
 {
  "chat_id": "@anvarov_si",
  "kind": "video",
- "media": [
-  "2026-12-09/1620_grok-university.mp4"
- ],
+ "media": "2026-12-09/1620_grok-university.mp4",
  "caption": "🎓 Grok University: AI bilan ishlashni o'rgatadigan bepul platforma\n\nIlon Mask kompaniyasi SpaceXAI (Grok ishlab chiquvchisi) Grok University'ni beta rejimida ochdi. Unda 22 ta material bor: 6 ta interaktiv kurs, 12 ta vebinar yozuvi va Grok jamoasining 4 ta maqolasi.\n\nUchta yo'nalish:\n— AI Fluency — asoslar: til modellari qanday ishlaydi, nega xato qiladi, vazifaga mos modelni tanlash va token narxini hisoblash.\n— Grok Bot — shaxsiy AI agent yaratish, pochta va kalendarni ulash, ishni avtomatlashtirish va vazifalarni bir nechta agent o'rtasida taqsimlash.\n— Grok Build — agentli dasturlash: bir vaqtda bir nechta coding-agentni boshqarish, ular uchun skill va yo'riqnomalarni sozlash, bulutli agentlar bilan ishlash.\n\nKurs va testdan o'tganlarga raqamli nishon (badge) beriladi. Materiallar bepul, ingliz tilida.\n\n🔗 https://learn.grok.com/\n\n#AI #Grok #Talim\n\n@anvarov_si"
 }

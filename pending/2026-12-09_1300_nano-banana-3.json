@@ -1,0 +1,12 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "album",
+ "media": [
+  "2026-12-09/1300_nano-banana-3/01.mp4",
+  "2026-12-09/1300_nano-banana-3/02.mp4",
+  "2026-12-09/1300_nano-banana-3/03.mp4",
+  "2026-12-09/1300_nano-banana-3/04.mp4",
+  "2026-12-09/1300_nano-banana-3/05.mp4"
+ ],
+ "caption": "🍌 Google Nano Banana 3'ni chiqardi: qatlamlar, HEX ranglar va shriftlar\n\nGoogle DeepMind 8-dekabr kuni rasm yaratuvchi yangi model — Nano Banana 3'ni taqdim etdi. Asosiy urg'u — natijani aniq boshqarish.\n\nNima yangi:\n• obyektni bosib, aylana chizib yoki promt bilan ajratib, faqat uni tahrirlash mumkin — qolgan sahna o'zgarmaydi;\n• oddiy rasmni qatlamlarga ajratadi: fon, obyektlar, matn;\n• rangni HEX kod bilan, shriftni nomi bilan o'zgartirish mumkin;\n• shaffof fon: stiker, ikonka va logotiplar; API va Google Flow orqali tahrirlanadigan SVG;\n• personaj va mahsulotlar ko'rinishi saqlanadi, matn aniqroq, 1K/2K dan 4K va 8K gacha kattalashtirish.\n\nKimga ochiq: hamma uchun — Gemini ilovasi, Google qidiruv va Gemini Notebook; AI Pro va Ultra obunachilariga — Google Pics, Docs, Slides va Drive; dasturchilarga — AI Studio, Gemini API va Antigravity.\n\n🔗 Google blogi: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\n\n#AI #Google #NanoBanana\n\n@anvarov_si"
+}

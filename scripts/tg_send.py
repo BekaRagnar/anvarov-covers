@@ -35,8 +35,10 @@ def send_album(job):
         if not os.path.isfile(f):
             return {"ok": False, "error": f"file not found: {f}"}
     items = []
-    for i, _ in enumerate(files):
-        it = {"type": "photo", "media": f"attach://f{i}"}
+    for i, f in enumerate(files):
+        it = {"type": "video" if str(f).lower().endswith((".mp4", ".mov")) else "photo", "media": f"attach://f{i}"}
+        if it["type"] == "video":
+            it["supports_streaming"] = True
         if i == 0 and job.get("caption"):
             it["caption"] = job["caption"]
         items.append(it)

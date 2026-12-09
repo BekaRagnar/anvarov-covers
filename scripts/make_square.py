@@ -39,6 +39,8 @@ def layout(c):
     g.ellipse((-380, 560, 420, 1360), fill=tuple(int(v * 0.6) for v in acc))
     glow = glow.filter(ImageFilter.GaussianBlur(170))
     img = Image.blend(img, glow, 0.55).convert("RGBA")
+    from backgrounds import apply as apply_bg
+    img = apply_bg(img, c, acc)
 
     grid = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     gd = ImageDraw.Draw(grid)

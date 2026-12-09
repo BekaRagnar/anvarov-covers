@@ -60,6 +60,9 @@ def render(c, t=1.0, cursor_on=True):
     d = ImageDraw.Draw(img)
     for y in range(0, S, 4):
         d.line((0, y, S, y), fill=(14, 22, 20))
+    from backgrounds import apply as apply_bg
+    img = apply_bg(img, dict(c, bg_opacity=c.get("bg_opacity", 0.16)), GREEN_D).convert("RGB")
+    d = ImageDraw.Draw(img)
     pad = 72
 
     try:

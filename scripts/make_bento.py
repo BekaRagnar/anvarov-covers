@@ -1,8 +1,9 @@
-"""Modern "bento + glass" compilation image (1080x1080) for «Dasturchilar uchun».
+"""Modern bento compilation image (1080x1080) for «Dasturchilar uchun».
 
 Same list.json as make_list.py (title, subtitle, date, cmd, tiers | items with name/desc/stars/badge).
-Mesh-gradient background with film grain, a huge accent number, frosted-glass cards laid out as
-a bento grid (S-tier cards are wider), a glass command bar and @anvarov_si.
+Neutral dark canvas with one faint accent tint, a huge accent number, opaque L1 cards with 1px subtle
+borders laid out as a bento grid (top tier wider), a command bar and @anvarov_si. One accent hue
+(default #4CC2FF); metadata as plain secondary text (design-skill rules: 60-30-10, no glass, no pills).
 """
 import json
 import os
@@ -43,55 +44,42 @@ def kfmt(n):
     return f"{n/1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(int(n))
 
 
+CANVAS = (11, 12, 16)      # L0
+CARD = (20, 22, 28)        # L1
+CARD_S = (24, 27, 35)      # L1 for top tier
+TXT = (236, 238, 244)
+SUB = (148, 153, 168)
+
+
 def background(acc, acc2, seed):
-    r = random.Random(seed)
-    img = Image.new("RGB", (S, S), (8, 9, 14))
-    blobs = Image.new("RGB", (S, S), (0, 0, 0))
-    b = ImageDraw.Draw(blobs)
-    b.ellipse((560, -260, 1360, 520), fill=acc)
-    b.ellipse((-320, 520, 520, 1360), fill=acc2)
-    b.ellipse((300, 380, 900, 980), fill=mix(acc, acc2, 0.5))
-    blobs = blobs.filter(ImageFilter.GaussianBlur(190))
-    img = Image.blend(img, blobs, 0.62)
-    # film grain
-    noise = Image.effect_noise((S, S), 28).convert("RGB")
-    img = Image.blend(img, noise, 0.045)
-    # dotted grid
-    d = ImageDraw.Draw(img)
-    for x in range(30, S, 40):
-        for y in range(30, S, 40):
-            d.point((x, y), fill=(255, 255, 255))
+    img = Image.new("RGB", (S, S), CANVAS)
+    tint = Image.new("RGB", (S, S), (0, 0, 0))
+    ImageDraw.Draw(tint).ellipse((520, -520, 1500, 380), fill=acc)
+    img = Image.blend(img, tint.filter(ImageFilter.GaussianBlur(220)), 0.16)
     return img.convert("RGBA")
 
 
-def glass(base, box, radius=26, tint=(255, 255, 255), alpha=22, border=46):
+def glass(base, box, radius=22, fill=CARD, border=30, **_):
     x0, y0, x1, y1 = [int(v) for v in box]
-    region = base.crop((x0, y0, x1, y1)).filter(ImageFilter.GaussianBlur(22))
-    over = Image.new("RGBA", region.size, tint + (alpha,))
-    region = Image.alpha_composite(region.convert("RGBA"), over)
-    mask = Image.new("L", region.size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, x1 - x0 - 1, y1 - y0 - 1), radius=radius, fill=255)
-    base.paste(region, (x0, y0), mask)
     ov = Image.new("RGBA", base.size, (0, 0, 0, 0))
     od = ImageDraw.Draw(ov)
-    od.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=radius, outline=(255, 255, 255, border), width=2)
-    od.line((x0 + radius, y0 + 1, x1 - radius, y0 + 1), fill=(255, 255, 255, 90), width=1)
+    od.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=radius, fill=fill + (255,))
+    od.rounded_rectangle((x0, y0, x1 - 1, y1 - 1), radius=radius, outline=(255, 255, 255, border), width=1)
+    od.line((x0 + radius, y0 + 1, x1 - radius, y0 + 1), fill=(255, 255, 255, 16), width=1)
     base.alpha_composite(ov)
     return ImageDraw.Draw(base)
 
 
 def tile(base, x, y, sz, ch, acc, acc2):
-    t = Image.new("RGBA", (sz, sz))
-    td = ImageDraw.Draw(t)
-    for i in range(sz):
-        td.line((0, i, sz, i), fill=mix(acc, acc2, i / sz) + (255,))
-    m = Image.new("L", (sz, sz), 0)
-    ImageDraw.Draw(m).rounded_rectangle((0, 0, sz - 1, sz - 1), radius=int(sz * 0.3), fill=255)
-    base.paste(t, (int(x), int(y)), m)
+    ov = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    od.rounded_rectangle((x, y, x + sz - 1, y + sz - 1), radius=int(sz * 0.28), fill=acc + (34,),
+                         outline=acc + (90,), width=1)
+    base.alpha_composite(ov)
     d = ImageDraw.Draw(base)
     f = font("bold", int(sz * 0.46))
     w = d.textlength(ch, font=f)
-    d.text((x + (sz - w) / 2, y + sz * 0.2), ch, font=f, fill=(255, 255, 255, 255))
+    d.text((x + (sz - w) / 2, y + sz * 0.2), ch, font=f, fill=acc + (255,))
 
 
 def pill(base, x, y, text, f, fg, bg):
@@ -107,32 +95,38 @@ def pill(base, x, y, text, f, fg, bg):
 
 def card(base, box, it, rank, acc, acc2, big=False):
     x0, y0, x1, y1 = box
-    d = glass(base, box, radius=26, alpha=26 if big else 18, border=70 if big else 40)
-    sz = 64 if big else 50
+    glass(base, box, fill=CARD_S if big else CARD, border=40 if big else 28)
+    sz = 60 if big else 48
     tile(base, x0 + 22, y0 + 22, sz, (it["name"].strip() or "?")[0].upper(), acc, acc2)
     d = ImageDraw.Draw(base)
-    fr = font("bold", 22)
-    d.text((x1 - 22 - d.textlength(rank, font=fr), y0 + 22), rank, font=fr, fill=acc + (230,))
+    fr = font("semi", 20)
+    d.text((x1 - 22 - d.textlength(rank, font=fr), y0 + 24), rank, font=fr, fill=acc + (255,) if big else SUB + (255,))
     tw = x1 - x0 - 44
     fn = font("bold", 30 if big else 24)
     fd = font("reg", 21 if big else 18)
     y = y0 + 22 + sz + 16
     for ln in wrap(d, it["name"], fn, tw)[:2]:
-        d.text((x0 + 22, y), fit(d, ln, fn, tw), font=fn, fill=(255, 255, 255, 255))
+        d.text((x0 + 22, y), fit(d, ln, fn, tw), font=fn, fill=TXT + (255,))
         y += fn.size + 6
     for ln in wrap(d, it.get("desc", ""), fd, tw)[:2]:
-        d.text((x0 + 22, y), fit(d, ln, fd, tw), font=fd, fill=(205, 208, 222, 255))
+        d.text((x0 + 22, y), fit(d, ln, fd, tw), font=fd, fill=SUB + (255,))
         y += fd.size + 5
-    px, py = x0 + 22, y1 - 22 - 30
-    fb = font("semi", 17)
+    meta = []
     if it.get("stars"):
-        px += pill(base, px, py, "★ " + kfmt(it["stars"]), fb, (255, 255, 255, 255), acc + (210,)) + 8
+        meta.append("★ " + kfmt(it["stars"]))
     if it.get("badge"):
-        pill(base, px, py, str(it["badge"]), fb, (255, 255, 255, 235), (255, 255, 255, 38))
+        meta.append(str(it["badge"]))
+    if meta:
+        fm = font("med", 17)
+        ov = Image.new("RGBA", base.size, (0, 0, 0, 0))
+        ImageDraw.Draw(ov).line((x0 + 22, y1 - 50, x1 - 22, y1 - 50), fill=(255, 255, 255, 22), width=1)
+        base.alpha_composite(ov)
+        d = ImageDraw.Draw(base)
+        d.text((x0 + 22, y1 - 38), "  ·  ".join(meta), font=fm, fill=SUB + (255,))
 
 
 def build(c, out):
-    acc = hex2rgb(c.get("accent", "#F59E0B"))
+    acc = hex2rgb(c.get("accent", "#4CC2FF"))
     acc2 = hex2rgb(c.get("accent2", "#8B5CF6"))
     base = background(acc, acc2, c.get("title", "x"))
     d = ImageDraw.Draw(base)
@@ -143,18 +137,7 @@ def build(c, out):
     x = pad
     if num:
         fnum = font("bold", 168)
-        g = Image.new("RGBA", (S, S), (0, 0, 0, 0))
-        ImageDraw.Draw(g).text((pad, 18), num, font=fnum, fill=acc + (255,))
-        base.alpha_composite(g.filter(ImageFilter.GaussianBlur(24)))
-        # gradient number
-        mask = Image.new("L", (S, S), 0)
-        ImageDraw.Draw(mask).text((pad, 18), num, font=fnum, fill=255)
-        grad = Image.new("RGBA", (S, S))
-        gd = ImageDraw.Draw(grad)
-        for yy in range(0, 240):
-            gd.line((0, yy, S, yy), fill=mix((255, 255, 255), acc, min(1, yy / 200)) + (255,))
-        base.paste(grad, (0, 0), mask)
-        d = ImageDraw.Draw(base)
+        d.text((pad, 18), num, font=fnum, fill=acc + (255,))
         x = pad + d.textlength(num, font=fnum) + 22
     ft = font("bold", 50)
     lines = wrap(d, rest, ft, S - x - pad)[:2]
@@ -164,7 +147,7 @@ def build(c, out):
         ty += 58
     if c.get("subtitle"):
         d.text((x, ty + 6), fit(d, c["subtitle"], font("med", 24), S - x - pad), font=font("med", 24),
-               fill=(215, 218, 230, 255))
+               fill=SUB + (255,))
     if c.get("date"):
         fdt = font("med", 20)
         d.text((S - pad - d.textlength(c["date"], font=fdt), 30), c["date"], font=fdt, fill=(200, 203, 215, 200))
@@ -203,14 +186,14 @@ def build(c, out):
     d = ImageDraw.Draw(base)
     if c.get("cmd"):
         cy0 = S - 112
-        glass(base, (pad, cy0, S - pad, cy0 + 58), radius=29, alpha=30, border=60)
+        glass(base, (pad, cy0, S - pad, cy0 + 58), radius=14, fill=(16, 17, 22), border=34)
         d = ImageDraw.Draw(base)
         fm = font("mono", 22)
         d.text((pad + 24, cy0 + 16), "$", font=fm, fill=acc + (255,))
-        d.text((pad + 48, cy0 + 16), fit(d, c["cmd"], fm, W - 80), font=fm, fill=(240, 242, 250, 255))
+        d.text((pad + 48, cy0 + 16), fit(d, c["cmd"], fm, W - 80), font=fm, fill=TXT + (255,))
     fm2 = font("med", 22)
     lab = "@anvarov_si"
-    d.text((S - pad - d.textlength(lab, font=fm2), S - 44), lab, font=fm2, fill=(220, 222, 235, 220))
+    d.text((S - pad - d.textlength(lab, font=fm2), S - 44), lab, font=fm2, fill=SUB + (255,))
     base.convert("RGB").save(out, "PNG", optimize=True)
     return out
 

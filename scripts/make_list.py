@@ -59,69 +59,86 @@ def tile(d, x, y, sz, name, col):
 
 
 def build(c, out):
-    img = Image.new("RGB", (S, S), (17, 17, 20))
-    d = ImageDraw.Draw(img)
-    pad = 56
-    d.text((pad, 46), c["title"], font=font("bold", 58), fill=(255, 255, 255))
-    if c.get("subtitle"):
-        d.text((pad, 120), c["subtitle"], font=font("med", 28), fill=(150, 152, 165))
-    lab = "@anvarov_si"
-    fm = font("med", 24)
-    d.text((S - pad - d.textlength(lab, font=fm), 128), lab, font=fm, fill=(120, 122, 135))
-    top, bottom = 190, S - 40
-    k = 0
+    """Channel style: same background, rubric pill, title and footer as make_square.py,
+    with the compilation shown inside an app window (tier list or numbered list)."""
+    from make_square import layout
+    import make_scenes as ms
+    cc = dict(c)
+    cc.setdefault("tag", "Dasturchilar uchun")
+    cc.setdefault("accent", "#F59E0B")
+    cc.setdefault("bg", "circuit")
+    cc.setdefault("bg_opacity", 0.13)
+    base, acc, box = layout(cc)
+    pad, top, ww, wh = box
+    win, d = ms.window(ww, wh, c.get("window_title", c.get("subtitle", "")), acc)
+    BGc, PANEL, LINE, TXT = ms.BG, ms.PANEL, ms.LINE, ms.TXT
+    SUB = (150, 155, 175)
+    x0, y0, x1, y1 = 22, 84, ww - 22, wh - 22
+
+    def tile_acc(x, y, sz, name, strength):
+        col = ms.mix(PANEL, acc, strength)
+        d.rounded_rectangle((x, y, x + sz, y + sz), radius=int(sz * 0.26), fill=col + (255,))
+        ch = (name.strip() or "?")[0].upper()
+        f = font("bold", int(sz * 0.48))
+        w = d.textlength(ch, font=f)
+        d.text((x + (sz - w) / 2, y + sz * 0.2), ch, font=f, fill=(255, 255, 255, 255))
+
     if c.get("tiers"):
         tiers = c["tiers"]
-        gap = 14
-        rh = (bottom - top - gap * (len(tiers) - 1)) / len(tiers)
+        gap = 12
+        rh = (y1 - y0 - gap * (len(tiers) - 1)) / len(tiers)
+        strengths = [1.0, 0.62, 0.38, 0.25, 0.18]
         for i, t in enumerate(tiers):
-            y0 = int(top + i * (rh + gap))
-            y1 = int(y0 + rh)
-            d.rounded_rectangle((pad, y0, S - pad, y1), radius=18, fill=(30, 30, 36))
-            col = TIER_COL.get(t["label"].upper(), (200, 200, 210))
-            d.rounded_rectangle((pad, y0, pad + 150, y1), radius=18, fill=col)
-            d.rectangle((pad + 130, y0, pad + 150, y1), fill=col)
-            fl = font("bold", 96)
-            w = d.textlength(t["label"], font=fl)
-            d.text((pad + 75 - w / 2, (y0 + y1) / 2 - 60), t["label"], font=fl, fill=(20, 20, 24))
+            ty0 = y0 + i * (rh + gap)
+            ty1 = ty0 + rh
+            d.rounded_rectangle((x0, ty0, x1, ty1), radius=16, fill=PANEL + (255,), outline=LINE + (255,), width=2)
+            st = strengths[min(i, len(strengths) - 1)]
+            lab_col = ms.mix(PANEL, acc, st)
+            d.rounded_rectangle((x0, ty0, x0 + 96, ty1), radius=16, fill=lab_col + (255,))
+            d.rectangle((x0 + 80, ty0, x0 + 96, ty1), fill=lab_col + (255,))
+            fl = font("bold", 58)
+            lw = d.textlength(t["label"], font=fl)
+            d.text((x0 + 48 - lw / 2, (ty0 + ty1) / 2 - 38), t["label"], font=fl, fill=(255, 255, 255, 255))
             items = t["items"][:3]
-            cw = (S - pad - (pad + 170) - 10) / 3
+            cw = (x1 - (x0 + 110)) / 3
             for j, it in enumerate(items):
-                x = pad + 175 + j * cw
-                sz = 64
-                ty = (y0 + y1) / 2 - sz / 2
-                tile(d, int(x), int(ty), sz, it["name"], TILE[k % len(TILE)])
-                k += 1
+                x = x0 + 112 + j * cw
+                sz = 54
                 tw = cw - sz - 22
-                fn, fdsc = font("semi", 24), font("reg", 19)
+                fn, fdsc = font("semi", 22), font("reg", 18)
                 nl = wrap2(d, it["name"], fn, tw)
                 dl = wrap2(d, it.get("desc", ""), fdsc, tw)
-                block = len(nl) * 29 + 6 + len(dl) * 24
-                yy = (y0 + y1) / 2 - block / 2
+                block = len(nl) * 27 + 4 + len(dl) * 23
+                yy = (ty0 + ty1) / 2 - block / 2
+                tile_acc(int(x), int((ty0 + ty1) / 2 - sz / 2), sz, it["name"], 0.35 + 0.5 * st)
                 for ln in nl:
-                    d.text((x + sz + 12, yy), ln, font=fn, fill=(240, 240, 245)); yy += 29
-                yy += 6
+                    d.text((x + sz + 12, yy), ln, font=fn, fill=TXT + (255,)); yy += 27
+                yy += 4
                 for ln in dl:
-                    d.text((x + sz + 12, yy), ln, font=fdsc, fill=(150, 152, 165)); yy += 24
+                    d.text((x + sz + 12, yy), ln, font=fdsc, fill=SUB + (255,)); yy += 23
     else:
         items = c["items"][:8]
         cols = 2 if len(items) > 4 else 1
         rows = (len(items) + cols - 1) // cols
-        gap = 14
-        rh = min(200, (bottom - top - gap * (rows - 1)) / rows)
-        top = top + ((bottom - top) - (rows * rh + gap * (rows - 1))) / 2
-        cw = (S - 2 * pad - gap * (cols - 1)) / cols
+        gap = 12
+        rh = (y1 - y0 - gap * (rows - 1)) / rows
+        cw = (x1 - x0 - gap * (cols - 1)) / cols
         for i, it in enumerate(items):
-            r, cidx = i % rows, i // rows
-            x0, y0 = pad + cidx * (cw + gap), top + r * (rh + gap)
-            d.rounded_rectangle((x0, y0, x0 + cw, y0 + rh), radius=18, fill=(30, 30, 36))
-            sz = int(min(76, rh - 30))
-            ty = y0 + (rh - sz) / 2
-            tile(d, int(x0 + 18), int(ty), sz, it["name"], TILE[i % len(TILE)])
-            tx, tw = x0 + 18 + sz + 16, cw - sz - 60
-            d.text((tx, ty), f"{i + 1}. " + fit(d, it["name"], font("semi", 28), tw - 40), font=font("semi", 28), fill=(240, 240, 245))
-            d.text((tx, ty + 42), fit(d, it.get("desc", ""), font("reg", 22), tw), font=font("reg", 22), fill=(150, 152, 165))
-    img.save(out, "PNG", optimize=True)
+            r, ci = i % rows, i // rows
+            rx0, ry0 = x0 + ci * (cw + gap), y0 + r * (rh + gap)
+            d.rounded_rectangle((rx0, ry0, rx0 + cw, ry0 + rh), radius=16, fill=PANEL + (255,), outline=LINE + (255,), width=2)
+            sz = int(min(56, rh - 24))
+            tile_acc(int(rx0 + 16), int(ry0 + (rh - sz) / 2), sz, it["name"], 0.85)
+            tx, tw = rx0 + 16 + sz + 14, cw - sz - 46
+            fn, fdsc = font("semi", 24 if cols == 2 else 28), font("reg", 19 if cols == 2 else 22)
+            num = f"{i + 1}. "
+            d.text((tx, ry0 + rh / 2 - 30), num, font=fn, fill=acc + (255,))
+            nw = d.textlength(num, font=fn)
+            d.text((tx + nw, ry0 + rh / 2 - 30), fit(d, it["name"], fn, tw - nw), font=fn, fill=TXT + (255,))
+            d.text((tx, ry0 + rh / 2 + 4), fit(d, it.get("desc", ""), fdsc, tw), font=fdsc, fill=SUB + (255,))
+    img = base.copy()
+    img.alpha_composite(win, (pad, top))
+    img.convert("RGB").save(out, "PNG", optimize=True)
     return out
 
 

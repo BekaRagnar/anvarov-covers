@@ -45,6 +45,8 @@ def plabel(p):
 
 
 def fmt_val(v, unit):
+    if unit == "%":
+        return f"{v:.1f}%"
     if v >= 100:
         return f"{v:.0f}{unit}"
     if v >= 10:
@@ -63,47 +65,46 @@ def nice_max(v):
 
 
 class Mono:
-    """Fritsch–Carlson monotone cubic interpolation over the non-null tail of a series."""
+    """Monotone cubic (Fritsch–Carlson, non-uniform x) through known points.
+    Built from a dense list with None gaps, or from sparse anchors [(x, y), ...]."""
 
-    def __init__(self, vals):
-        self.start = next((i for i, v in enumerate(vals) if v is not None), None)
-        if self.start is None:
+    def __init__(self, vals=None, anchors=None):
+        if anchors is None:
+            anchors = [(i, v) for i, v in enumerate(vals) if v is not None]
+        anchors = sorted(anchors)
+        self.xs = [a[0] for a in anchors]
+        self.ys = [a[1] for a in anchors]
+        self.start = self.xs[0] if anchors else None
+        self.end = self.xs[-1] if anchors else None
+        n = len(self.xs)
+        if n < 2:
+            self.m = [0.0] * n
             return
-        y = [v for v in vals[self.start:]]
-        for i in range(1, len(y)):
-            if y[i] is None:
-                y[i] = y[i - 1]
-        self.y = y
-        n = len(y)
-        d = [y[i + 1] - y[i] for i in range(n - 1)]
+        h = [self.xs[i + 1] - self.xs[i] for i in range(n - 1)]
+        dl = [(self.ys[i + 1] - self.ys[i]) / h[i] for i in range(n - 1)]
         m = [0.0] * n
-        if n > 1:
-            m[0], m[-1] = d[0], d[-1]
-            for i in range(1, n - 1):
-                m[i] = 0.0 if d[i - 1] * d[i] <= 0 else (d[i - 1] + d[i]) / 2
-            for i in range(n - 1):
-                if d[i] == 0:
-                    m[i] = m[i + 1] = 0.0
-                else:
-                    a, b = m[i] / d[i], m[i + 1] / d[i]
-                    s = a * a + b * b
-                    if s > 9:
-                        tau = 3 / math.sqrt(s)
-                        m[i], m[i + 1] = tau * a * d[i], tau * b * d[i]
-        self.m = m
+        m[0], m[-1] = dl[0], dl[-1]
+        for i in range(1, n - 1):
+            if dl[i - 1] * dl[i] <= 0:
+                m[i] = 0.0
+            else:
+                w1, w2 = 2 * h[i] + h[i - 1], h[i] + 2 * h[i - 1]
+                m[i] = (w1 + w2) / (w1 / dl[i - 1] + w2 / dl[i])
+        self.m, self.h = m, h
 
     def __call__(self, t):
-        if self.start is None or t < self.start:
+        if self.start is None or t < self.start - 1e-9:
             return None
-        x = t - self.start
-        n = len(self.y)
-        if n == 1:
-            return self.y[0]
-        i = min(int(x), n - 2)
-        h = x - i
-        y0, y1, m0, m1 = self.y[i], self.y[i + 1], self.m[i], self.m[i + 1]
-        h2, h3 = h * h, h * h * h
-        return (2 * h3 - 3 * h2 + 1) * y0 + (h3 - 2 * h2 + h) * m0 + (-2 * h3 + 3 * h2) * y1 + (h3 - h2) * m1
+        if t >= self.end:
+            return self.ys[-1]
+        if len(self.xs) == 1:
+            return self.ys[0]
+        i = max(k for k in range(len(self.xs) - 1) if self.xs[k] <= t)
+        hh = self.h[i]
+        s = (t - self.xs[i]) / hh
+        y0, y1, m0, m1 = self.ys[i], self.ys[i + 1], self.m[i] * hh, self.m[i + 1] * hh
+        s2, s3 = s * s, s * s * s
+        return (2 * s3 - 3 * s2 + 1) * y0 + (s3 - 2 * s2 + s) * m0 + (-2 * s3 + 3 * s2) * y1 + (s3 - s2) * m1
 
 
 def ease(x):
@@ -114,7 +115,17 @@ class Renderer:
     def __init__(self, c):
         self.c = c
         self.W, self.H = c.get("size", [1920, 1080])
-        self.funcs = [Mono(s["values"]) for s in c["series"]]
+        idx = {p: i for i, p in enumerate(c["periods"])}
+        self.funcs = []
+        self.anchor_x = []
+        for s_ in c["series"]:
+            if s_.get("points"):
+                anc = [(idx[p], float(v)) for p, v in s_["points"] if p in idx]
+                self.funcs.append(Mono(anchors=anc))
+                self.anchor_x.append([a[0] for a in anc])
+            else:
+                self.funcs.append(Mono(s_["values"]))
+                self.anchor_x.append([])
         self.cols = [hex2rgb(s["color"]) for s in c["series"]]
         self.n = len(c["periods"])
         self.label_y = {}
@@ -180,6 +191,11 @@ class Renderer:
                 pts.append(((X(ti) - ox) * SS, (Y(v) - oy) * SS))
             if len(pts) >= 2:
                 ld.line(pts, fill=col + (255,), width=5 * SS, joint="curve")
+            for ax in self.anchor_x[self.funcs.index(f)]:
+                if ax <= t:
+                    cx, cy = (X(ax) - ox) * SS, (Y(f(ax)) - oy) * SS
+                    rr = 6 * SS
+                    ld.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=col + (255,))
             ends.append([Y(f(t)), X(t), s, f(t), col])
         glow = layer.resize((layer.width // 4, layer.height // 4)).filter(ImageFilter.GaussianBlur(4)).resize(layer.size)
         a = glow.getchannel("A").point(lambda v: int(v * 0.55))

@@ -6,6 +6,7 @@ Used automatically by make_square.py / make_anim.py when cover.json has
 Extra optional fields in cover.json:
   "alert": "ALERT" | "LEAK" | "CVE" | "PATCH" ...   (short label, default ALERT)
   "lines": ["184 965 karta · CVV bilan", "26 ta tashkilot tekshirilgan"]  (up to 3 short REAL facts)
+  "icon": leak|breach|cve|patch|scam|alert|card|ai|phone|password  (vector illustration; default by alert)
 """
 import os
 
@@ -61,6 +62,16 @@ def render(c, t=1.0, cursor_on=True):
         d.line((0, y, S, y), fill=(14, 22, 20))
     pad = 72
 
+    try:
+        from term_icons import render_png
+        ill = render_png(c, 270)
+        glow_l = Image.new("RGB", (S, S), (0, 0, 0))
+        ImageDraw.Draw(glow_l).ellipse((660, 90, 1020, 450), fill=(20, 90, 70))
+        img = Image.blend(img, glow_l.filter(ImageFilter.GaussianBlur(90)), 0.35)
+        img.paste(ill, (S - pad - 270, 135), ill)
+        d = ImageDraw.Draw(img)
+    except Exception as e:  # illustration is optional
+        print("illustration skipped:", e)
     prompt = "$ anvarov --news --kiber"
     meta = f"> {date_iso(c)} · {c.get('alert', 'ALERT').upper()}"
     title = c["title"]
@@ -86,14 +97,14 @@ def render(c, t=1.0, cursor_on=True):
     fm = mono(28, True)
     m_txt, m_done = take(meta)
     y = 330
-    d.text((pad, y), m_txt, font=fm, fill=RED if "ALERT" in meta or "LEAK" in meta else GREEN_D)
-    y += 64
+    d.text((pad, y), m_txt, font=fm, fill=RED if any(k in meta for k in ("ALERT", "LEAK", "BREACH", "SCAM")) else GREEN_D)
+    y += 70
 
     # title size to fit <= 5 lines
-    for size in (60, 54, 48, 44, 40):
+    for size in (58, 52, 48, 44, 40):
         ft = mono(size, True)
         lines = wrap(d, title, ft, S - 2 * pad)
-        if len(lines) <= 5:
+        if len(lines) <= 4:
             break
     t_txt, t_done = take(title)
     # render typed part of the wrapped lines

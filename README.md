@@ -70,4 +70,4 @@ Requires the repository secret `TELEGRAM_BOT_TOKEN` (Settings → Secrets and va
 
 ## Стиль «терминал» для кибербезопасности
 
-Если в cover.json `"tag": "Kiberxavfsizlik"` (или `"style": "terminal"`), `make_square.py` и `make_anim.py` рисуют обложку в стиле консоли (`scripts/make_terminal.py`, шрифт JetBrains Mono в `scripts/fonts/`). Анимация — заголовок печатается, курсор мигает. Доп. поля: `"alert"` (LEAK, BREACH, CVE, PATCH, SCAM, ALERT) и `"lines"` — до 3 коротких фактов.
+Если в cover.json `"tag": "Kiberxavfsizlik"` (или `"style": "terminal"`), `make_square.py` и `make_anim.py` рисуют обложку в стиле консоли (`scripts/make_terminal.py`, шрифт JetBrains Mono в `scripts/fonts/`). Анимация — заголовок печатается, курсор мигает. Доп. поля: `"alert"` (LEAK, BREACH, CVE, PATCH, SCAM, ALERT) и `"lines"` — до 3 коротких фактов. Поле `"icon"` — векторная иллюстрация справа сверху (`scripts/term_icons.py`): leak, breach, cve, patch, scam, alert, card, ai, phone, password; по умолчанию выбирается по `alert`.

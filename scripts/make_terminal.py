@@ -139,7 +139,6 @@ def render(c, t=1.0, cursor_on=True):
 
     fo = mono(26)
     d.line((pad, S - 112, S - pad, S - 112), fill=(30, 60, 50), width=2)
-    d.text((pad, S - 86), "ANVAROV", font=mono(26, True), fill=TEXT)
     lab = "@anvarov_si"
     d.text((S - pad - d.textlength(lab, font=fo), S - 86), lab, font=fo, fill=GREEN)
     return img

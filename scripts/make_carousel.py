@@ -107,8 +107,6 @@ def slide(c, sl, idx, total, out):
             py += 38
 
     ff = font("bold", 28)
-    d.ellipse((pad, S - 62, pad + 20, S - 42), fill=acc + (255,))
-    d.text((pad + 32, S - 69), "ANVAROV", font=ff, fill=(255, 255, 255, 255))
     fm2 = font("med", 24)
     lab = "@anvarov_si" + ("  ·  davomi →" if idx < total else "")
     d.text((S - pad - d.textlength(lab, font=fm2), S - 66), lab, font=fm2, fill=(170, 175, 195, 255))

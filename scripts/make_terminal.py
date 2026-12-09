@@ -75,7 +75,7 @@ def render(c, t=1.0, cursor_on=True):
         d = ImageDraw.Draw(img)
     except Exception as e:  # illustration is optional
         print("illustration skipped:", e)
-    prompt = "$ anvarov --news --kiber"
+    prompt = "$ news --kiber"
     meta = f"> {date_iso(c)} · {c.get('alert', 'ALERT').upper()}"
     title = c["title"]
     facts = [f"[!] {x}" for x in (c.get("lines") or [])[:3]]

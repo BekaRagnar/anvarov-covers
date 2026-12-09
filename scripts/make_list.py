@@ -79,6 +79,7 @@ def build(c, out):
     cc.setdefault("accent", "#F59E0B")
     cc.setdefault("bg", "circuit")
     cc.setdefault("bg_opacity", 0.13)
+    cc.setdefault("hide_tag", True)
     title = cc.get("title", "")
     cc["title"] = ""
     base, acc, box = layout(cc)
@@ -101,7 +102,7 @@ def build(c, out):
         lines = wrap(d0, (num + " " + rest).strip(), fb, S_ - 2 * pad)
         if len(lines) <= 2:
             break
-    y = 140
+    y = 96
     for li, ln in enumerate(lines[:2]):
         x = pad
         if li == 0 and num and ln.startswith(num):

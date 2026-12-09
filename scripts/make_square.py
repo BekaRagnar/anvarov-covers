@@ -54,9 +54,10 @@ def layout(c):
 
     ft = font("semi", 26)
     tag = c.get("tag", "Yangilik").upper()
-    tw = d.textlength(tag, font=ft)
-    d.rounded_rectangle((pad, 64, pad + tw + 44, 114), radius=25, fill=acc + (255,))
-    d.text((pad + 22, 73), tag, font=ft, fill=(255, 255, 255, 255))
+    if not c.get("hide_tag"):
+        tw = d.textlength(tag, font=ft)
+        d.rounded_rectangle((pad, 64, pad + tw + 44, 114), radius=25, fill=acc + (255,))
+        d.text((pad + 22, 73), tag, font=ft, fill=(255, 255, 255, 255))
     if c.get("date"):
         fdt = font("med", 24)
         dw = d.textlength(c["date"], font=fdt)

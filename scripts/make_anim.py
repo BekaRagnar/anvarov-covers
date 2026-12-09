@@ -17,6 +17,20 @@ FPS = 24
 
 
 def build(c, out, seconds=7.0):
+    import make_terminal as mt
+    if mt.is_terminal(c):
+        total = int(seconds * FPS)
+        anim = max(FPS, total - 2 * FPS)
+        with tempfile.TemporaryDirectory() as tmp:
+            for i in range(total):
+                t = min(1.0, i / anim)
+                blink = (i // (FPS // 2)) % 2 == 0 if t >= 1.0 else True
+                mt.render(c, t, blink).save(f"{tmp}/f{i:04d}.png")
+            subprocess.run([
+                "ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/f%04d.png",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
+                "-movflags", "+faststart", "-an", out], check=True)
+        return out
     base, acc, box = layout(c)
     scene = c.get("scene", {})
     total = int(seconds * FPS)

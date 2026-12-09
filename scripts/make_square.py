@@ -97,6 +97,10 @@ def frame(base, acc, box, scene, t=1.0, dy=0):
 
 
 def build(c, out):
+    import make_terminal as mt
+    if mt.is_terminal(c):
+        mt.render(c, 1.0, True).save(out, "PNG", optimize=True)
+        return out
     base, acc, box = layout(c)
     frame(base, acc, box, c.get("scene", {})).convert("RGB").save(out, "PNG", optimize=True)
     return out

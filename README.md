@@ -66,3 +66,8 @@ Requires the repository secret `TELEGRAM_BOT_TOKEN` (Settings → Secrets and va
 2. Push to main. The workflow sends it and commits `queue/<same name>.result.json`:
    `{"ok": true, "message_id": 47, "link": "https://t.me/anvarov_si/47"}` or `{"ok": false, "error": "..."}`
 3. Poll `git pull` (or the raw URL) for the result file, usually 20–60 s.
+
+
+## Стиль «терминал» для кибербезопасности
+
+Если в cover.json `"tag": "Kiberxavfsizlik"` (или `"style": "terminal"`), `make_square.py` и `make_anim.py` рисуют обложку в стиле консоли (`scripts/make_terminal.py`, шрифт JetBrains Mono в `scripts/fonts/`). Анимация — заголовок печатается, курсор мигает. Доп. поля: `"alert"` (LEAK, BREACH, CVE, PATCH, SCAM, ALERT) и `"lines"` — до 3 коротких фактов.

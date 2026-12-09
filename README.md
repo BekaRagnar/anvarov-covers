@@ -75,3 +75,7 @@ Requires the repository secret `TELEGRAM_BOT_TOKEN` (Settings → Secrets and va
 ## Полупрозрачный фон
 
 `scripts/backgrounds.py` добавляет на задний план обложки и анимации тематическую картинку с прозрачностью. Поле `"bg"`: matrix, circuit, network, globe, waves, none (по умолчанию выбирается по рубрике). Поле `"bg_image"` — путь к своей картинке в репо (обрезается под квадрат, тонируется в цвет рубрики, плавно уходит в прозрачность к заголовку). `"bg_opacity"` — прозрачность (0.22 для узоров, 0.28 для картинки).
+
+## Подборки «Dasturchilar uchun»
+
+`scripts/make_list.py list.json out.png` — картинка-подборка: рейтинг S/A/B (`tiers`) или нумерованный список (`items`, до 8). У пунктов `name` и `desc`; вместо логотипов — цветные плитки с первой буквой.

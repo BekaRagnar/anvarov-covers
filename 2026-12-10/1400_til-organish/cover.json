@@ -1,0 +1,56 @@
+{
+ "tag": "Qo'llanma",
+ "title": "AI bilan til o'rganish: kuniga 15 daqiqa",
+ "accent": "#A855F7",
+ "date": "10.12.2026",
+ "bg": "waves",
+ "scene": {
+  "type": "voice",
+  "app": "Gemini Live",
+  "items": [
+   "Let's talk about your work day. What do you do in the morning?",
+   "Gapiring — xatolarni suhbat oxirida ko'rsataman"
+  ]
+ },
+ "slides": [
+  {
+   "title": "1-qadam: 5 daqiqa — yangi so'zlar",
+   "text": "Gemini chatida bugungi so'zlarni oling. Qavs ichini o'zingizga moslang.",
+   "prompt": "Men [ingliz] tilini [B1] darajada o'rganyapman. Bugun uchun [ish va ofis] mavzusida 10 ta foydali so'z ber: tarjimasi, misol gap va talaffuz izohi bilan. Oxirida 3 savollik mini test tuz."
+  },
+  {
+   "title": "2-qadam: 7 daqiqa — jonli suhbat",
+   "text": "Gemini ilovasida pastdagi Live tugmasini bosing va ovoz bilan gaplashing.",
+   "bullets": [
+    "Avval rolni ovoz bilan ayting (promt pastda)",
+    "Gemini gapirayotganda gapirib, uni bo'lishingiz mumkin",
+    "Uyalmang: xato qilish — mashqning bir qismi"
+   ],
+   "prompt": "Sen mening [ingliz] tili suhbatdoshimsan. Faqat [inglizcha], sodda gapir, menga savollar ber va bugungi 10 so'zni ishlat. Xatolarimni darhol emas, suhbat oxirida ayt."
+  },
+  {
+   "title": "3-qadam: 3 daqiqa — xatolar tahlili",
+   "text": "Suhbatdan keyin shu chatga yozing va xatolaringizni yig'ib oling.",
+   "prompt": "Suhbatimdagi 5 ta asosiy xatoni jadvalda ko'rsat: men aytgan variant, to'g'ri variant, qisqa qoida. Ertaga shu xatolar bo'yicha 5 ta mashq tayyorla."
+  },
+  {
+   "title": "Haftalik reja",
+   "text": "Qisqa, lekin har kuni. Natijani o'zingiz sezasiz.",
+   "bullets": [
+    "Dushanba–juma: 15 daqiqalik rejim",
+    "Shanba: erkin mavzuda 15 daqiqa suhbat",
+    "Yakshanba: hafta so'zlaridan 20 savollik test",
+    "Shubhali qoidani lug'atdan tekshiring"
+   ]
+  },
+  {
+   "title": "Saqlab qo'ying",
+   "text": "Mashqni har kuni bir vaqtda qiling — odat tez shakllanadi.",
+   "bullets": [
+    "So'zlar promti",
+    "Suhbat promti",
+    "Xatolar tahlili promti"
+   ]
+  }
+ ]
+}

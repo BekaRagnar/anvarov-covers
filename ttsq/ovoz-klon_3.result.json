@@ -1,0 +1,5 @@
+{
+ "ok": true,
+ "out": "voice/ovoz-klon_3.wav",
+ "model": "gemini-3.8-flash-tts"
+}

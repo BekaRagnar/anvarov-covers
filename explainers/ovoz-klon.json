@@ -2,21 +2,60 @@
  "slug": "ovoz-klon",
  "voice": "Algenib",
  "scenes": [
-  {"type": "wave", "tag": "KIBERXAVFSIZLIK", "t1": "OVOZINGIZNI", "t2": "NUSXALASH MUMKIN", "acc": "#E5484D",
-   "note1": "3 soniyalik yozuv kifoya.", "note2": "McAfee tadqiqoti ma'lumotlari.",
-   "say": "Firibgarlar endi ovozingizni nusxalay oladi. Buning uchun ularga atigi uch soniyalik yozuv kifoya."},
-  {"type": "pipeline", "tag": "SUN'IY INTELLEKT", "t1": "AI QANDAY", "t2": "ISHLAYDI?", "acc": "#4CC2FF",
-   "note1": "Tembr, ohang va tezlikni o'rganadi.", "note2": "So'ng istalgan matnni sizning ovozingizda aytadi.",
-   "say": "Sun'iy intellekt ovozingizdagi tembr, ohang va nutq tezligini o'rganadi. So'ng istalgan matnni xuddi siz kabi gapiradi."},
-  {"type": "match", "tag": "TADQIQOT", "t1": "85%", "t2": "O'XSHASHLIK", "acc": "#B48CFF",
-   "note1": "3 soniyalik yozuvdan olingan nusxa.", "note2": "70% odam farqni sezishiga ishonmaydi.",
-   "say": "McAfee tadqiqotida uch soniyalik yozuvdan sakson besh foiz o'xshash nusxa olingan. Odamlarning yetmish foizi esa asl ovozni nusxadan ajrata olishiga ishonmaydi."},
-  {"type": "call", "tag": "FIRIBGARLIK SXEMASI", "t1": "TANISH OVOZ,", "t2": "SOXTA QO'NG'IROQ", "acc": "#FF8A4C",
-   "note1": "Ovoz tanish — lekin bu AI.", "note2": "Shoshiltirish — firibgarlik belgisi.",
-   "say": "Sxema oddiy. Yaqiningiz ovozida qo'ng'iroq keladi: muammoga tushdim, tezda pul o'tkaz."},
-  {"type": "checklist", "tag": "HIMOYA", "t1": "QANDAY", "t2": "HIMOYALANISH?", "acc": "#5DE38A",
-   "items": ["Oilaviy maxfiy kod so'z", "O'zingiz qayta qo'ng'iroq qiling", "Ovozli xabarlarni ochiq tarqatmang"],
-   "note1": "@anvarov_si", "note2": "AI va kiberxavfsizlik — o'zbek tilida.",
-   "say": "Qanday himoyalanish mumkin? Oilada maxfiy kod so'z kelishib oling. Shoshilinch pul so'ralsa, o'zingiz qayta qo'ng'iroq qiling. Ovozli xabarlaringizni ochiq tarqatmang. Anvarov kanalida AI va kiberxavfsizlik haqida o'zbek tilida."}
+  {
+   "type": "wave",
+   "tag": "KIBERXAVFSIZLIK",
+   "t1": "OVOZINGIZNI",
+   "t2": "NUSXALASH MUMKIN",
+   "acc": "#E5484D",
+   "note1": "3 soniyalik yozuv kifoya.",
+   "note2": "McAfee tadqiqoti ma'lumotlari.",
+   "say": "Firibgarlar endi ovozingizni nusxalay oladi. Buning uchun ularga atigi uch soniyalik yozuv kifoya."
+  },
+  {
+   "type": "pipeline",
+   "tag": "SUN'IY INTELLEKT",
+   "t1": "AI QANDAY",
+   "t2": "ISHLAYDI?",
+   "acc": "#4CC2FF",
+   "note1": "Tembr, ohang va tezlikni o'rganadi.",
+   "note2": "So'ng istalgan matnni sizning ovozingizda aytadi.",
+   "say": "Sun'iy intellekt ovozingizdagi tembr, ohang va nutq tezligini o'rganadi. So'ng istalgan matnni xuddi siz kabi gapiradi."
+  },
+  {
+   "type": "match",
+   "tag": "TADQIQOT",
+   "t1": "85%",
+   "t2": "O'XSHASHLIK",
+   "acc": "#B48CFF",
+   "note1": "3 soniyalik yozuvdan olingan nusxa.",
+   "note2": "70% odam farqni sezishiga ishonmaydi.",
+   "say": "McAfee tadqiqotida uch soniyalik yozuvdan sakson besh foiz o'xshash nusxa olingan. Odamlarning yetmish foizi esa asl ovozni nusxadan ajrata olishiga ishonmaydi."
+  },
+  {
+   "type": "call",
+   "tag": "FIRIBGARLIK SXEMASI",
+   "t1": "TANISH OVOZ,",
+   "t2": "SOXTA QO'NG'IROQ",
+   "acc": "#FF8A4C",
+   "note1": "Ovoz tanish — lekin bu AI.",
+   "note2": "Shoshiltirish — firibgarlik belgisi.",
+   "say": "Sxema oddiy. Yaqiningiz ovozida qo'ng'iroq keladi: muammoga tushdim, tezda pul o'tkaz."
+  },
+  {
+   "type": "checklist",
+   "tag": "HIMOYA",
+   "t1": "QANDAY",
+   "t2": "HIMOYALANISH?",
+   "acc": "#5DE38A",
+   "items": [
+    "Oilaviy maxfiy kod so'z",
+    "O'zingiz qayta qo'ng'iroq qiling",
+    "Ovozli xabarlarni ochiq tarqatmang"
+   ],
+   "note1": "Shoshiltirishsa — to'xtang va tekshiring.",
+   "note2": "Ovoz tanish bo'lsa ham, avval ishonch hosil qiling.",
+   "say": "Qanday himoyalanish mumkin? Oilada maxfiy kod so'z kelishib oling. Shoshilinch pul so'ralsa, o'zingiz qayta qo'ng'iroq qiling. Ovozli xabarlaringizni ochiq tarqatmang."
+  }
  ]
 }

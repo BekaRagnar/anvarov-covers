@@ -272,6 +272,7 @@ def main(cfg_path, out):
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out],
                           stdin=subprocess.PIPE)
+    prev = None
     for i, (s, L) in enumerate(zip(scenes, lens)):
         acc = hx(s.get("acc", "#4CC2FF"))
         base = base_layer(acc)
@@ -285,10 +286,16 @@ def main(cfg_path, out):
             DIAGRAMS[s["type"]](d, s, acc, t, L)
             note(d, s, acc, t)
             img.alpha_composite(ov)
-            # fade in/out between scenes
-            if t < 0.2 or t > L - 0.2:
-                k = min(t, L - t) / 0.2
-                img = Image.blend(Image.new("RGBA", (W, H), CANVAS + (255,)), img, max(0, min(1, k)))
+            # smooth crossfade from the previous scene's last frame (no dip to black)
+            xf = 0.35
+            if t < xf:
+                k = ease(t / xf)
+                src = prev if prev is not None else Image.new("RGBA", (W, H), CANVAS + (255,))
+                img = Image.blend(src, img, k)
+            elif i == n - 1 and t > L - 0.4:
+                img = Image.blend(Image.new("RGBA", (W, H), CANVAS + (255,)), img, max(0.0, (L - t) / 0.4))
+            if fidx == frames - 1:
+                prev = img.copy()
             ff.stdin.write(img.convert("RGB").tobytes())
     ff.stdin.close()
     ff.wait()

@@ -1,6 +1,6 @@
 # Ovozli video-explainerlar — mavzular
 
-Jadval: seshanba va shanba — AI, payshanba — kiberxavfsizlik (IB). Nashr 17:57 (Toshkent), tayyorlash — bir kun oldin kechqurun.
+Jadval: seshanba va shanba — AI, payshanba — kiberxavfsizlik (IB). Nashr 16:30 (Toshkent), tayyorlash — bir kun oldin kechqurun.
 Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sha; aks holda ro'yxatdan birinchi ishlatilmaganini ol.
 
 ## AI (seshanba, shanba)

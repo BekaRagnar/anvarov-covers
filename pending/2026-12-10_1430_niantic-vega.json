@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "photo",
+ "media": "2026-12-10/1430_niantic-vega.png",
+ "caption": "🌍 Pokemon Go yaratuvchilari real dunyoning aniq 3D xaritasini quradigan AI model taqdim etdi\n\nNiantic Spatial (Pokemon Go muallifi Niantic'dan ajralib chiqqan kompaniya) Vega modelini ko'rsatdi. Generativ \"dunyo modellari\"dan farqli o'laroq, u real kamera va sensor ma'lumotlariga tayanadi.\n\n➤ Lidar bilan zavodni skanerlash oylab cho'ziladi — Vega 360° videodan bir necha daqiqada 3D model quradi, avvalgi tizimdan ~25 barobar tez\n➤ San-Fransisko 3D modeli bir dam olish kunlarida qurilgan\n➤ Surat qayerda olinganini o'rtacha 17 sm aniqlikda topadi, obyektlarni oddiy so'z bilan qidiradi\n➤ Flexion roboti Niantic ma'lumotlarida o'rgatilganda 98%, sintetik ma'lumotda 94% holatda vazifani bajargan\n➤ Qo'llanilishi: sanoat, qurilish va data-markazlar monitoringi, GPS'siz robot navigatsiyasi\n\nVega'ga Pokemon Go o'yinchilari ixtiyoriy yuborgan skanlar tajribasi ham asos bo'lgan.\n\nManba: MIT Technology Review\n\n🔗 https://www.nianticspatial.com/en/products/reconstruct\n\n#AI #3D #Robotlar\n\n@anvarov_si"
+}

@@ -1,0 +1,23 @@
+# Ovozli video-explainerlar — mavzular
+
+Jadval: seshanba va shanba — AI, payshanba — kiberxavfsizlik (IB). Nashr 17:57 (Toshkent), tayyorlash — bir kun oldin kechqurun.
+Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sha; aks holda ro'yxatdan birinchi ishlatilmaganini ol.
+
+## AI (seshanba, shanba)
+- [ ] ChatGPT qanday "o'ylaydi": tokenlar va keyingi so'zni bashorat qilish
+- [ ] Nega AI "gallyutsinatsiya" qiladi va javobni qanday tekshirish kerak
+- [ ] AI yaratgan rasmni qanday aniqlash mumkin: SynthID va C2PA belgilari
+- [ ] Kvant kompyuter va Bitcoin: 292 s → 21 s (Google Quantum AI, dekabr 2026)
+- [ ] AI poygasi: ChatGPT, Gemini, Claude — kim tezroq o'syapti (Similarweb)
+- [ ] AI agentlar: chat-bot va agentning farqi (QwenWork, Grok, ChatGPT misolida)
+
+## Kiberxavfsizlik (payshanba)
+- [ ] Telegram akkaunt qanday o'g'irlanadi ("ovoz bering" havolasi) va bulutli parol
+- [ ] QR-kod orqali fishing
+- [ ] Deepfake videoqo'ng'iroq: "rahbar" pul so'raydi
+- [ ] Nega SMS-kodni hech kimga aytmaslik kerak ("bankdan qo'ng'iroq" sxemasi)
+- [ ] Ochiq Wi-Fi xavfi va VPN
+- [ ] Parollar: oddiy parol va uzun ibora qancha vaqtda buziladi
+
+## Chiqarilganlar
+- 2026-12-11 · IB · Ovoz klonlash (3 soniya, McAfee) · explainers/ovoz-klon.json

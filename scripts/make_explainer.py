@@ -244,7 +244,109 @@ def d_checklist(d, s, acc, t, L):
             d.text((box[0] + 130, ty), ln, font=f, fill=WHITE + (int(255 * a),)); ty += 48
 
 
-DIAGRAMS = {"wave": d_wave, "pipeline": d_pipeline, "match": d_match, "call": d_call, "checklist": d_checklist}
+# ---- generic diagrams (for automated topics) ------------------------------
+
+def d_steps(d, s, acc, t, L):
+    """s["items"]: 2-4 short steps shown as a numbered vertical flow."""
+    card(d, CARD_BOX)
+    items = s.get("items", [])[:4]
+    n = max(1, len(items))
+    span = max(0.6, (L - 1.2) / n)
+    gap = (CARD_BOX[3] - CARD_BOX[1] - 80) / n
+    for k, it in enumerate(items):
+        a = ease((t - 0.5 - k * span) / 0.4)
+        yy = CARD_BOX[1] + 40 + k * gap
+        cx, cy = CARD_BOX[0] + 80, yy + gap / 2 - 10
+        if k < n - 1:
+            d.line((cx, cy + 36, cx, cy + gap - 36), fill=(255, 255, 255, 30), width=3)
+        if a <= 0:
+            d.ellipse((cx - 32, cy - 32, cx + 32, cy + 32), outline=DIM, width=3)
+            continue
+        d.ellipse((cx - 32, cy - 32, cx + 32, cy + 32), fill=acc + (int(255 * a),))
+        num = str(k + 1)
+        f = font("bold", 34)
+        d.text((cx - d.textlength(num, font=f) / 2, cy - 22), num, font=f, fill=CANVAS)
+        tf = font("semi", 38)
+        lines = wrap(d, it, tf, CARD_BOX[2] - CARD_BOX[0] - 190)[:2]
+        ty = cy - 24 * len(lines) + int((1 - a) * 14)
+        for ln in lines:
+            d.text((cx + 70, ty), ln, font=tf, fill=WHITE + (int(255 * a),)); ty += 48
+
+
+def d_stat(d, s, acc, t, L):
+    """s["value"] (number), s["unit"], s["label"], optional s["compare"]: [[label, value], ...]."""
+    card(d, CARD_BOX)
+    x0, x1 = CARD_BOX[0] + 50, CARD_BOX[2] - 50
+    p = ease((t - 0.3) / 2.0)
+    v = float(s.get("value", 0))
+    txt = (f"{v * p:,.0f}" if v >= 10 else f"{v * p:.1f}").replace(",", " ") + s.get("unit", "")
+    f = font("bold", 150)
+    d.text((x0, CARD_BOX[1] + 50), txt, font=f, fill=acc)
+    d.text((x0, CARD_BOX[1] + 230), s.get("label", ""), font=font("semi", 36), fill=MUTED)
+    rows = s.get("compare", [])[:3]
+    if rows:
+        mx = max(float(r[1]) for r in rows) or 1
+        for k, (lab, val) in enumerate(rows):
+            a = ease((t - 1.0 - k * 0.5) / 0.6)
+            yy = CARD_BOX[1] + 340 + k * 130
+            d.text((x0, yy), str(lab), font=font("reg", 30), fill=WHITE)
+            d.rounded_rectangle((x0, yy + 48, x1, yy + 78), 15, fill=(32, 35, 45))
+            w = (x1 - x0) * (float(val) / mx) * a
+            col = acc if k == 0 else (120, 128, 146)
+            if w > 30:
+                d.rounded_rectangle((x0, yy + 48, x0 + w, yy + 78), 15, fill=col)
+
+
+def d_compare(d, s, acc, t, L):
+    """s["left"]: {"title", "items"}, s["right"]: {"title", "items"} — bad vs good."""
+    card(d, CARD_BOX)
+    mid = (CARD_BOX[0] + CARD_BOX[2]) / 2
+    d.line((mid, CARD_BOX[1] + 40, mid, CARD_BOX[3] - 40), fill=(255, 255, 255, 26), width=1)
+    for side, (key, col, mark) in enumerate([("left", (229, 72, 77), "×"), ("right", acc, "✓")]):
+        blk = s.get(key, {})
+        x = CARD_BOX[0] + 40 if side == 0 else mid + 30
+        wmax = mid - CARD_BOX[0] - 70
+        a0 = ease((t - 0.3 - side * 1.2) / 0.5)
+        d.text((x, CARD_BOX[1] + 40), blk.get("title", ""), font=font("bold", 40), fill=col + (int(255 * a0),))
+        y = CARD_BOX[1] + 120
+        for k, it in enumerate(blk.get("items", [])[:4]):
+            a = ease((t - 0.6 - side * 1.2 - k * 0.35) / 0.4)
+            if a <= 0:
+                continue
+            d.text((x, y), mark, font=font("bold", 34), fill=col + (int(255 * a),))
+            for ln in wrap(d, it, font("reg", 32), wmax - 44)[:3]:
+                d.text((x + 40, y), ln, font=font("reg", 32), fill=WHITE + (int(255 * a),)); y += 42
+            y += 26
+
+
+def d_chat(d, s, acc, t, L):
+    """s["messages"]: [["them"|"me", text], ...] — chat/SMS bubbles appearing one by one."""
+    card(d, CARD_BOX)
+    msgs = s.get("messages", [])[:4]
+    span = max(0.7, (L - 1.0) / max(1, len(msgs)))
+    y = CARD_BOX[1] + 50
+    for k, (who, text) in enumerate(msgs):
+        a = ease((t - 0.4 - k * span) / 0.35)
+        if a <= 0:
+            break
+        f = font("reg", 34)
+        maxw = (CARD_BOX[2] - CARD_BOX[0]) * 0.72
+        lines = wrap(d, text, f, maxw - 50)[:4]
+        bw = max(d.textlength(ln, font=f) for ln in lines) + 50
+        bh = 30 + 44 * len(lines)
+        if who == "me":
+            x1 = CARD_BOX[2] - 40; x0 = x1 - bw; fill = acc + (int(230 * a),); tc = CANVAS + (int(255 * a),)
+        else:
+            x0 = CARD_BOX[0] + 40; x1 = x0 + bw; fill = (40, 44, 56, int(255 * a)); tc = WHITE + (int(255 * a),)
+        yy = y + int((1 - a) * 16)
+        d.rounded_rectangle((x0, yy, x1, yy + bh), 24, fill=fill)
+        for j, ln in enumerate(lines):
+            d.text((x0 + 25, yy + 15 + j * 44), ln, font=f, fill=tc)
+        y += bh + 28
+
+
+DIAGRAMS = {"wave": d_wave, "pipeline": d_pipeline, "match": d_match, "call": d_call, "checklist": d_checklist,
+            "steps": d_steps, "stat": d_stat, "compare": d_compare, "chat": d_chat}
 
 
 def main(cfg_path, out):

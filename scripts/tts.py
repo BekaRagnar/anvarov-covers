@@ -4,7 +4,7 @@
 Result: ttsq/<name>.result.json {"ok": true, "out": ..., "model": ...} or {"ok": false, "error": ...}
 Keys only from env: GEMINI_API_KEY, ELEVENLABS_API_KEY.
 """
-import base64, glob, json, os, urllib.error, urllib.request, wave
+import base64, glob, io, json, os, urllib.error, urllib.request, wave
 
 GEM = "https://generativelanguage.googleapis.com/v1beta"
 GEM_MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
@@ -18,6 +18,22 @@ def post(url, body, headers, raw=False):
             return r.read() if raw else json.load(r)
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:400]}")
+
+
+def write_clean_wav(raw, mime, out):
+    """Gemini may return raw PCM (audio/L16;rate=24000) or a full WAV that carries trailing
+    metadata chunks (SynthID/C2PA). Keep only the audio samples, so no metadata gets played as noise."""
+    if raw[:4] == b"RIFF":
+        with wave.open(io.BytesIO(raw)) as r:
+            ch, sw, rate = r.getnchannels(), r.getsampwidth(), r.getframerate()
+            pcm = r.readframes(r.getnframes())
+    else:
+        ch, sw, rate = 1, 2, 24000
+        if "rate=" in mime:
+            rate = int(mime.split("rate=")[1].split(";")[0])
+        pcm = raw
+    with wave.open(out, "wb") as w:
+        w.setnchannels(ch); w.setsampwidth(sw); w.setframerate(rate); w.writeframes(pcm)
 
 
 def gemini(job):
@@ -36,15 +52,10 @@ def gemini(job):
         try:
             d = post(f"{GEM}/models/{m}:generateContent", body, {"x-goog-api-key": key})
             part = d["candidates"][0]["content"]["parts"][0]["inlineData"]
-            pcm = base64.b64decode(part["data"])
-            rate = 24000
-            mt = part.get("mimeType", "")
-            if "rate=" in mt:
-                rate = int(mt.split("rate=")[1].split(";")[0])
+            raw = base64.b64decode(part["data"])
             out = job["out"]
             os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-            with wave.open(out, "wb") as w:
-                w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
+            write_clean_wav(raw, part.get("mimeType", ""), out)
             return m
         except Exception as e:
             errs.append(f"{m}: {e}")

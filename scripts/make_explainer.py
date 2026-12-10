@@ -259,7 +259,7 @@ def main(cfg_path, out):
     parts = []
     for i, (p, L) in enumerate(zip(clips, lens)):
         o = f"{tmp}/a{i}.wav"
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", p, "-af", f"adelay=200|200,apad=whole_dur={L:.3f}",
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", p, "-af", f"afade=t=in:d=0.01,areverse,afade=t=in:d=0.04,areverse,adelay=200|200,apad=whole_dur={L:.3f}",
                         "-ar", "48000", "-ac", "1", o], check=True)
         parts.append(o)
     lst = f"{tmp}/list.txt"

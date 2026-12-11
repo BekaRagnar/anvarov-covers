@@ -7,7 +7,7 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - [ ] ChatGPT qanday "o'ylaydi": tokenlar va keyingi so'zni bashorat qilish
 - [ ] Nega AI "gallyutsinatsiya" qiladi va javobni qanday tekshirish kerak
 - [ ] AI yaratgan rasmni qanday aniqlash mumkin: SynthID va C2PA belgilari
-- [ ] Kvant kompyuter va Bitcoin: 292 s → 21 s (Google Quantum AI, dekabr 2026)
+- [x] Kvant kompyuter va Bitcoin: 292 s → 21 s (Google Quantum AI, dekabr 2026)
 - [ ] AI poygasi: ChatGPT, Gemini, Claude — kim tezroq o'syapti (Similarweb)
 - [ ] AI agentlar: chat-bot va agentning farqi (QwenWork, Grok, ChatGPT misolida)
 
@@ -21,3 +21,4 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 
 ## Chiqarilganlar
 - 2026-12-11 · IB · Ovoz klonlash (3 soniya, McAfee) · explainers/ovoz-klon.json
+- 2026-12-12 · AI · Kvant kompyuter va Bitcoin (21 s, Google Quantum AI) · explainers/kvant-bitcoin.json

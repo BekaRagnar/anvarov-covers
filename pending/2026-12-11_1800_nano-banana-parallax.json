@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-11/1800_nano-banana-parallax.mp4",
+ "caption": "🍌 Google AI agentlar uchun \"nano-banana-parallax\" skill'ini chiqardi: Awwwards darajasidagi saytlar promptdan\n\nGemini jamoasi GitHub'dagi DemoLab'da yangi skill'ni ochiq e'lon qildi. U kodlovchi agentga Nano Banana 3 yordamida ko'p qatlamli 4K rasmlar va 2.5D parallaks effektli saytlar yaratishni o'rgatadi.\n\nQanday ishlaydi:\n➤ Nano Banana sahnani yaratadi va uni alohida qatlamlarga ajratadi: osmon, tog'lar, o'rmon, old plan\n➤ Skroll qilganda qatlamlar turli tezlikda harakatlanib, chuqurlik hissini beradi\n➤ Agent animatsiya, matn va sahnalar orasidagi o'tishlarni qiladi, keyin Playwright bilan natijani vizual tekshiradi\n\nClaude Code, Codex, Cursor va boshqa agentlarda ishlaydi. O'rnatish:\nnpx skills add google-gemini/demolab --skill nano-banana-parallax\n\nKerak bo'ladi: Node.js va Gemini API kaliti (rasm generatsiyasi alohida pullik bo'lishi mumkin).\n\n💡 Maslahat: 4K qatlamlar sahifani og'irlashtiradi — mobil tezlikni albatta tekshiring.\n\n🔗 https://github.com/google-gemini/demolab\n\n#AI #Dasturchilar #Gemini\n\n@anvarov_si"
+}

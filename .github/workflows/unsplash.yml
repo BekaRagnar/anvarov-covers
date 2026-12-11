@@ -1,0 +1,34 @@
+name: Unsplash photos
+
+on:
+  push:
+    branches: [main]
+    paths: ["photoq/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: photo-queue
+  cancel-in-progress: false
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch photos
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+        run: python3 scripts/unsplash.py
+      - name: Save results
+        run: |
+          git config user.name "anvarov-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A photoq 2>/dev/null || true
+          for f in photoq/*.result.json; do o=$(python3 -c "import json;print(json.load(open('$f')).get('out') or '')"); [ -n "$o" ] && [ -f "$o" ] && git add "$o"; done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Unsplash photos"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1

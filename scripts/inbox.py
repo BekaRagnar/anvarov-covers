@@ -57,6 +57,9 @@ def latest_unapproved(drafts):
 def main():
     if not TOKEN:
         print("no token"); return
+    if not os.path.exists("inbox/bot.json"):
+        me = call("getMe").get("result", {})
+        save("inbox/bot.json", {"username": me.get("username"), "name": me.get("first_name")})
     offset = int(open("inbox/offset.txt").read().strip()) if os.path.exists("inbox/offset.txt") else 0
     res = call("getUpdates", offset=offset, timeout=0, allowed_updates=json.dumps(["message"]))
     if not res.get("ok"):

@@ -52,7 +52,7 @@ def render(c):
     d.text((S - X - d.textlength(h, font=small), S - 88), h, font=small, fill=(200, 204, 214))
     cr = c.get("credit", "")
     if cr:  # tiny, faint credit right under the handle
-        cf = font("reg", 17)
-        d.text((S - X - d.textlength(cr, font=cf), S - 50), cr, font=cf, fill=(255, 255, 255, 95))
+        cf = font("reg", 14)
+        d.text((S - X - d.textlength(cr, font=cf), S - 48), cr, font=cf, fill=(255, 255, 255, 55))
     img.alpha_composite(ov)
     return img.convert("RGB")

@@ -1,36 +1,47 @@
 name: Bot inbox + scheduled publishing
 
+# GitHub's cron never fired for this repo, so the job is started by dispatch
+# (hourly by the "bot news" Claude task, 08–23 Tashkent) and then polls every minute
+# for ~58 minutes: bot messages, "ok" approvals and due timed posts.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/10 * * * *"
   workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How long to keep polling"
+        default: "58"
 
 permissions:
   contents: write
 
 concurrency:
   group: bot-inbox
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   inbox:
     runs-on: ubuntu-latest
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@v4
-      - name: Read bot inbox
+      - name: Poll loop
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: python3 scripts/inbox.py
-      - name: Publish due approved posts
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: python3 scripts/scheduler.py
-      - name: Save
+          MINUTES: ${{ github.event.inputs.minutes || '1' }}
         run: |
           git config user.name "anvarov-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A inbox pending queue 2>/dev/null || true
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Bot inbox / scheduled publish"
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
-          exit 1
+          end=$(( $(date +%s) + MINUTES*60 ))
+          while :; do
+            git pull -q --rebase origin main || true
+            python3 scripts/inbox.py || true
+            python3 scripts/scheduler.py || true
+            git add -A inbox pending queue 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Bot inbox / scheduled publish"
+              for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+            fi
+            [ $(date +%s) -ge $end ] && break
+            sleep 60
+          done

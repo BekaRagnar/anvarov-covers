@@ -51,8 +51,8 @@ def render(c):
     h = "@anvarov_si"
     d.text((S - X - d.textlength(h, font=small), S - 88), h, font=small, fill=(200, 204, 214))
     cr = c.get("credit", "")
-    if cr:
-        cf = font("reg", 20)
-        d.text((S - X - d.textlength(cr, font=cf), 40), cr, font=cf, fill=(230, 232, 238, 200))
+    if cr:  # tiny, faint credit right under the handle
+        cf = font("reg", 17)
+        d.text((S - X - d.textlength(cr, font=cf), S - 50), cr, font=cf, fill=(255, 255, 255, 95))
     img.alpha_composite(ov)
     return img.convert("RGB")

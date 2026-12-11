@@ -117,6 +117,7 @@ def main():
         if item["kind"] == "news":
             call("sendMessage", chat_id=owner["chat_id"], reply_to_message_id=m["message_id"],
                  text="📥 Qabul qilindi. Bir soat ichida tekshirib, qoralamani yuboraman.")
+    os.makedirs("inbox", exist_ok=True)
     open("inbox/offset.txt", "w").write(str(offset))
 
 

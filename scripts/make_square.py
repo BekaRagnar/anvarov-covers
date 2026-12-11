@@ -99,6 +99,10 @@ def frame(base, acc, box, scene, t=1.0, dy=0):
 
 def build(c, out):
     import make_terminal as mt
+    if c.get("style") == "photo" and c.get("photo"):
+        import make_photo_cover
+        make_photo_cover.render(c).save(out, "PNG")
+        return out
     if mt.is_terminal(c):
         mt.render(c, 1.0, True).save(out, "PNG", optimize=True)
         return out

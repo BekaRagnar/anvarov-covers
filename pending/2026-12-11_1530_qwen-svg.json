@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "photo",
+ "media": "2026-12-11/1530_qwen-svg.png",
+ "caption": "🧩 Alibaba Qwen-SVG: rasm, animatsiya, matn va ovoz — bitta SVG fayl ichida\n\nQwen jamoasi Qwen-SVG'ni taqdim etdi — tasvir, animatsiya, matn va hatto ovozni piksel emas, kod ko'rinishida yaratadigan eksperimental AI tizim. Natija bitta SVG faylda saqlanadi va to'g'ridan-to'g'ri brauzerda ishlaydi.\n\nTo'rt qism:\n➤ CodeImage — vektor shakllar va gradientlardan rasm\n➤ CodeVideo — CSS va SVG orqali animatsiya\n➤ CodeLanguage — tahrirlanadigan matn va xattotlik\n➤ CodeAudio — nutq va musiqa raqamli koeffitsientlar ko'rinishida; fayl ichidagi JavaScript dekoder ovozni brauzerda tiklaydi\n\n💡 Asosiy afzallik: sahnani qayta generatsiya qilmasdan, kodda kerakli elementni (rang, joylashuv, subtitr) o'zgartirish mumkin.\n\nCheklovlar: hozircha oddiy 2D vektor animatsiyalar; model va API ochiq e'lon qilinmagan — texnik hisobot va demo fayllar bor.\n\n🔗 https://github.com/QwenLM/Qwen-SVG\n\n#AI #Qwen #SVG\n\n@anvarov_si"
+}

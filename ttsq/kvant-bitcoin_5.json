@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Nima qilish kerak? Vahimaga berilmang: Bitcoin dasturchilari post-kvant imzolar ustida ishlamoqda. Bir manzilni qayta ishlatmang va hamyon dasturini yangilab boring.",
+ "out": "voice/kvant-bitcoin_5.wav"
+}

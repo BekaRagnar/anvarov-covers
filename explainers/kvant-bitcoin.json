@@ -1,0 +1,68 @@
+{
+ "slug": "kvant-bitcoin",
+ "voice": "Algenib",
+ "scenes": [
+  {
+   "type": "stat",
+   "tag": "KVANT KOMPYUTER",
+   "t1": "21 SONIYA",
+   "t2": "BITCOIN KALITIGA",
+   "acc": "#E5484D",
+   "value": 21,
+   "unit": " s",
+   "label": "Kalitni tiklash vaqti (nazariy baho)",
+   "compare": [["13 ta ulangan kvant kompyuter", 21], ["1 ta kvant kompyuter", 292]],
+   "note1": "Google Quantum AI hisob-kitobi.",
+   "note2": "Avvalgi baho — 292 soniya edi.",
+   "say": "Google Quantum AI tadqiqotchilari hisobicha, kelajakdagi kvant kompyuterlar Bitcoin kalitini yigirma bir soniyada tiklashi mumkin. Avvalgi baho ikki yuz to'qson ikki soniya edi."
+  },
+  {
+   "type": "steps",
+   "tag": "QANDAY ISHLAYDI",
+   "t1": "XAVF QAYERDA",
+   "t2": "PAYDO BO'LADI?",
+   "acc": "#4CC2FF",
+   "items": ["Pul jo'natasiz — ochiq kalit ko'rinadi", "Blokka tushguncha ~10 daqiqa", "Kvant kompyuter maxfiy kalitni izlaydi"],
+   "note1": "Xavfli oyna — tasdiqlanishgacha.",
+   "note2": "Bitcoin bloki o'rtacha 10 daqiqada chiqadi.",
+   "say": "Pul jo'natganingizda ochiq kalitingiz tarmoqda ko'rinadi. Tranzaksiya blokka tushguncha o'rtacha o'n daqiqa o'tadi. Nazariy hujum aynan shu oraliqda maxfiy kalitni topishga urinadi."
+  },
+  {
+   "type": "stat",
+   "tag": "TADQIQOT",
+   "t1": "ULGURISH",
+   "t2": "EHTIMOLI",
+   "acc": "#B48CFF",
+   "value": 96,
+   "unit": "%",
+   "label": "10 daqiqa ichida ulgurish ehtimoli",
+   "compare": [["Yangi baho", 96], ["Avvalgi baho", 61]],
+   "note1": "61% dan 96% gacha oshdi.",
+   "note2": "Hisob bir necha mashinani ulashga asoslangan.",
+   "say": "Yangi hisobda hujumning o'n daqiqa ichida ulgurish ehtimoli oltmish bir foizdan to'qson olti foizga oshgan."
+  },
+  {
+   "type": "compare",
+   "tag": "HAQIQAT",
+   "t1": "BU HALI",
+   "t2": "NAZARIYA",
+   "acc": "#5DE38A",
+   "left": {"title": "KERAK", "items": ["13 ta kvant kompyuter", "Har birida 1457 mantiqiy kubit"]},
+   "right": {"title": "BUGUN", "items": ["Willow chipi: 105 kubit", "Bunday mashina yo'q"]},
+   "note1": "Bunday kompyuter hali qurilmagan.",
+   "note2": "Maqola hali ekspertlar tekshiruvidan o'tmagan.",
+   "say": "Lekin bu hali nazariya: bunday kompyuter bugun mavjud emas. Google'ning Willow chipida bor-yo'g'i bir yuz besh kubit bor."
+  },
+  {
+   "type": "checklist",
+   "tag": "XULOSA",
+   "t1": "NIMA",
+   "t2": "QILISH KERAK?",
+   "acc": "#FF8A4C",
+   "items": ["Vahimaga berilmang", "Bir manzilni qayta ishlatmang", "Hamyon dasturini yangilab boring"],
+   "note1": "Post-kvant himoya tayyorlanmoqda.",
+   "note2": "Manba: Google Quantum AI, Bitcoin Magazine.",
+   "say": "Nima qilish kerak? Vahimaga berilmang: Bitcoin dasturchilari post-kvant imzolar ustida ishlamoqda. Bir manzilni qayta ishlatmang va hamyon dasturini yangilab boring."
+  }
+ ]
+}

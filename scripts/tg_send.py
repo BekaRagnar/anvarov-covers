@@ -143,6 +143,18 @@ def send(job):
         if isinstance(cmd, dict):
             return cmd
         return run(cmd)
+    if kind == "text":
+        if not TOKEN:
+            return {"ok": False, "error": "secret TELEGRAM_BOT_TOKEN is not set"}
+        txt = "/tmp/text.txt"
+        with open(txt, "w", encoding="utf-8") as f:
+            f.write(job.get("caption") or job.get("text", ""))
+        cmd = ["curl", "-sS", "--max-time", "60", f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+               "--form-string", f"chat_id={job.get('chat_id', '@anvarov_si')}", "-F", f"text=<{txt}",
+               "--form-string", "disable_web_page_preview=true"]
+        if job.get("format") == "html":
+            cmd += ["--form-string", "parse_mode=HTML"]
+        return run(cmd)
     if kind not in METHODS:
         return {"ok": False, "error": f"unknown kind {kind}"}
     if not TOKEN:
@@ -198,6 +210,15 @@ def main():
                 res["deleted"] = True
         except Exception as e:  # noqa: BLE001
             res = {"ok": False, "error": f"{type(e).__name__}: {e}"[:300]}
+        if res.get("ok") and job.get("draft_for"):
+            dp = "inbox/drafts.json"
+            try:
+                drafts = json.load(open(dp, encoding="utf-8"))
+            except Exception:
+                drafts = []
+            drafts.append({"message_id": res["message_id"], "pending": job["draft_for"]})
+            os.makedirs("inbox", exist_ok=True)
+            json.dump(drafts[-50:], open(dp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         json.dump(res, open(result_path, "w", encoding="utf-8"), ensure_ascii=False)
         print(path, "->", json.dumps(res, ensure_ascii=False))
         done += 1

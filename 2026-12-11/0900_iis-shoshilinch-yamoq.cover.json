@@ -1,0 +1,11 @@
+{
+  "tag": "Kiberxavfsizlik",
+  "style": "terminal",
+  "title": "Microsoft IIS uchun ikkinchi shoshilinch yamoq chiqardi",
+  "accent": "#E5484D",
+  "alert": "PATCH",
+  "icon": "patch",
+  "bg": "matrix",
+  "date": "11.12.2026",
+  "lines": ["CVE-2026-105519", "Hujumlarda foydalanilmoqda", "~1,97 mln IIS server ochiq"]
+}

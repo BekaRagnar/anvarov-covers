@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "animation",
+ "media": "2026-12-11/1130_gemini-transcribe.mp4",
+ "caption": "🎙 Google 8 soatlik yozuvni bir urinishda matnga aylantiradigan AI chiqardi\n\nGoogle 10-dekabr kuni ikki yangi nutqni matnga aylantirish modelini taqdim etdi:\n\n• Gemini Transcribe 1 — tayyor yozuvlar uchun: 8 soatgacha audio, 93 til, har bir so'z uchun vaqt belgisi, 15 daqiqagacha bo'lgan yozuvda 8 tagacha so'zlovchini ajratadi\n• Gemini Transcribe Live 1 — jonli efir va telefon qo'ng'iroqlari uchun: 88 til, shovqinli 8 kHz aloqada ham ishlaydi\n• Ikkalasiga 1 000 tagacha maxsus atama (ism, brend) qo'shish mumkin\n\nKompaniya ma'lumotiga ko'ra, eski Gemini 3.5 Transcribe'dan ~30% tezroq. Modellar Gemini API va Google AI Studio'da mavjud, Gemini ilovasi va YouTube subtitrlariga ham qo'shilmoqda.\n\n💬 Nega muhim: intervyu, dars yoki majlis yozuvini qo'lda yozib chiqish o'rniga bir necha daqiqada tayyor matn olasiz.\n\n🔗 Gemini Audio: https://deepmind.google/models/gemini-audio/\n\n#AI #Google #Gemini\n\n@anvarov_si"
+}

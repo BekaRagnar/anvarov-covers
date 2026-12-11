@@ -1,0 +1,13 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "slideshow",
+ "media": [
+  "2026-12-11/1400_pdf-konspekt/01.png",
+  "2026-12-11/1400_pdf-konspekt/02.png",
+  "2026-12-11/1400_pdf-konspekt/03.png",
+  "2026-12-11/1400_pdf-konspekt/04.png",
+  "2026-12-11/1400_pdf-konspekt/05.png",
+  "2026-12-11/1400_pdf-konspekt/06.png"
+ ],
+ "caption": "📚 Qalin kitob yoki uzun PDF'ni AI bilan konspekt qilish\n\nGemini Notebook (sobiq NotebookLM) faqat siz yuklagan manbalar asosida javob beradi va fikrlar yoniga manbaga havola qo'yadi. Bitta manba 500 000 so'zgacha, fayl 200 MB gacha bo'lishi mumkin.\n\nYangilik: 9-dekabrdan Gemini Notebook Gemini 4 modellarida ishlaydi — kompaniya ma'lumotiga ko'ra, xato javoblar 93% kamaygan (Google AI obunachilari uchun). 4 qadam va tayyor promtlar — slaydlarda.\n\n💡 Maslahat: muhim raqam va sanalarni havola orqali asl sahifada tekshiring — AI ham adashadi.\n\n🔗 Gemini Notebook: https://notebook.google.com\n🔗 Yo'riqnoma: https://support.google.com/gemininotebook/answer/16206563?hl=en\n\n👉 Slaydlarni varaqlang\n\n#AI #GeminiNotebook #Qollanma\n\n@anvarov_si"
+}

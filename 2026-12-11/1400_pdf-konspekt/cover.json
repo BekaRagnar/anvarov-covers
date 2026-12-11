@@ -1,0 +1,55 @@
+{
+ "tag": "Qo'llanma",
+ "title": "Kitob va PDF'ni AI bilan konspekt qilish",
+ "accent": "#A855F7",
+ "date": "11.12.2026",
+ "bg": "waves",
+ "scene": {
+  "type": "chat",
+  "app": "Gemini Notebook",
+  "items": [
+   {"role": "user", "text": "Kitobning boblar bo'yicha konspektini tuz: har bobdan 5 ta asosiy fikr"},
+   {"role": "ai", "text": "1-bob: 5 ta asosiy fikr, atamalar va misollar. Har bir fikr yonida manbaga havola [1]"}
+  ]
+ },
+ "slides": [
+  {
+   "title": "1-qadam: Daftar yarating",
+   "text": "notebook.google.com saytida Create new notebook ni bosing va Upload a source orqali PDF faylni yuklang.",
+   "bullets": [
+    "Bitta manba: 500 000 so'zgacha",
+    "Fayl hajmi: 200 MB gacha, sahifa cheklovi yo'q",
+    "Nusxa olishdan himoyalangan PDF yuklanmaydi"
+   ]
+  },
+  {
+   "title": "2-qadam: Konspektni so'rang",
+   "text": "Chat panelida manba xulosasi chiqadi. Keyin shu promtni yozing:",
+   "prompt": "Ushbu kitobning boblar bo'yicha konspektini tuz: har bir bobdan 5 ta asosiy fikr, muhim atamalar va bitta misol. Har bir fikrga manbadan iqtibos qo'sh. Javobni o'zbek tilida yoz."
+  },
+  {
+   "title": "3-qadam: Studio vositalari",
+   "text": "O'ng tomondagi Studio panelida konspektni tayyor hujjat va mashqlarga aylantiring.",
+   "bullets": [
+    "Reports → Document: tayyor hisobot",
+    "Mind Map: boblar xaritasi",
+    "Flashcards va Quiz: takrorlash uchun"
+   ]
+  },
+  {
+   "title": "4-qadam: Tekshiring",
+   "text": "AI hisobotida xato bo'lishi mumkin. Muhim raqam va sanalarni asl matndan tekshiring.",
+   "prompt": "Konspektdagi eng muhim 10 ta raqam, sana va ismni jadvalga chiqar. Har biriga manbadan aniq iqtibos ber."
+  },
+  {
+   "title": "Saqlab qo'ying",
+   "text": "Bir kitob — bir daftar. Keyin istalgan vaqtda savol berishingiz mumkin.",
+   "bullets": [
+    "PDF yuklash",
+    "Konspekt promti",
+    "Studio: Reports, Mind Map, Quiz",
+    "Raqamlarni tekshirish promti"
+   ]
+  }
+ ]
+}

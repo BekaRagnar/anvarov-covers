@@ -1,0 +1,6 @@
+{"tag": "Qiziq fakt", "title": "Broadcom AI chiplaridan 3,5 barobar ko'p pul ishladi", "accent": "#7C5CFF", "date": "11.12.2026", "bg": "circuit",
+ "scene": {"type": "stats", "app": "Broadcom · mlrd $", "items": [
+  {"label": "AI chiplar, 2025 Q4", "value": 6.5, "text": "6,5"},
+  {"label": "AI chiplar, 2026 Q4", "value": 22.3, "text": "22,3", "highlight": true},
+  {"label": "Umumiy daromad", "value": 35.4, "text": "35,4"},
+  {"label": "Prognoz: AI chiplar", "value": 26.0, "text": "26,0"}]}}

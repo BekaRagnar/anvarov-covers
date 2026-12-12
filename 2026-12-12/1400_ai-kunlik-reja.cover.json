@@ -1,0 +1,65 @@
+{
+ "tag": "Qo'llanma",
+ "title": "Shaxsiy AI-yordamchi: kunni 5 daqiqada rejalashtiring",
+ "accent": "#A855F7",
+ "date": "12.12.2026",
+ "bg": "network",
+ "scene": {
+  "type": "chat",
+  "app": "Gemini",
+  "items": [
+   {
+    "role": "user",
+    "text": "Bugungi vazifalarim: hisobot, 2 ta uchrashuv, sport. Reja tuz"
+   },
+   {
+    "role": "ai",
+    "text": "09:00 Hisobot (eng muhim) · 11:00 Uchrashuv · 13:00 Tushlik · 15:00 Uchrashuv · 18:30 Sport"
+   },
+   {
+    "role": "user",
+    "text": "Har kuni soat 7:00 da shunday reja yubor"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "title": "1-qadam: vazifalarni yozing",
+   "text": "Bugun qilinishi kerak bo'lgan hamma ishni tartibsiz bo'lsa ham bitta ro'yxatga yozing.",
+   "bullets": [
+    "Ish va shaxsiy vazifalar",
+    "Uchrashuvlar va ularning vaqti",
+    "Taxminiy davomiylik (30 daq, 1 soat)"
+   ]
+  },
+  {
+   "title": "2-qadam: ertalabki reja promti",
+   "text": "Ro'yxatni ChatGPT, Gemini yoki Claude'ga shu promt bilan yuboring.",
+   "prompt": "Mana bugungi vazifalarim: [ro'yxat]. Ish kunim 9:00-18:00. Ularni muhimligi va shoshilinchligi bo'yicha sarala, eng muhim 3 tasini ajrat va soatma-soat reja tuz. Har 90 daqiqada 10 daqiqa tanaffus va 20% bo'sh vaqt qoldir."
+  },
+  {
+   "title": "3-qadam: Gemini'da avtomatik reja",
+   "text": "Gemini Schedules funksiyasi bilan so'rovni har kuni o'zi bajaradigan qiling.",
+   "bullets": [
+    "gemini.google.com'da promt yozing",
+    "Oxiriga qo'shing: \"har ish kuni soat 7:00 da\"",
+    "Boshqarish: yon menyudagi Scheduled bo'limi",
+    "Bir vaqtda 10 tagacha jadval"
+   ]
+  },
+  {
+   "title": "4-qadam: kechki xulosa",
+   "text": "Kun oxirida 2 daqiqa ajrating va AI'dan ertangi kunga tayyorlanishni so'rang.",
+   "prompt": "Bugun quyidagilarni bajardim: [ro'yxat]. Bajarilmaganlar: [ro'yxat]. Qisqa xulosa qil, bajarilmaganlarni ertangi rejaga qo'sh va ertaga birinchi navbatda nima qilishimni ayt."
+  },
+  {
+   "title": "Saqlab qo'ying",
+   "text": "Ertalab 5 daqiqa reja, kechqurun 2 daqiqa xulosa — va kun nazoratda.",
+   "bullets": [
+    "Jadval uchun Gemini'da History yoqilgan bo'lishi kerak",
+    "Shaxsiy ma'lumotlarni (parol, karta) yozmang",
+    "Kanal: @anvarov_si"
+   ]
+  }
+ ]
+}

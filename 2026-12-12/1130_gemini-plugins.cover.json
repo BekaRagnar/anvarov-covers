@@ -1,0 +1,12 @@
+{
+  "tag": "Yangi vosita",
+  "title": "Gemini'da plaginlar: bitta @ bilan sayohat va biznes",
+  "accent": "#4C8DFF",
+  "date": "12.12.2026",
+  "bg": "network",
+  "scene": {"type": "chat", "app": "Gemini · Plaginlar", "items": [
+    {"role": "user", "text": "@Travel Toshkent–Istanbul reysini top va viza talabini tekshir"},
+    {"role": "ai", "text": "3 ta reys topdim. Viza talablarini ham tekshirib, kunma-kun reja tuzaman"},
+    {"role": "user", "text": "@Business narxlarimni raqobatchilar bilan solishtir"}
+  ]}
+}

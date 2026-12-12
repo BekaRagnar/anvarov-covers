@@ -16,3 +16,12 @@
 - OSV-Scanner · https://github.com/google/osv-scanner
 - Grype · https://github.com/anchore/grype
 - Semgrep · https://github.com/semgrep/semgrep
+
+## 2026-12-12 · 7 ta terminal CLI vositasi · пост: https://t.me/anvarov_si/207
+- fzf · https://github.com/junegunn/fzf
+- ripgrep · https://github.com/BurntSushi/ripgrep
+- bat · https://github.com/sharkdp/bat
+- lazygit · https://github.com/jesseduffield/lazygit
+- fd · https://github.com/sharkdp/fd
+- btop · https://github.com/aristocratos/btop
+- eza · https://github.com/eza-community/eza

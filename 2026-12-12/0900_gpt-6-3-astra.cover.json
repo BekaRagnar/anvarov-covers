@@ -1,0 +1,5 @@
+{"tag": "Asosiy yangilik", "title": "GPT-6.3 Astra: ChatGPT videoni ko'radi, ovozni eshitadi", "accent": "#10A37F", "date": "12.12.2026", "bg": "network",
+ "scene": {"type": "stats", "app": "Terminal-Bench 4.1 · %", "items": [
+  {"label": "GPT-6.3 Astra", "value": 67.3, "text": "67,3", "highlight": true},
+  {"label": "Claude Fable 5.2", "value": 65.8, "text": "65,8"},
+  {"label": "Gemini 4 Neon", "value": 61.2, "text": "61,2"}]}}

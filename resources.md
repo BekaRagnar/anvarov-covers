@@ -25,3 +25,10 @@
 - fd · https://github.com/sharkdp/fd
 - btop · https://github.com/aristocratos/btop
 - eza · https://github.com/eza-community/eza
+
+## 2026-12-13 · 5 ta ochiq kodli muqobil (pullik servislar o'rniga) · пост: https://t.me/anvarov_si/214
+- Supabase · https://github.com/supabase/supabase
+- Coolify · https://github.com/coollabsio/coolify
+- Penpot · https://github.com/penpot/penpot
+- Plane · https://github.com/makeplane/plane
+- Umami · https://github.com/umami-software/umami

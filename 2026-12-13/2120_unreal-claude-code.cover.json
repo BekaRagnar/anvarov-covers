@@ -1,0 +1,12 @@
+{
+  "tag": "Asosiy yangilik",
+  "title": "Unreal Engine 5.9: o'yinni AI agent bilan yarating",
+  "accent": "#D97757",
+  "date": "13.12.2026",
+  "bg": "network",
+  "scene": {"type": "chat", "app": "Unreal Assistant · Claude Code", "items": [
+    {"role": "user", "text": "Tog'li daraja yarat va o'yinni sinab, xatolarni top"},
+    {"role": "ai", "text": "Daraja tayyor. Blueprint'dagi 2 ta xatoni tuzatdim, FPS profilini ham tekshirdim"},
+    {"role": "user", "text": "Fab'dan bepul daraxt assetlarini qo'sh"}
+  ]}
+}

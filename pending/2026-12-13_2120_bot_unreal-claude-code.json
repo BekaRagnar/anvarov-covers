@@ -1,0 +1,9 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "animation",
+ "media": "2026-12-13/2120_unreal-claude-code.mp4",
+ "caption": "🎮 Endi Unreal Engine'da o'yinni Claude Code va Codex bilan \"vaybkod\" qilish mumkin\n\nEpic Games Unreal Engine 5.9'ni chiqardi (Fortnite shu dvigatelda yaratilgan). Yangi Unreal Assistant paneli orqali Claude Code, Codex, Cursor yoki OpenCode bevosita muharrir ichida ishlaydi — Unreal MCP (eksperimental) orqali muharrir vositalari va sahnalarga kirish oladi.\n\nAI agent endi:\n➤ o'yin darajalarini quradi;\n➤ geympleyni sinab, xatolarni qidiradi;\n➤ unumdorlikni tahlil qiladi;\n➤ Material va Blueprint'larni tahrirlaydi;\n➤ Fab katalogidan assetlarni loyihaga qo'shadi.\n\nYana: Unreal Canvas (eksperimental) — konsept-art, rasm, 3D model va videoni muharrirda generatsiya qiladi; NVIDIA Kimodo bilan personaj animatsiyasi (eksperimental plagin).\n\n💡 Maslahat: eksperimental funksiyalarni avval test loyihada sinang — Epic ularni hali productionga tayyor emas deydi.\n\n🔗 Unreal Engine 5.9: https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available\n\n#AI #GameDev #ClaudeCode\n\n@anvarov_si",
+ "approved": false,
+ "publish_at": "2026-12-13T21:20:00+05:00",
+ "source_msg": 869401914
+}

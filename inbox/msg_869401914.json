@@ -5,7 +5,7 @@
  "kind": "news",
  "draft_for": null,
  "text": "👌 Игры на Unreal Engine теперь можно вайбкодить через Claude Code и Codex\n\n — Epic Games выпустила Unreal Engine 5.9 (движок, на котором сделан Fortnite) с интеграцией Claude Code, Codex, Cursor и OpenCode прямо в редактор игрового движка\n\nС помощью встроенной панели Unreal Assistant и протокола MCP нейросети получают доступ к инструментам редактора и содержимому игровых сцен\n\nТеперь ИИ-агенты могут самостоятельно:\n  ◦ Создавать игровые уровни;\n  ◦ Тестировать геймплей и искать баги;\n  ◦ Анализировать производительность игры;\n  ◦ Редактировать материалы и визуальные скрипты Blueprint;\n  ◦ Загружать готовые ассеты из маркетплейса Fab.\n\nТакже в движок добавили Unreal Canvas для генерации 3D-моделей, текстур и видео, и возможность создавать анимации персонажей с помощью нейросети NVIDIA Kimodo.\n\n🧑‍💻 Этичный хакер",
- "status": "new",
+ "status": "done",
  "forward_from": "Этичный Хакер",
  "urls": [
   "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available?utm_source=chatgpt.com",
@@ -14,5 +14,6 @@
  "media": {
   "type": "video",
   "error": "HTTP Error 400: Bad Request"
- }
+ },
+ "pending": "pending/2026-12-13_2120_bot_unreal-claude-code.json"
 }

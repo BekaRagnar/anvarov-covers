@@ -1,0 +1,13 @@
+{
+  "tag": "Kelgusi hafta",
+  "title": "Kelgusi hafta AI olamida: pul, chiplar va Vashington",
+  "accent": "#7C5CFF",
+  "date": "13.12.2026",
+  "bg": "globe",
+  "scene": {"type": "settings", "app": "Hafta taqvimi: 14–21 dekabr", "items": [
+    {"label": "14-dekabr: Oracle hisoboti", "hint": "AI bulut va data-markazlar", "value": "Kutilmoqda"},
+    {"label": "17-dekabr: Micron natijalari", "hint": "AI chiplar uchun HBM xotira", "value": "Kutilmoqda"},
+    {"label": "17-dekabr: Lutnick Senatda", "hint": "Chip eksporti nazorati", "value": true},
+    {"label": "21-dekabr: Anthropic", "hint": "Nasdaq-100 indeksiga qo'shiladi", "value": 0.85}
+  ]}
+}

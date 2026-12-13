@@ -1,0 +1,12 @@
+{
+  "tag": "Asosiy yangilik",
+  "title": "OpenAI kichik biznesga bepul AI yordam beradi",
+  "accent": "#10A37F",
+  "date": "13.12.2026",
+  "bg": "globe",
+  "scene": {"type": "chat", "app": "ChatGPT Business · OpenWorks", "items": [
+    {"role": "user", "text": "Restoranim uchun buyurtmalar va zaxirani AI bilan qanday boshqaraman?"},
+    {"role": "ai", "text": "OpenWorks hamkori bilan birga sozlaymiz: menyu, zaxira hisobi va mijozlarga javoblar"},
+    {"role": "user", "text": "3 oy bepulmi?"}
+  ]}
+}

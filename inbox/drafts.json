@@ -2,5 +2,9 @@
  {
   "message_id": 6,
   "pending": "pending/2026-12-11_1825_bot_claude-duet.json"
+ },
+ {
+  "message_id": 12,
+  "pending": "pending/2026-12-13_0920_bot_openai-openworks.json"
  }
 ]

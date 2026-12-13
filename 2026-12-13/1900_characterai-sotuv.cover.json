@@ -1,0 +1,5 @@
+{"tag": "Kechki yangilik", "title": "Character.AI sotilmoqda: bolalar chatlari nima bo'ladi?", "accent": "#7C5CFF", "date": "13.12.2026", "bg": "network",
+ "scene": {"type": "stats", "app": "Character.AI · raqamlarda", "items": [
+  {"label": "Foydalanuvchilar 2021-yildan, mln", "value": 190, "text": "190"},
+  {"label": "18 yoshgacha bo'lishi mumkin, mln", "value": 100, "text": "100+", "highlight": true},
+  {"label": "Sotuv narxi, mln $", "value": 24.7, "text": "24,7"}]}}

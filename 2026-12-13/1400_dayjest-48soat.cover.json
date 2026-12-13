@@ -1,0 +1,54 @@
+{
+ "tag": "Dayjest",
+ "title": "So'nggi 48 soat: AI olamidan 3 ta muhim yangilik",
+ "accent": "#A855F7",
+ "date": "13.12.2026",
+ "bg": "globe",
+ "scene": {
+  "type": "chat",
+  "app": "AI dayjest",
+  "items": [
+   {"role": "user", "text": "Shu ikki kunda AI olamida nima bo'ldi?"},
+   {"role": "ai", "text": "1. OpenAI: 12 ta matematik qo'lyozma · 2. Kaliforniya: favqulodda o'chirish rejasi · 3. Avstraliya: AI va kiberhujumlar"}
+  ]
+ },
+ "slides": [
+  {
+   "title": "1. OpenAI: abc va Riemann isbotlandimi?",
+   "text": "12-dekabr: OpenAI ochiq math repozitoriysiga ichki modeli yozgan 12 ta qo'lyozmani qo'shdi.",
+   "bullets": [
+    "abc gipotezasi uchun aniq chegara",
+    "Riemann gipotezasining kengaytmasi",
+    "Natijalarning ~42% Lean'da tekshirilgan",
+    "Mutaxassislar hali tasdiqlamagan"
+   ]
+  },
+  {
+   "title": "2. Kaliforniya: AI uchun favqulodda reja",
+   "text": "Gubernator Newsom 11-dekabr kuni N-16-26 farmoniga imzo chekdi.",
+   "bullets": [
+    "Yirik AI kompaniyalari uchun favqulodda o'chirish tartibi tayyorlanadi",
+    "AI o'zini o'zi rivojlantirishini o'lchash mezonlari",
+    "72 soatda zaif shifrlashdan voz kechish buyurildi"
+   ]
+  },
+  {
+   "title": "3. Avstraliya: kiberhujumlar va AI",
+   "text": "ABC News: hukumat hujumlar to'lqinini AI bilan bog'ladi, ammo birorta kompaniya buni tasdiqlamagan.",
+   "bullets": [
+    "Artex avtonom vositasi himoya uchun yaratilgan, xakerlar qo'liga o'tgan",
+    "AI modellariga sentlar evaziga, shaxsni tasdiqlamasdan kirish mumkin",
+    "Ekspert G20 orqali eng kuchli modellarni sekinlatishni taklif qildi"
+   ]
+  },
+  {
+   "title": "Xulosa",
+   "text": "AI fan va hujumlarni tezlashtirmoqda, davlatlar esa nazoratni kuchaytirmoqda.",
+   "bullets": [
+    "Shov-shuvli da'volarga tasdiqdan keyin ishoning",
+    "Parollar va 2FA — eng oddiy himoya",
+    "Postni saqlab qo'ying va do'stlarga ulashing"
+   ]
+  }
+ ]
+}

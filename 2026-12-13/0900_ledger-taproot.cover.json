@@ -1,0 +1,10 @@
+{
+  "tag": "Kiberxavfsizlik",
+  "title": "Ledger xatosi: Bitcoin'ni ko'chirish kerak",
+  "accent": "#E5484D",
+  "date": "13.12.2026",
+  "bg": "matrix",
+  "alert": "CVE",
+  "icon": "cve",
+  "lines": ["Taproot (bc1p) · app < 2.6.0", "+7 ilova: Kaspa, Qtum...", "25 yechib olish · 5,67 BTC"]
+}

@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "animation",
+ "media": "2026-12-13/1130_firefox-gpt6-cyber.mp4",
+ "caption": "🦊 AI Firefox'dan 3 haftada 146 ta xato topdi\n\nMozilla OpenAI'ning kiberxavfsizlik modeli GPT-6 Cyber yordamida Firefox kodini tekshirdi: 3 haftada 146 ta xato, ulardan 17 tasi yuqori xavfli.\n\n• AI agent kodni o'qiydi, zaiflikni fuzzing vositalari bilan tekshiradi va tuzatish taklif qiladi\n• Ikkinchi agent har bir topilmani qayta tekshiradi\n• Tuzatishni Mozilla muhandisi ko'rib chiqadi, yana bir muhandis tasdiqlaydi\n\nKompaniya ma'lumotiga ko'ra, 2026 yilda topilgan va tuzatilgan xatolar 2025 yilga nisbatan ~8 barobar ko'p, Pwn2Own 2026 musobaqasida esa Firefox'ni hech kim buza olmagan.\n\n💬 Nega muhim: AI endi teshiklarni xakerlardan oldin topishga yordam bermoqda. Siz uchun xulosa: brauzerni doim yangilab turing.\n\n🔗 OpenAI: https://openai.com/business/customer-stories/mozilla-firefox-security/\n\n#AI #Kiberxavfsizlik #Firefox\n\n@anvarov_si"
+}

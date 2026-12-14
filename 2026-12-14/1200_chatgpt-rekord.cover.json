@@ -1,0 +1,12 @@
+{
+  "tag": "Qiziq fakt",
+  "title": "ChatGPT yordamida 3 ta jahon rekordi",
+  "accent": "#10A37F",
+  "date": "14.12.2026",
+  "bg": "waves",
+  "scene": {"type": "chat", "app": "ChatGPT", "items": [
+    {"role": "user", "text": "Zarba tezligini qanday oshiray?"},
+    {"role": "ai", "text": "Metronom usuli: bir xil ritmda uring, tempni asta-sekin oshiring."},
+    {"role": "user", "text": "Natija: 1 daqiqada 453 zarba!"}
+  ]}
+}

@@ -5,10 +5,11 @@
  "kind": "news",
  "draft_for": null,
  "text": "ChatGPT yordamida uchta jahon rekordi yangilandi\n\nJoshua Iyalla dastlab tezkor zarba berish bo‘yicha rekordlarni yangilashni “superodamlar”gina uddalay oladi, deb o‘ylagan. Birinchi urinishi muvaffaqiyatsizlikka uchragach, u mashg‘ulot rejasini qayta tuzishda ChatGPT’dan yordam so‘radi.\n\n— ChatGPT unga metronom usulini tavsiya qildi: zarbalarni bir maromdagi ritmga moslab, tezlikni asta-sekin oshirish.\n— Iyalla shu yo‘l bilan bitta emas, uchta jahon rekordini yangiladi.\n— U ovqatlanish mutaxassisi hamda kuch va jismoniy tayyorgarlik murabbiyidan olgan ma’lumotlarini ChatGPT’ga kiritib, yangi reja tuzishda foydalandi.\n\nJoshua va ukasi Joel endi jang san’atlarini keng ommaga yetkazish uchun biznes yuritmoqda. Ularning asosiy maqsadi — butun dunyo bo‘ylab 18 yoshgacha bo‘lganlar uchun jang san’atlarini bepul qilishdir.\n\n🔗 Manba: openai.com\n📱 https://t.me/ITmavzu",
- "status": "new",
+ "status": "done",
  "forward_from": "IT-MAVZU",
  "urls": [
   "https://openai.com/index/transforming-athlete-training/",
   "tps://t.me/ITmavzu"
- ]
+ ],
+ "pending": "pending/2026-12-14_1200_bot_chatgpt-rekord.json"
 }

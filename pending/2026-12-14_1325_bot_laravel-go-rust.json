@@ -1,0 +1,9 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "photo",
+ "media": "2026-12-14/1325_laravel-go-rust.jpg",
+ "caption": "🚀 Laravel endi faqat PHP emas: Rust va Go versiyalari chiqdi\n\nLaravel yaratuvchisi Taylor Otwell 1-dekabrda Laravel for Rust'ni, ertasiga esa Laravel for Go'ni taqdim qildi. Konsepsiya o'sha-o'sha, \"motor\" esa boshqa: kuzov bitta, xohlasangiz bir dvigatel, xohlasangiz boshqasini qo'yasiz.\n\n➤ Rust versiyasi Axum va Tokio ustida, routing va validatsiya kompilyatsiya paytida tekshiriladi\n➤ Go versiyasi standart net/http va goroutine'lar ustida, kompilyatsiyasi tez, sintaksisi sodda\n➤ Ikkalasida routing, auth, queue, Inertia, WebSocket (Reverb), workflow bor\n➤ Hozircha beta; mavjud PHP loyihalarni ko'chirish yo'li e'lon qilinmagan\n\n💡 Xulosa: yangi loyiha uchun core'ni vazifaga qarab tanlang — tanish Laravel uslubi uchala tilda ham saqlanadi. Ishlayotgan PHP loyihani hozir ko'chirishga shoshilmang.\n\n🔗 Laravel Go: https://laravel.com/blog/introducing-laravel-for-go\n🔗 Laravel Rust: https://laravel.com/blog/introducing-laravel-for-rust\n\n#Laravel #Rust #Golang\n\n@anvarov_si",
+ "approved": false,
+ "publish_at": "2026-12-14T13:25:00+05:00",
+ "source_msg": 869401918
+}

@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-14/1015_cpp-3d-styles.mp4",
+ "caption": "🎬 GPT-6.3 Astra uchun 630 ta tayyor vizual uslub: videoni C++ kodida yaratish\n\nOpenAI'ning yangi GPT-6.3 Astra modeli chiqqanidan keyin Peter Gostev videolar uchun 630 ta qayta ishlatiladigan 3D uslublar kutubxonasini ochiq e'lon qildi.\n\nQanday ishlaydi:\n➤ Katalogdan yoqqan uslubni tanlaysiz — har birida 6 soniyalik namuna video, sahna tavsifi (yorug'lik, materiallar, kamera) va uning C++ kodi bor\n➤ AI agentga repozitoriy havolasini berib, qanday video kerakligini yozasiz\n➤ Agent tanlangan uslub kodini yangi sahnaga moslab, videoni render qiladi va tekshiradi\n\nVizual qismni har safar noldan tushuntirish shart emas — uslublarni turli loyihalarda qayta ishlatish mumkin. Repozitoriyda tayyor \"Code to Video (C++)\" skill'i va agent uchun yo'riqnoma ham bor.\n\n🔗 Katalog: https://cpp-3d-styles.petergostev.chatgpt.site\n🔗 GitHub: https://github.com/petergpt/cpp-3d-styles\n\n#AI #GPT #Video\n\n@anvarov_si"
+}

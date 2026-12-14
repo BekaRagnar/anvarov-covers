@@ -1,0 +1,5 @@
+{"tag": "AI va qonun", "title": "AQShda AI uchun \"rubilnik\" va ochiq modellarga KYC taklif qilindi", "accent": "#4CC2FF", "date": "14.12.2026", "bg": "network",
+ "scene": {"type": "stats", "app": "Taklif qilingan jarimalar · $", "items": [
+  {"label": "Virginia: buyruqni bajarmaslik (kuniga)", "value": 1000000, "text": "1 mln", "highlight": true},
+  {"label": "TRACE Act: platforma uchun", "value": 50000, "text": "50 000"},
+  {"label": "TRACE Act: foydalanuvchi uchun", "value": 10000, "text": "10 000"}]}}

@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-14/1620_ace-music-flash.mp4",
+ "caption": "🎵 Uy kompyuterida to'liq qo'shiq yaratish: ACE Music v1 Flash chiqdi\n\nACE Music ochiq og'irlikli (open-weight) musiqa modeli v1 Flash'ni chiqardi. Uni ishga tushirish uchun 8 GB videoxotirali videokarta kifoya — hammasi lokal, bulutsiz.\n\nImkoniyatlari:\n➤ Birinchi audio parchasi ~4,4 soniyada (muallif RTX 5090 da o'lchagan)\n➤ 10 daqiqagacha qo'shiqlar, stereo, 48 kHz\n➤ 30 tilda vokal\n➤ Kuyni notalar (ABC) orqali tahrirlash, qo'shiqning bir qismini saqlab, qolganini qayta yaratish\n\nKod Apache 2.0 litsenziyasida, model og'irliklari esa alohida Community License'da — tijoriy foydalanishdan oldin shartlarini o'qing.\n\n🔗 https://github.com/ACE-Music/ACE-Music-V1-Flash\n\n#AI #Musiqa #OpenSource\n\n@anvarov_si"
+}

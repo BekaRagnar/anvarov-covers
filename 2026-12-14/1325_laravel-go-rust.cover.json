@@ -1,0 +1,14 @@
+{"tag": "Dasturchilar uchun", "title": "Laravel endi Rust va Go'da ham ishlaydi", "accent": "#7C5CFF", "date": "14.12.2026", "bg": "circuit",
+ "scene": {"type": "code", "app": "terminal · laravel new", "items": [
+  "$ laravel new blog",
+  "",
+  "? Qaysi core kerak?",
+  "  > PHP   (klassik)",
+  "    Go    (net/http, goroutine)",
+  "    Rust  (Axum + Tokio)",
+  "",
+  "// konsepsiya bitta, motor boshqa",
+  "Route::get('/', fn() => 'salom');",
+  "",
+  "✓ routing · auth · queue · Reverb",
+  "  status: beta"]}}

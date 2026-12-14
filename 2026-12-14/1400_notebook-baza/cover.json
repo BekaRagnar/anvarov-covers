@@ -1,0 +1,64 @@
+{
+ "tag": "Qo'llanma",
+ "title": "Notebook'lar: AI bilan shaxsiy bilimlar bazasi",
+ "accent": "#A855F7",
+ "date": "14.12.2026",
+ "bg": "network",
+ "scene": {
+  "type": "chat",
+  "app": "Gemini Notebooks",
+  "items": [
+   {"role": "user", "text": "Barcha manbalardan eng muhim 7 ta fikrni chiqar"},
+   {"role": "ai", "text": "12 ta manba tahlil qilindi: 7 ta asosiy fikr, har biri qaysi manbadan ekani bilan"}
+  ]
+ },
+ "slides": [
+  {
+   "title": "1-qadam: Notebook yarating",
+   "text": "gemini.google.com yoki Gemini ilovasida Menu → Notebooks → New notebook. Nom bering: masalan, «O'qish» yoki «Ish».",
+   "bullets": [
+    "Google akkauntga kirgan bo'lish shart",
+    "Gemini Notebook ilovasi bilan sinxron"
+   ]
+  },
+  {
+   "title": "2-qadam: Manbalarni qo'shing",
+   "text": "Add sources orqali bilimlaringizni bir joyga yig'ing.",
+   "bullets": [
+    "PDF, Word, Google Docs, jadvallar",
+    "Sayt havolalari, subtitrli YouTube",
+    "Audio import paytida matnga aylanadi",
+    "Bepul tarifda 50 tagacha manba"
+   ]
+  },
+  {
+   "title": "3-qadam: Doimiy ko'rsatma",
+   "text": "More → Notebook settings bo'limiga ko'rsatma yozing va Save ni bosing:",
+   "prompt": "Faqat shu notebookdagi manbalarga tayan. Javobni o'zbek tilida, qisqa punktlar bilan yoz. Manbada yo'q bo'lsa, «manbada yo'q» deb ayt."
+  },
+  {
+   "title": "4-qadam: Bazadan so'rang",
+   "text": "Endi notebook ichida savol bering. Masalan:",
+   "prompt": "Barcha manbalardan eng muhim 7 ta fikrni chiqar, har biri qaysi manbadan ekanini yoz va manbalar bir-biriga zid kelgan joylarni ko'rsat."
+  },
+  {
+   "title": "5-qadam: Studio va komiks",
+   "text": "Gemini Notebook'dagi Studio panelida bilimlarni boshqa formatga aylantiring.",
+   "bullets": [
+    "Mind Map va Infographic",
+    "Slide Deck va Video",
+    "Yangi: Comic (avval Pro va Ultra uchun)"
+   ]
+  },
+  {
+   "title": "Saqlab qo'ying",
+   "text": "Har bir mavzuga alohida notebook — bilimlaringiz doim qo'l ostida.",
+   "bullets": [
+    "Notebook yaratish",
+    "Manbalarni qo'shish",
+    "Doimiy ko'rsatma",
+    "Savol va Studio"
+   ]
+  }
+ ]
+}

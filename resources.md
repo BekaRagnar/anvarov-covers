@@ -32,3 +32,10 @@
 - Penpot · https://github.com/penpot/penpot
 - Plane · https://github.com/makeplane/plane
 - Umami · https://github.com/umami-software/umami
+
+## 2026-12-14 · 5 ta MCP server: AI agentingiz uchun · пост: https://t.me/anvarov_si/224
+- GitHub MCP Server · https://github.com/github/github-mcp-server
+- Context7 · https://github.com/upstash/context7
+- Playwright MCP · https://github.com/microsoft/playwright-mcp
+- Serena · https://github.com/oraios/serena
+- Grafana MCP · https://github.com/grafana/mcp-grafana

@@ -1,0 +1,4 @@
+{"tag": "Asosiy yangilik", "title": "Baidu taqiqlangan Nvidia chiplarida AI o'qitganmi?", "accent": "#FF6A3D", "date": "14.12.2026", "bg": "circuit",
+ "scene": {"type": "stats", "app": "GPU soni · AI o'qitish klasteri", "items": [
+  {"label": "Baidu: 768 tugun B30Z (taxmin)", "value": 6144, "text": "≈6 144", "highlight": true},
+  {"label": "DeepSeek V3: H800", "value": 2048, "text": "2 048"}]}}

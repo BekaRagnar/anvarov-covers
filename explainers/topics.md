@@ -21,4 +21,4 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 
 ## Chiqarilganlar
 - 2026-12-11 · IB · Ovoz klonlash (3 soniya, McAfee) · explainers/ovoz-klon.json
-- 2026-12-12 · AI · Kvant kompyuter va Bitcoin (21 s, Google Quantum AI) · explainers/kvant-bitcoin.json
+- 2026-12-15 · AI · Kvant kompyuter va Bitcoin (21 s, Google Quantum AI) · explainers/kvant-bitcoin.json

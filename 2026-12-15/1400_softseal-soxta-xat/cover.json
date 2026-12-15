@@ -1,0 +1,18 @@
+{
+ "tag": "Kiberxavfsizlik",
+ "title": "Soxta xat haqiqiy manzildan keladi: 4 qadamli himoya",
+ "accent": "#E5484D",
+ "date": "15.12.2026",
+ "alert": "SCAM",
+ "icon": "scam",
+ "bg": "matrix",
+ "lines": ["101 ta brend nomidan fishing", "50 000+ soxta xat aniqlandi", "6-dekabrda yopildi"],
+ "slides": [
+  {"title": "Nima bo'ldi?", "text": "Firibgarlar Microsoft 365'dagi SoftSeal zaifligi orqali mashhur brendlarning haqiqiy manzilidan kelgandek ko'ringan xatlar yuborgan.", "bullets": ["GitHub, Cisco, Hilton, UBS — jami 101 brend", "Xatlar SPF va DMARC tekshiruvidan o'tgan", "Kampaniya oktabrda boshlangan", "Microsoft uni 6-dekabrda to'xtatdi"]},
+  {"title": "1-qadam: xatdagi havolani bosmang", "text": "Yuboruvchi manzili to'g'ri bo'lsa ham, bu xat haqiqiyligini isbotlamaydi.", "bullets": ["Xatni yoping", "Ilovani oching yoki sayt manzilini o'zingiz yozing", "Xabarnoma bormi — akkaunt ichidan tekshiring"]},
+  {"title": "2-qadam: shoshiltirish belgilarini qidiring", "text": "Fishing xati deyarli doim qo'rqitadi va tez harakat qilishga undaydi.", "bullets": ["«Kartangiz bloklandi, hoziroq kiring»", "Kutilmagan havola yoki ilova fayl", "Parol, karta yoki SMS-kod so'rash"]},
+  {"title": "3-qadam: xatning asl kodiga qarang", "text": "Gmail'da (kompyuterda): xat yonidagi uch nuqta → Show original.", "bullets": ["X-OriginatorOrg qatorini toping", "U yerda begona tashkilot tursa — shubhali belgi", "Bu yakuniy isbot emas, SPF va DMARC'dagi PASS ham kafolat emas"]},
+  {"title": "4-qadam: bosib qo'ygan bo'lsangiz", "text": "Ma'lumot kiritgan bo'lsangiz, vaqtni yo'qotmang.", "bullets": ["Parolni rasmiy sayt orqali almashtiring", "Shu parol boshqa joyda bo'lsa, u yerda ham", "Ikki bosqichli tasdiqlashni yoqing", "Karta kiritilgan bo'lsa, darhol bankka qo'ng'iroq qiling"]},
+  {"title": "Eslab qoling", "text": "Manzilga emas, yo'lga ishoning: xatdagi havola orqali emas, rasmiy ilova yoki sayt orqali kiring.", "bullets": ["Slaydlarni saqlab qo'ying", "Ota-onangiz va hamkasblaringizga yuboring"]}
+ ]
+}

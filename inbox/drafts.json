@@ -22,5 +22,13 @@
  {
   "message_id": 35,
   "pending": "pending/2026-12-14_1325_bot_laravel-go-rust.json"
+ },
+ {
+  "message_id": 43,
+  "pending": "pending/2026-12-15_0920_bot_terafab.json"
+ },
+ {
+  "message_id": 45,
+  "pending": "pending/2026-12-15_0940_bot_khosla-2040.json"
  }
 ]

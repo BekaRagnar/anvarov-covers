@@ -39,3 +39,12 @@
 - Playwright MCP · https://github.com/microsoft/playwright-mcp
 - Serena · https://github.com/oraios/serena
 - Grafana MCP · https://github.com/grafana/mcp-grafana
+
+## 2026-12-15 · 7 ta vosita: AI agent xotirasi · пост: https://t.me/anvarov_si/232
+- Hindsight · https://github.com/hindsightai/hindsight
+- Context Mode · https://github.com/mksglu/context-mode
+- Graphify · https://github.com/Graphify-Labs/graphify
+- Headroom · https://github.com/headroomlabs-ai/headroom
+- Mem0 · https://github.com/mem0ai/mem0
+- Cognee · https://github.com/topoteretes/cognee
+- agentmemory · https://github.com/rohitg00/agentmemory

@@ -1,4 +1,4 @@
-"""Vertical explainer video (1080x1920) with Uzbek voice-over.
+"""Explainer video (SQUARE=1 → 1080x1080, the channel default; otherwise vertical 1080x1920) with Uzbek voice-over.
 
 Usage: make_explainer.py explainers/<slug>.json out.mp4
 Each scene: tag, t1 (white), t2 (accent), animated diagram card (type), takeaway note, progress bar.
@@ -17,7 +17,10 @@ from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from make_scenes import font, wrap  # noqa: E402
 
-W, H, FPS = 1080, 1920, 30
+SQUARE = os.environ.get("SQUARE") == "1"
+W, H, FPS = (1080, 1080, 30) if SQUARE else (1080, 1920, 30)
+VH = 1920  # diagrams are always drawn on the vertical canvas
+SQ_SCALE, SQ_Y = 0.86, 300
 CANVAS = (11, 12, 16)
 CARD = (20, 22, 28)
 WHITE = (238, 240, 245)
@@ -48,7 +51,8 @@ def base_layer(acc):
         from backgrounds import apply as apply_bg
         sq = apply_bg(Image.new("RGB", (W, W), CANVAS), {"title": "explainer", "bg": "hextech", "bg_opacity": 0.10}, acc).convert("RGB")
         img.paste(sq, (0, 0))
-        img.paste(sq.transpose(Image.FLIP_TOP_BOTTOM).crop((0, 0, W, H - W)), (0, W))
+        if H > W:
+            img.paste(sq.transpose(Image.FLIP_TOP_BOTTOM).crop((0, 0, W, H - W)), (0, W))
     except Exception as e:  # background is optional
         print("bg skipped:", e)
     tint = Image.new("RGB", (W, H), (0, 0, 0))
@@ -62,7 +66,43 @@ def card(d, box, r=26):
     d.line((box[0] + r, box[1] + 1, box[2] - r, box[1] + 1), fill=(255, 255, 255, 16))
 
 
-CARD_BOX = (X, 620, W - X, 1400)
+CARD_BOX = (X, 620, W - X, 1320) if SQUARE else (X, 620, W - X, 1400)
+
+
+def header_sq(d, s, acc, t, i, n, now_t):
+    d.text((X, 44), "@anvarov_si", font=font("semi", 26), fill=MUTED)
+    lab = f"{i + 1:02d}/{n:02d}"
+    d.text((W - X - d.textlength(lab, font=font("mono", 24)), 48), lab, font=font("mono", 24), fill=MUTED)
+    a = ease(t / 0.45)
+    off = int((1 - a) * 24)
+    d.text((X, 100 + off), s["tag"], font=font("mono", 26), fill=acc + (int(255 * a),))
+    size = 64
+    while size > 44 and max(d.textlength(s["t1"], font=font("bold", size)), d.textlength(s["t2"], font=font("bold", size))) > W - 2 * X:
+        size -= 2
+    f = font("bold", size)
+    d.text((X, 140 + off), s["t1"], font=f, fill=WHITE + (int(255 * a),))
+    d.text((X, 212 + off), s["t2"], font=f, fill=acc + (int(255 * a),))
+    seg_w = (W - 2 * X - (n - 1) * 12) / n
+    for k in range(n):
+        x0 = X + k * (seg_w + 12)
+        d.rounded_rectangle((x0, H - 30, x0 + seg_w, H - 25), 3, fill=DIM)
+        frac = 1 if k < i else (now_t if k == i else 0)
+        if frac > 0:
+            d.rounded_rectangle((x0, H - 30, x0 + seg_w * frac, H - 25), 3, fill=acc)
+
+
+def note_sq(d, s, acc, t):
+    a = ease((t - 0.5) / 0.5)
+    if a <= 0:
+        return
+    off = int((1 - a) * 16)
+    box = (X, 936 + off, W - X, 1036 + off)
+    d.rounded_rectangle(box, 18, fill=CARD + (int(242 * a),), outline=(255, 255, 255, int(26 * a)), width=1)
+    d.rounded_rectangle((X, box[1], X + 6, box[3]), 3, fill=acc + (int(255 * a),))
+    l1 = wrap(d, s["note1"], font("bold", 32), W - 2 * X - 70)[0]
+    l2 = wrap(d, s["note2"], font("reg", 26), W - 2 * X - 70)[0]
+    d.text((X + 34, box[1] + 16), l1, font=font("bold", 32), fill=WHITE + (int(255 * a),))
+    d.text((X + 34, box[1] + 60), l2, font=font("reg", 26), fill=MUTED + (int(255 * a),))
 
 
 def header(d, s, acc, t, i, n, total_t, now_t):
@@ -384,9 +424,18 @@ def main(cfg_path, out):
             img = base.copy()
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             d = ImageDraw.Draw(ov)
-            header(d, s, acc, t, i, n, sum(lens), t / L)
-            DIAGRAMS[s["type"]](d, s, acc, t, L)
-            note(d, s, acc, t)
+            if SQUARE:
+                header_sq(d, s, acc, t, i, n, t / L)
+                lay = Image.new("RGBA", (W, VH), (0, 0, 0, 0))
+                DIAGRAMS[s["type"]](ImageDraw.Draw(lay), s, acc, t, L)
+                cb = lay.crop(CARD_BOX)
+                cw, ch = int(cb.width * SQ_SCALE), int(cb.height * SQ_SCALE)
+                ov.alpha_composite(cb.resize((cw, ch), Image.BILINEAR), ((W - cw) // 2, SQ_Y))
+                note_sq(d, s, acc, t)
+            else:
+                header(d, s, acc, t, i, n, sum(lens), t / L)
+                DIAGRAMS[s["type"]](d, s, acc, t, L)
+                note(d, s, acc, t)
             img.alpha_composite(ov)
             # smooth crossfade from the previous scene's last frame (no dip to black)
             xf = 0.35

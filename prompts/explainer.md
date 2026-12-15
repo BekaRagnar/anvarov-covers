@@ -12,7 +12,7 @@
 
 ШАГ 4. Озвучка. Для каждой сцены i создай ttsq/<slug>_<i>.json {"provider":"gemini","voice":"Algenib","text":<say>,"out":"voice/<slug>_<i>.wav"}, commit, push; жди ttsq/<slug>_<i>.result.json (git pull каждые 15 с, до 8 минут). Если ok:false — один повтор; иначе отчёт об ошибке и стоп.
 
-ШАГ 5. Рендер: python3 scripts/make_explainer.py explainers/<slug>.json D/2100_<slug>.mp4 (папка D = ГГГГ-ММ-ДД). Проверь 3–4 кадра (ffmpeg -ss … -frames:v 1, открой Read): текст не вылезает за края, всё читается. Если что-то вылезает — сократи текст и перерендери.
+ШАГ 5. Рендер — только квадрат 1:1 (1080×1080), так решил Бехзод: SQUARE=1 python3 scripts/make_explainer.py explainers/<slug>.json D/2100_<slug>.mp4 (папка D = ГГГГ-ММ-ДД). Проверь 3–4 кадра (ffmpeg -ss … -frames:v 1, открой Read): текст не вылезает за края, всё читается. Если что-то вылезает — сократи текст и перерендери.
 
 ШАГ 6. Подпись к видео (узбекский, плейн-текст, ≤1000 символов): заголовок-хук с эмодзи, 2–4 предложения/пункта сути с цифрами из источников, практический вывод (✅ пункты), «Manba: <источник>», 2–3 хэштега, последняя строка «@anvarov_si». Создай pending/D_2100_<slug>.json: {"chat_id":"@anvarov_si","kind":"video","media":"D/2100_<slug>.mp4","caption":…,"approved":false}. Commit («Explainer D <slug> (на одобрение)»), push.
 

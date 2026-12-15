@@ -1,0 +1,25 @@
+{
+ "tag": "Vosita",
+ "title": "Gemini endi o'zi qo'ng'iroq qiladi va xarid qiladi",
+ "accent": "#4C8DFF",
+ "date": "15.12.2026",
+ "bg": "network",
+ "scene": {
+  "type": "chat",
+  "app": "Gemini · Agent",
+  "items": [
+   {
+    "role": "user",
+    "text": "Ustaxonaga qo'ng'iroq qilib, narxini so'ra"
+   },
+   {
+    "role": "ai",
+    "text": "Narxini bildim. Ertaga soat 10:00 ga yozib qo'yaymi?"
+   },
+   {
+    "role": "user",
+    "text": "Ha, tasdiqlayman"
+   }
+  ]
+ }
+}

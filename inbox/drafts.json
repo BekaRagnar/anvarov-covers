@@ -30,5 +30,9 @@
  {
   "message_id": 45,
   "pending": "pending/2026-12-15_0940_bot_khosla-2040.json"
+ },
+ {
+  "message_id": 52,
+  "pending": "pending/2026-12-15_1325_bot_astra-audio.json"
  }
 ]

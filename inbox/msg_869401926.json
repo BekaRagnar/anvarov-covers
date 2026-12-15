@@ -5,7 +5,8 @@
  "kind": "news",
  "draft_for": null,
  "text": "Muqovani uzb qil va tasdiqla",
- "status": "new",
+ "status": "done",
  "forward_from": null,
- "urls": []
+ "urls": [],
+ "pending": "pending/2026-12-15_1325_bot_astra-audio.json"
 }

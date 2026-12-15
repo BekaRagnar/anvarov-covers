@@ -1,0 +1,16 @@
+{
+ "tag": "Yangi funksiya",
+ "title": "ChatGPT endi qanday gapirganingizni ham eshitadi",
+ "accent": "#10A37F",
+ "date": "15.12.2026",
+ "scene": {
+  "type": "voice",
+  "app": "GPT-6.3 Astra · ovoz",
+  "items": [
+   "• Ohang o'zgarganini sezadi",
+   "• Matnda yo'qoladigan fon tovushlarini eshitadi",
+   "• Videodagi sezilmas harakatlarni ilg'aydi"
+  ]
+ },
+ "bg": "waves"
+}

@@ -5,7 +5,8 @@
  "kind": "news",
  "draft_for": null,
  "text": "posterni uzgartir, yangi yarat",
- "status": "new",
+ "status": "done",
  "forward_from": null,
- "urls": []
+ "urls": [],
+ "pending": "pending/2026-12-15_1950_bot_ai-indeks-uz.json"
 }

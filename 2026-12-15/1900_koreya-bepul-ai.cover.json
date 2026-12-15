@@ -1,0 +1,12 @@
+{
+  "tag": "Asosiy yangilik",
+  "title": "Janubiy Koreya butun xalqqa bepul AI tarqatdi",
+  "accent": "#7C5CFF",
+  "date": "15.12.2026",
+  "bg": "globe",
+  "scene": {"type": "chat", "app": "AI for All · Janubiy Koreya", "items": [
+    {"role": "user", "text": "Ertaga ertalab Pusanga poyezd chiptasi kerak"},
+    {"role": "ai", "text": "KTX reysini topdim. Bron qilishdan oldin ruxsatingiz va shaxsingizni tasdiqlang"},
+    {"role": "user", "text": "Tasdiqlayman"}
+  ]}
+}

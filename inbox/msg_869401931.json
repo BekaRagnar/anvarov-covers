@@ -5,10 +5,11 @@
  "kind": "news",
  "draft_for": null,
  "text": "OpenAI’ning Skydive’i: ChatGPT kompyuterni qanday boshqaradi?\n\nAQShning OpenAI kompaniyasi Skydive funksiyasini taqdim etdi. U macOS uchun ChatGPT ilovasiga o‘rnatilgan bo‘lib, foydalanuvchining ovozli topshirig‘i bilan ekranni ko‘radi, tugmalarni bosadi, matn yozadi va ilovalar o‘rtasida harakatlanadi. Foydalanuvchi jarayonni kuzatib, boshqarib turadi.\n\n— Skydive ekranni jonli kuzatib, ovozni tinglaydi; OpenAI’ga ko‘ra, avvalgi kompyuter boshqarish funksiyasidan 10 baravardan ko‘proq tez ishlaydi.\n— Sinovdagi vazifani u taxminan 2 daqiqada bajargan, oldingi vositaga esa 11 daqiqa ketgan; aniqlik o‘xshash bo‘lgan.\n\nFunksiya hozir Mac’dagi ayrim pullik tariflarda mavjud. Xabar yuborish yoki faylni butunlay o‘chirish kabi amallardan oldin Skydive foydalanuvchidan tasdiq so‘raydi. Reuters maqolasida bu imkoniyat maxfiy ma’lumotlar va noto‘g‘ri amallar xavfini ham tug‘dirishi qayd etilgan.\n\n🔗 Manba: investing.com\n📱 https://t.me/ITmavzu",
- "status": "new",
+ "status": "done",
  "forward_from": "IT-MAVZU",
  "urls": [
   "https://www.investing.com/news/stock-market-news/explainerwhat-is-openais-skydive-and-how-does-it-let-chatgpt-run-your-computer-5088532",
   "tps://t.me/ITmavzu"
- ]
+ ],
+ "pending": "pending/2026-12-16_1425_bot_skydive-xavflar.json"
 }

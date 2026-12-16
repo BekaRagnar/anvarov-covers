@@ -1,0 +1,15 @@
+{"tag":"Dayjest","title":"AI olamida: so'nggi 48 soatning top-5 yangiligi","accent":"#A855F7","date":"16.12.2026","bg":"globe",
+"scene":{"type":"settings","app":"Top-5 yangilik","items":[
+{"label":"Soxta ish e'lonlari fosh bo'ldi","hint":"Anthropic, OpenAI, Meta","value":"1"},
+{"label":"Meta Muse Hindistonda","hint":"WhatsApp orqali AI agent","value":"2"},
+{"label":"GPT-6 Cyber va NGINX","hint":"Zaiflik yopilgan, yangilang","value":"3"},
+{"label":"Gemini Decision 2","hint":"120-170 ms javob","value":"4"},
+{"label":"Nvidia va Xitoy","hint":"Chip yetkazish to'xtatildi","value":"5"}]},
+"slides":[
+{"title":"1. AI bilan yasalgan soxta ish takliflari","text":"Chet elliklarni aldab Rossiya armiyasiga jalb qilgan tarmoq fosh bo'ldi. Buni Anthropic, OpenAI va Meta ma'lum qildi.","bullets":["Haydovchi, santexnik, texnik ishi va'da qilingan","Aslida frontga yuborish rejalangan","Sentabrda 190 ga yaqin odam ro'yxatga tushgan","Bog'liq akkauntlar bloklandi"]},
+{"title":"2. Meta Muse agenti Hindistonga keldi","text":"16-dekabrda ishga tushdi: ilova va WhatsApp orqali ishlaydi.","bullets":["Xarid qiladi, safar band qiladi, xat yuboradi","Bepul tarif bor","Pullik tarif: oyiga 1 599 rupiydan (~$17)","Hozircha iPhone'da, Android keyinroq"]},
+{"title":"3. GPT-6 Cyber NGINX himoyasini sinovda yengdi","text":"OpenAI ma'lumotiga ko'ra, oddiy eksployt ishlamagan serverda model har safar kod ishga tushira olgan.","bullets":["Zaiflik: CVE-2026-123007 (HTTP/2)","Bu laboratoriya sinovi, real hujum emas","Yamoq bor: NGINX 1.30.7 va 1.31.9"]},
+{"title":"4. Google Gemini Decision 2'ni chiqardi","text":"Bu model matn yozmaydi: tayyor variantlar orasidan tanlab, har biriga ehtimollik beradi.","bullets":["Javob vaqti: 120-170 ms","Matn, rasm, audio, video va PDF qabul qiladi","Narxi: 1 mln kirish tokeni $0,10","Google AI Studio'da bepul sinash mumkin"]},
+{"title":"5. Nvidia Xitoyga ayrim chiplarni to'xtatdi","text":"Reuters manbalariga ko'ra, AQSh qoidalari ruxsat bergan chiplar ham yuborilmayapti. Nvidia buni rasman e'lon qilmagan.","bullets":["To'xtatilgan: L20, RTX Pro 5000, RTX Pro 6000D","RTX Pro 5500 serverlari bekor qilingan","Qancha davom etishi noma'lum"]},
+{"title":"Bugun nima qilish kerak?","text":"Chet eldagi ish taklifini qabul qilishdan oldin tekshiring. Saqlab qo'ying va yaqinlaringizga yuboring.","bullets":["Kompaniyani rasmiy reyestrdan toping","Pasport nusxasini shoshilib yubormang","Tushunmagan tilingizdagi shartnomani imzolamang","Serveringiz NGINX'da bo'lsa, yangilang"]}
+]}

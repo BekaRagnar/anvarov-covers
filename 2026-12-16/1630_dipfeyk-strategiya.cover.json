@@ -1,0 +1,33 @@
+{
+ "tag": "Asosiy yangilik",
+ "title": "Dipfeyk va feyklarga qarshi: O'zbekistonda yangi strategiya loyihasi",
+ "accent": "#7C5CFF",
+ "date": "16.12.2026",
+ "bg": "globe",
+ "scene": {
+  "type": "settings",
+  "app": "Strategiya loyihasi · 2027–2030",
+  "items": [
+   {
+    "label": "Jurnalistlar",
+    "hint": "Faktcheking dasturlari",
+    "value": "2027"
+   },
+   {
+    "label": "Maktab fanlari",
+    "hint": "Media savodxonlik mavzulari",
+    "value": "2028"
+   },
+   {
+    "label": "Ota-onalar va pensionerlar",
+    "hint": "Soxta AI kontentni aniqlash",
+    "value": "2028"
+   },
+   {
+    "label": "Dipfeykni ajrata oladiganlar",
+    "hint": "2030-yilgacha maqsad",
+    "value": "+20 f.p."
+   }
+  ]
+ }
+}

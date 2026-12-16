@@ -1,0 +1,5 @@
+{
+ "ok": true,
+ "out": "voice/chat-kochdi_1.wav",
+ "model": "gemini-3.8-flash-tts"
+}

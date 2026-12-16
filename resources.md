@@ -48,3 +48,11 @@
 - Mem0 · https://github.com/mem0ai/mem0
 - Cognee · https://github.com/topoteretes/cognee
 - agentmemory · https://github.com/rohitg00/agentmemory
+
+## 2026-12-16 · 6 ta lokal AI vositasi · пост: https://t.me/anvarov_si/243
+- Magnitude · https://github.com/magnitudedev/magnitude
+- Ollama · https://github.com/ollama/ollama
+- llama.cpp · https://github.com/ggml-org/llama.cpp
+- Open WebUI · https://github.com/open-webui/open-webui
+- Jan · https://github.com/janhq/jan
+- Unsloth · https://github.com/unslothai/unsloth

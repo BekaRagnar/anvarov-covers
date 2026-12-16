@@ -1,0 +1,12 @@
+{
+  "tag": "Asosiy yangilik",
+  "title": "Tramp G20 sammitida AI uchun global qoidalarni rad etdi",
+  "accent": "#7C5CFF",
+  "date": "16.12.2026",
+  "bg": "globe",
+  "scene": {"type": "chat", "app": "AI yordamchi", "items": [
+    {"role": "user", "text": "G20'da AI haqida kim nima dedi?"},
+    {"role": "ai", "text": "AQSh: global cheklovlarga qarshi"},
+    {"role": "ai", "text": "Britaniya: ixtiyoriy xavfsizlik kelishuvi kerak"}
+  ]}
+}

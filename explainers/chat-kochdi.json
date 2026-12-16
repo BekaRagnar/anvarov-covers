@@ -1,0 +1,64 @@
+{
+ "slug": "chat-kochdi",
+ "voice": "Algenib",
+ "scenes": [
+  {
+   "type": "chat",
+   "tag": "TELEGRAM FISHING",
+   "t1": "«CHATIMIZ KO'CHDI»",
+   "t2": "— BU TUZOQ",
+   "acc": "#E5484D",
+   "messages": [["them", "Guruh ko'chirilyapti! Yangi chatga o'ting"], ["them", "Davom etish uchun tasdiqlang"], ["me", "Admin, bu rostmi?"]],
+   "note1": "Ukraina va Janubiy Koreya ogohlantirdi.",
+   "note2": "CCD — 4-dekabr, Koreya politsiyasi — 12-dekabr.",
+   "say": "Guruhga xabar keladi: chatimiz ko'chdi, yangisiga o'ting. Bu tuzoq bo'lishi mumkin. Dekabrda Ukraina va Janubiy Koreya bu haqda ogohlantirdi."
+  },
+  {
+   "type": "steps",
+   "tag": "FIRIBGARLIK SXEMASI",
+   "t1": "AKKAUNT QANDAY",
+   "t2": "O'G'IRLANADI?",
+   "acc": "#4CC2FF",
+   "items": ["Havola soxta oynani ochadi", "Telefon raqamingiz so'raladi", "Telegram'dan haqiqiy kod keladi", "Kod kiritilsa — akkaunt qo'ldan ketadi"],
+   "note1": "Kod haqiqiy, oyna esa soxta.",
+   "note2": "Manba: Seoul Economic Daily, 13-dekabr.",
+   "say": "Havola soxta tasdiqlash oynasini ochadi va raqamingizni so'raydi. Keyin Telegram'dan besh xonali haqiqiy kod keladi. Kodni kiritsangiz, akkauntingiz firibgar qo'liga o'tadi."
+  },
+  {
+   "type": "stat",
+   "tag": "O'ZBEKISTON, 9 OY",
+   "t1": "TELEGRAM AKKAUNTLAR",
+   "t2": "NISHONDA",
+   "acc": "#B48CFF",
+   "value": 2808,
+   "unit": "",
+   "label": "ta akkaunt egallash holati",
+   "compare": [["Telegram akkauntlar: 21,9 mlrd so'm zarar", 21.9], ["Barcha kiberfiribgarlik: 278,3 mlrd so'm", 278.3]],
+   "note1": "Zarar — 21,9 mlrd so'm.",
+   "note2": "Markaziy bank, 2026-yil yanvar–sentabr. Gazeta.uz",
+   "say": "O'zbekistonda to'qqiz oyda ikki ming sakkiz yuz sakkizta Telegram akkauntni egallash holati qayd etildi. Zarar qariyb yigirma ikki milliard so'm."
+  },
+  {
+   "type": "steps",
+   "tag": "TEZKOR YORDAM",
+   "t1": "KODNI KIRITIB",
+   "t2": "QO'YDINGIZMI?",
+   "acc": "#FF8A4C",
+   "items": ["Sozlamalar → Qurilmalar bo'limini oching", "Boshqa barcha seanslarni yakunlang", "Kira olmasangiz: telegram.org/restore"],
+   "note1": "Sizda bor-yo'g'i 24 soat bor.",
+   "note2": "Keyin firibgar sizni chiqarib yuborishi mumkin. Kaspersky",
+   "say": "Kodni kiritib qo'ydingizmi? Darhol Qurilmalar bo'limida boshqa barcha seanslarni yakunlang. Yigirma to'rt soatdan keyin firibgar sizni akkauntdan chiqarib yuborishi mumkin."
+  },
+  {
+   "type": "checklist",
+   "tag": "HIMOYA",
+   "t1": "QANDAY",
+   "t2": "HIMOYALANISH?",
+   "acc": "#5DE38A",
+   "items": ["Kodni havoladagi oynaga yozmang", "Ikki bosqichli parolni yoqing", "Chat ko'chganini admindan so'rang"],
+   "note1": "Kirish kodi — faqat siz uchun.",
+   "note2": "Parol: Sozlamalar → Maxfiylik va xavfsizlik.",
+   "say": "Himoya oddiy. Kirish kodini hech kimga bermang. Sozlamalarda ikki bosqichli parolni yoqing. Chat rostdan ko'chganini administratordan so'rang."
+  }
+ ]
+}

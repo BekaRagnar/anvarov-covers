@@ -8,7 +8,7 @@
    "t1": "«CHATIMIZ KO'CHDI»",
    "t2": "— BU TUZOQ",
    "acc": "#E5484D",
-   "messages": [["them", "Guruh ko'chirilyapti! Yangi chatga o'ting"], ["them", "Davom etish uchun tasdiqlang"], ["me", "Admin, bu rostmi?"]],
+   "messages": [["them", "Guruh ko'chirilyapti! Yangi chatga o'ting"], ["them", "Davom etish uchun tasdiqlang"], ["me", "Admin, bu rostmi?"], ["them", "Yo'q! Havolani ochmang"]],
    "note1": "Ukraina va Janubiy Koreya ogohlantirdi.",
    "note2": "CCD — 4-dekabr, Koreya politsiyasi — 12-dekabr.",
    "say": "Guruhga xabar keladi: chatimiz ko'chdi, yangisiga o'ting. Bu tuzoq bo'lishi mumkin. Dekabrda Ukraina va Janubiy Koreya bu haqda ogohlantirdi."

@@ -12,7 +12,7 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - [ ] AI agentlar: chat-bot va agentning farqi (QwenWork, Grok, ChatGPT misolida)
 
 ## Kiberxavfsizlik (payshanba)
-- [ ] Telegram akkaunt qanday o'g'irlanadi ("ovoz bering" havolasi) va bulutli parol
+- [x] Telegram akkaunt qanday o'g'irlanadi ("ovoz bering" havolasi) va bulutli parol
 - [ ] QR-kod orqali fishing
 - [ ] Deepfake videoqo'ng'iroq: "rahbar" pul so'raydi
 - [ ] Nega SMS-kodni hech kimga aytmaslik kerak ("bankdan qo'ng'iroq" sxemasi)
@@ -22,3 +22,4 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 ## Chiqarilganlar
 - 2026-12-11 · IB · Ovoz klonlash (3 soniya, McAfee) · explainers/ovoz-klon.json
 - 2026-12-15 · AI · Kvant kompyuter va Bitcoin (21 s, Google Quantum AI) · explainers/kvant-bitcoin.json
+- 2026-12-17 · IB · Telegram «chat ko'chdi» fishingi (2 808 holat, Markaziy bank) · explainers/chat-kochdi.json

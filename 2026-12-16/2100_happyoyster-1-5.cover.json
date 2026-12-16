@@ -1,0 +1,29 @@
+{
+ "tag": "O'yinlar · GameDev",
+ "title": "HappyOyster 1.5: virtual dunyoni matn bilan boshqaring",
+ "accent": "#FF6A3D",
+ "date": "16.12.2026",
+ "bg": "network",
+ "scene": {
+  "type": "chat",
+  "app": "HappyOyster 1.5",
+  "items": [
+   {
+    "role": "user",
+    "text": "Tuman tushsin, qahramon minoraga yugursin"
+   },
+   {
+    "role": "ai",
+    "text": "Sahna jonli o'zgardi · 720p"
+   },
+   {
+    "role": "user",
+    "text": "Orqaga qayt"
+   },
+   {
+    "role": "ai",
+    "text": "Joy va qahramon o'sha-o'sha: xotira ishladi"
+   }
+  ]
+ }
+}

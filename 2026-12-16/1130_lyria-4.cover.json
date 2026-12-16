@@ -1,0 +1,15 @@
+{
+ "tag": "Yangi model",
+ "title": "Google Lyria 4: avval qo'shiqni rejalaydi, keyin yaratadi",
+ "accent": "#4C8DFF",
+ "date": "16.12.2026",
+ "bg": "waves",
+ "scene": {
+  "type": "voice",
+  "app": "Lyria 4 · Flow Music",
+  "items": [
+   "Reja: qismlar, temp, cholg'ular, matn",
+   "Tayyor: 5 daqiqagacha qo'shiq, 48 kHz"
+  ]
+ }
+}

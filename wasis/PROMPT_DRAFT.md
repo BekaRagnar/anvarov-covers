@@ -1,7 +1,7 @@
 # WasIs: ежедневный черновик
 
 Готовишь ОДИН слайдер WasIs и отправляешь черновик Бехзоду в бот. НИЧЕГО не публикуешь: ни в Instagram, ни в каналы. Работай без вопросов. Сначала прочитай wasis/README.md.
-Не меняй файлы вне `wasis/` и `queue/`. В `queue/` только два файла из шага 5.
+Не меняй файлы вне `wasis/`. WasIs выходит только в Instagram, Telegram-канала у него нет.
 
 1. Если в `wasis/pending/` уже есть 3 или больше файла с `"approved": false`, новый слайдер не делай: сообщи Бехзоду через SendUserMessage, что черновики ждут «ок», и закончи.
 2. Тема: первая в `wasis/topics.json` без `status`. Тема со сроком (закон вступает в силу в ближайшие 14 дней) идёт вне очереди. Если тем без статуса меньше 5, добавь 5 новых: законы и запреты разных стран, бренды, авто, предметы «тогда и сейчас»; без политических споров, войн, трагедий и частных лиц.
@@ -11,8 +11,7 @@
 5. Черновик:
    - `wasis/pending/<ГГГГ-ММ-ДД>_<slug>.json`: `{"slug", "deck": "wasis/decks/<…>", "media": ["wasis/decks/<…>/01.jpg", …], "caption": "<подпись>", "sources": ["url", …], "approved": false, "published": false, "publish_at": "<если есть wasis/instagram.json: ближайшие 19:30 по Ташкенту, ISO с +05:00; иначе пустая строка>"}`
    - подпись для Instagram: первая строка с сутью, 2–4 предложения, вопрос к читателям, авторы фото с лицензиями, 3–5 хэштегов; до 1000 символов, без ссылок.
-   - `queue/wasis_<ГГГГ-ММ-ДД>_<slug>_draft.json`: `{"chat_id": <chat_id из inbox/owner.json>, "kind": "album", "media": [те же пути], "caption": "<подпись>", "draft_for": "wasis/pending/<имя>.json"}`
-   - `queue/wasis_<ГГГГ-ММ-ДД>_<slug>_draftinfo.json`: `{"chat_id": <тот же>, "kind": "text", "caption": "WasIs, черновик слайдера\nИсточники: …\n\nЧтобы одобрить, ответьте «ok» именно на первый слайд."}`
-   В topics.json поставь теме `"status": "draft"` и дату. Удали из `wasis/photoq/` свои листы jpg. Commit, `git pull --rebase`, push (до 3 попыток). Дождись `queue/wasis_*_draft.result.json` (до 4 минут); при ошибке исправь и повтори один раз.
-6. Правки: Бехзод может ответить на черновик текстом. Тогда появится `inbox/msg_*.json` с `"kind": "edit"` и `draft_for` из `wasis/pending/`. Если такие есть со `"status": "new"`, сначала внеси эти правки, пришли исправленный черновик и поставь им `"status": "done"`.
+   - `wasis/outbox/<ГГГГ-ММ-ДД>_<slug>.json`: `{"media": [те же пути], "caption": "<подпись>", "info": "Черновик WasIs\nИсточники: …\n\n«ok» — одобрить. Правки напишите ответом на черновик.", "draft_for": "wasis/pending/<имя>.json"}`. Его отправит отдельный бот WasIs (workflow wasis_bot.yml).
+   В topics.json поставь теме `"status": "draft"` и дату. Удали из `wasis/photoq/` свои листы jpg. Commit, `git pull --rebase`, push (до 3 попыток). Дождись `wasis/outbox/<имя>.result.json` (до 4 минут); при ошибке исправь и повтори один раз под новым именем. Если результата нет, потому что секрет WASIS_BOT_TOKEN ещё не добавлен, покажи слайды Бехзоду через SendUserFile в этой сессии и напиши, что бот WasIs не подключён. Через @ragnar_ai и `queue/` НИЧЕГО не отправляй: это бот канала Anvarov.
+6. Правки: сначала запусти сбор ответов `gh api -X POST repos/BekaRagnar/anvarov-covers/actions/workflows/wasis_bot.yml/dispatches -f ref=main -f "inputs[minutes]=1"`, подожди минуту, git pull. Делай это ДО шага 1. Если есть `wasis/inbox/msg_*.json` со `"status": "new"`, внеси правки в тот черновик (`draft_for`), поставь ему `"approved": false`, отправь заново через outbox и поставь сообщению `"status": "done"`. После этого продолжай с шага 1.
 7. Отчёт через SendUserMessage: тема, сколько слайдов, что не удалось подтвердить или найти. Если что-то сорвалось, скажи прямо.

@@ -1,0 +1,47 @@
+name: WasIs draft bot
+
+# Sends drafts to the owner, then keeps reading answers for `minutes`.
+on:
+  push:
+    branches: [main]
+    paths: ["wasis/outbox/*.json"]
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How long to read answers"
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wasis-bot
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send and read
+        env:
+          WASIS_BOT_TOKEN: ${{ secrets.WASIS_BOT_TOKEN }}
+          MINUTES: ${{ github.event.inputs.minutes || '180' }}
+        run: |
+          [ -n "$WASIS_BOT_TOKEN" ] || { echo "WASIS_BOT_TOKEN is not set"; exit 1; }
+          case "$MINUTES" in ''|*[!0-9]*) MINUTES=2;; esac
+          git config user.name "wasis-bot"
+          git config user.email "actions@users.noreply.github.com"
+          end=$(( $(date +%s) + MINUTES*60 ))
+          while :; do
+            git pull -q --rebase origin main || true
+            python3 wasis/tools/bot.py || true
+            git add -A wasis/outbox wasis/inbox wasis/pending
+            if ! git diff --cached --quiet; then
+              git commit -q -m "WasIs bot"
+              for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+            fi
+            [ $(date +%s) -ge $end ] && break
+            sleep 30
+          done

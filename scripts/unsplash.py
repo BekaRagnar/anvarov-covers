@@ -18,9 +18,18 @@ def get(url, key, raw=False):
 
 
 def fetch(job, key):
-    q = urllib.parse.urlencode({"query": job["query"], "orientation": job.get("orientation", "squarish"),
-                                "per_page": 10, "content_filter": "high"})
-    res = get(f"{API}/search/photos?{q}", key)["results"]
+    words = job["query"].split()
+    tries = [(job["query"], job.get("orientation", "squarish")), (job["query"], None)]
+    if len(words) > 2:
+        tries += [(" ".join(words[:2]), None), (words[-1], None)]
+    res = []
+    for query, orient in tries:  # squarish + strict filter often returns nothing: relax step by step
+        params = {"query": query, "per_page": 10, "content_filter": "high"}
+        if orient:
+            params["orientation"] = orient
+        res = get(f"{API}/search/photos?{urllib.parse.urlencode(params)}", key)["results"]
+        if res:
+            break
     if not res:
         raise RuntimeError(f"no results for {job['query']!r}")
     ph = res[min(int(job.get("pick", 0)), len(res) - 1)]

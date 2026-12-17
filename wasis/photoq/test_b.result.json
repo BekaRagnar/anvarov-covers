@@ -1,0 +1,60 @@
+{
+ "ok": true,
+ "sheet": "wasis/photoq/test_b.jpg",
+ "items": [
+  {
+   "title": "File:Hanafuda Koi-Koi Setup 1.jpg",
+   "license": "CC BY 2.0",
+   "author": "Marcus Richert",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_1.jpg",
+   "w": 4698,
+   "h": 3177,
+   "n": 1
+  },
+  {
+   "title": "File:Nintendo Hanafuda.jpg",
+   "license": "CC BY 2.0",
+   "author": "fuzzcat",
+   "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Hanafuda.jpg",
+   "w": 2592,
+   "h": 1944,
+   "n": 2
+  },
+  {
+   "title": "File:Pine in Hanafuda.png",
+   "license": "CC BY-SA 4.0",
+   "author": "だ＊ぜ",
+   "page": "https://commons.wikimedia.org/wiki/File:Pine_in_Hanafuda.png",
+   "w": 1040,
+   "h": 1370,
+   "n": 3
+  },
+  {
+   "title": "File:Mushibana by Nintendo (early Shōwa era).jpg",
+   "license": "Public domain",
+   "author": "Nintendo",
+   "page": "https://commons.wikimedia.org/wiki/File:Mushibana_by_Nintendo_(early_Sh%C5%8Dwa_era).jpg",
+   "w": 6020,
+   "h": 3600,
+   "n": 4
+  },
+  {
+   "title": "File:Hanafuda Koi-Koi Setup 2.jpg",
+   "license": "CC BY 2.0",
+   "author": "Marcus Richert",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_2.jpg",
+   "w": 4938,
+   "h": 3294,
+   "n": 5
+  },
+  {
+   "title": "File:Hanafuda - DSCN4656.JPG",
+   "license": "CC BY-SA 3.0",
+   "author": "Gamagnyax",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafuda_-_DSCN4656.JPG",
+   "w": 2272,
+   "h": 1704,
+   "n": 6
+  }
+ ]
+}

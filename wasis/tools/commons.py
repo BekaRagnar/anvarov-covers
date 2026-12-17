@@ -14,6 +14,8 @@ API = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "WasIsBot/1.0 (https://github.com/BekaRagnar/anvarov-covers)"}
 OK = re.compile(r"^(cc0|public domain|pd\b|cc by(-sa)? \d)", re.I)
 
+STATS = {}
+
 
 def get(url, tries=4):
     for i in range(tries):
@@ -30,13 +32,20 @@ def info(params, width):
     q = {"action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo",
          "iiprop": "url|size|mime|extmetadata", "iiextmetadatafilter": "LicenseShortName|Artist", "iiurlwidth": width, **params}
     out = []
-    for p in json.loads(get(API + "?" + urllib.parse.urlencode(q))).get("query", {}).get("pages", []):
+    pages = json.loads(get(API + "?" + urllib.parse.urlencode(q))).get("query", {}).get("pages", [])
+    STATS.update(pages=len(pages), no_info=0, mime=0, licence=[])
+    for p in pages:
         ii = (p.get("imageinfo") or [None])[0]
-        if not ii or ii.get("mime") not in ("image/jpeg", "image/png"):
+        if not ii:
+            STATS["no_info"] += 1
+            continue
+        if ii.get("mime") not in ("image/jpeg", "image/png"):
+            STATS["mime"] += 1
             continue
         m = ii.get("extmetadata", {})
         lic = m.get("LicenseShortName", {}).get("value", "")
         if not OK.match(lic):
+            STATS["licence"].append(lic)
             continue
         au = html.unescape(re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", ""))).strip()
         out.append({"title": p["title"], "license": lic, "author": au[:80], "page": ii["descriptionurl"],
@@ -47,11 +56,16 @@ def info(params, width):
 
 def run(job, stem):
     if job.get("query"):
-        items = info({"generator": "search", "gsrnamespace": 6, "gsrlimit": 30,
-                      "gsrsearch": job["query"] + " filetype:bitmap"}, 500)
-        items = [i for i in items if min(i["w"], i["h"]) >= 700][: int(job.get("limit", 9))]
+        words, items, log = job["query"].split(), [], []
+        for n in range(len(words), max(0, len(words) - 2), -1):  # relax: drop the last words
+            q = " ".join(words[:n])
+            found = info({"generator": "search", "gsrnamespace": 6, "gsrlimit": 30, "gsrsearch": q}, 500)
+            log.append(f"{q}: {STATS}")
+            items = [i for i in found if min(i["w"], i["h"]) >= 600][: int(job.get("limit", 9))]
+            if items:
+                break
         if not items:
-            return {"ok": False, "error": "no free photos found"}
+            return {"ok": False, "error": "no free photos found", "log": log}
         sheet = Image.new("RGB", (1260, 340 * ((len(items) + 2) // 3)), "white")
         for n, it in enumerate(items, 1):
             im = Image.open(io.BytesIO(get(it["thumb"]))).convert("RGB")

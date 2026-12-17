@@ -1,0 +1,12 @@
+{
+  "tag": "Asosiy yangilik",
+  "title": "Google bolalar va Gemini ishi bo'yicha $1 mlrd to'laydi",
+  "accent": "#4C8DFF",
+  "date": "17.12.2026",
+  "bg": "globe",
+  "scene": {"type": "stats", "app": "Bolalar maxfiyligi: kelishuvlar", "items": [
+    {"label": "Google · Gemini, 2026", "value": 1000, "text": "$1 mlrd", "highlight": true},
+    {"label": "TikTok, 2026", "value": 400, "text": "$400 mln"},
+    {"label": "YouTube, 2019", "value": 170, "text": "$170 mln"}
+  ]}
+}

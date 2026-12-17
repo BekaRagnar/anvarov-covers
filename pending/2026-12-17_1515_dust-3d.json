@@ -1,0 +1,8 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-17/1515_dust-3d.mp4",
+ "caption": "🧊 Dust: rasm va matndan tahrirlanadigan 3D model — ochiq vaznlar bilan\n\nSandflow kompaniyasi Dust modelini ochiq e'lon qildi. U 3D obyektni tayyor «mesh» sifatida emas, balki Python kodi sifatida yozadi.\n\nNimasi bilan farq qiladi:\n➤ Har bir detal alohida funksiya: real o'lchamlar (mm) va materiallar bilan\n➤ Raqamni o'zgartirib, kodni qayta ishga tushirsangiz — obyekt yangilanadi, qaytadan generatsiya shart emas\n➤ Kirish: matn, bitta foto, 4 tagacha ko'rinish yoki o'lchamli chizma\n➤ Mexanik detallar, CAD-modellar, daraxt, o'simlik va toshlar\n\nVersiyalar: 2B, 4B va 9B parametr. Model sahifasiga ko'ra, 2B va 4B uchun 24 GB, 9B uchun 40 GB video xotira kerak. ComfyUI uchun tayyor node'lar bor — natija GLB faylga chiqadi.\n\nOchiq: model vaznlari (Hugging Face), ilmiy maqola va ~100 ming koddan iborat Sand3D dataseti.\n\n⚠️ Litsenziya CC BY-NC 4.0 — tijoriy maqsadda ishlatib bo'lmaydi.\n\n🔗 https://sandflow.ai/dust\n\n#AI #3D #OpenSource\n\n@anvarov_si",
+ "approved": true,
+ "publish_at": "2026-12-17T15:15:00+05:00"
+}

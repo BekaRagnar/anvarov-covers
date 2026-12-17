@@ -7,6 +7,8 @@ Extra optional fields in cover.json:
   "alert": "ALERT" | "LEAK" | "CVE" | "PATCH" ...   (short label, default ALERT)
   "lines": ["184 965 karta · CVV bilan", "26 ta tashkilot tekshirilgan"]  (up to 3 short REAL facts)
   "icon": leak|breach|cve|patch|scam|alert|card|ai|phone|password  (vector illustration; default by alert)
+  "photo": "photos/x.jpg"   real photo (Unsplash) tinted green behind the terminal text; replaces the icon
+  "credit": "Foto: Name / Unsplash"   tiny credit under @anvarov_si (only with photo)
 """
 import os
 
@@ -50,22 +52,54 @@ def date_iso(c):
     return f"{p[2]}-{p[1]}-{p[0]}" if len(p) == 3 else dt
 
 
+_PHOTO_CACHE = {}
+
+
+def photo_layer(path):
+    """Green night-vision photo, darkened on the left/bottom so terminal text stays readable."""
+    if path in _PHOTO_CACHE:
+        return _PHOTO_CACHE[path]
+    from PIL import ImageOps, ImageChops
+    ph = ImageOps.fit(Image.open(path).convert("L"), (S, S), centering=(0.6, 0.45))
+    ph = ImageOps.autocontrast(ph, cutoff=1)
+    col = ImageOps.colorize(ph, black=(4, 10, 8), mid=(20, 110, 80), white=(200, 255, 225), midpoint=140)
+    # scrim: strong on the left (text column) and at top/bottom, lighter on the right
+    lr = Image.linear_gradient("L").rotate(90, expand=True).resize((S, S))   # 255 at left -> 0 at right
+    lr = lr.point(lambda v: int(45 + v * 0.58))
+    tb = Image.linear_gradient("L").resize((S, S)).point(lambda v: int(max(0, v - 150) * 1.6))  # bottom
+    top = Image.linear_gradient("L").rotate(180).resize((S, S)).point(lambda v: int(max(0, v - 170) * 2.2))
+    scrim = ImageChops.lighter(ImageChops.lighter(lr, tb), top)
+    out = Image.composite(Image.new("RGB", (S, S), BG), col, scrim)
+    _PHOTO_CACHE[path] = out
+    return out
+
+
 def render(c, t=1.0, cursor_on=True):
     """t in 0..1: typing progress (prompt -> meta -> title -> facts)."""
-    img = Image.new("RGB", (S, S), BG)
+    has_photo = bool(c.get("photo")) and os.path.exists(c["photo"])
+    img = photo_layer(c["photo"]).copy() if has_photo else Image.new("RGB", (S, S), BG)
     # faint scanlines + soft green glow in a corner
     glow = Image.new("RGB", (S, S), (0, 0, 0))
     ImageDraw.Draw(glow).ellipse((560, -380, 1460, 420), fill=(14, 80, 60))
-    img = Image.blend(img, glow.filter(ImageFilter.GaussianBlur(180)), 0.45)
-    d = ImageDraw.Draw(img)
-    for y in range(0, S, 4):
-        d.line((0, y, S, y), fill=(14, 22, 20))
-    from backgrounds import apply as apply_bg
-    img = apply_bg(img, dict(c, bg_opacity=c.get("bg_opacity", 0.16)), GREEN_D).convert("RGB")
+    img = Image.blend(img, glow.filter(ImageFilter.GaussianBlur(180)), 0.25 if has_photo else 0.45)
+    if has_photo:  # translucent scanlines over the photo
+        sl = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(sl)
+        for y in range(0, S, 4):
+            sd.line((0, y, S, y), fill=(0, 0, 0, 70))
+        img = Image.alpha_composite(img.convert("RGBA"), sl).convert("RGB")
+    else:
+        d = ImageDraw.Draw(img)
+        for y in range(0, S, 4):
+            d.line((0, y, S, y), fill=(14, 22, 20))
+        from backgrounds import apply as apply_bg
+        img = apply_bg(img, dict(c, bg_opacity=c.get("bg_opacity", 0.16)), GREEN_D).convert("RGB")
     d = ImageDraw.Draw(img)
     pad = 72
 
     try:
+        if has_photo:
+            raise RuntimeError("photo replaces icon")
         from term_icons import render_png
         ill = render_png(c, 270)
         glow_l = Image.new("RGB", (S, S), (0, 0, 0))
@@ -74,7 +108,8 @@ def render(c, t=1.0, cursor_on=True):
         img.paste(ill, (S - pad - 270, 135), ill)
         d = ImageDraw.Draw(img)
     except Exception as e:  # illustration is optional
-        print("illustration skipped:", e)
+        if not has_photo:
+            print("illustration skipped:", e)
     prompt = "$ news --kiber"
     meta = f"> {date_iso(c)} · {c.get('alert', 'ALERT').upper()}"
     title = c["title"]
@@ -141,6 +176,12 @@ def render(c, t=1.0, cursor_on=True):
     d.line((pad, S - 112, S - pad, S - 112), fill=(30, 60, 50), width=2)
     lab = "@anvarov_si"
     d.text((S - pad - d.textlength(lab, font=fo), S - 86), lab, font=fo, fill=GREEN)
+    if has_photo and c.get("credit"):
+        from PIL import ImageFont
+        cf = mono(14)
+        ov = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+        ImageDraw.Draw(ov).text((S - pad - ImageDraw.Draw(ov).textlength(c["credit"], font=cf), S - 48), c["credit"], font=cf, fill=(255, 255, 255, 60))
+        img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
     return img
 
 

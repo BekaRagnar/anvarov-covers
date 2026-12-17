@@ -1,0 +1,60 @@
+{
+ "ok": true,
+ "sheet": "wasis/photoq/test_nexia.jpg",
+ "items": [
+  {
+   "title": "File:Chevrolet (Daewoo) Nexia in Beshchinar Mahallah, Tashkent 01.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Ayqironlik",
+   "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_(Daewoo)_Nexia_in_Beshchinar_Mahallah,_Tashkent_01.jpg",
+   "w": 3024,
+   "h": 4032,
+   "n": 1
+  },
+  {
+   "title": "File:Chevrolet (Daewoo) Nexia in Beshchinar Mahallah, Tashkent 02.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Ayqironlik",
+   "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_(Daewoo)_Nexia_in_Beshchinar_Mahallah,_Tashkent_02.jpg",
+   "w": 3024,
+   "h": 4032,
+   "n": 2
+  },
+  {
+   "title": "File:Chevrolet Nexia. Islom sivilizatsiyasi markazi.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Jamshid Nurkulov",
+   "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Nexia._Islom_sivilizatsiyasi_markazi.jpg",
+   "w": 2367,
+   "h": 1254,
+   "n": 3
+  },
+  {
+   "title": "File:Chevrolet Nexia T250 white front.jpg",
+   "license": "CC BY 4.0",
+   "author": "trolleyfan",
+   "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Nexia_T250_white_front.jpg",
+   "w": 1446,
+   "h": 791,
+   "n": 4
+  },
+  {
+   "title": "File:Chevrolet Nexia. Bogobod street, Tashkent, Uzbekistan 01.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Jamshid Nurkulov",
+   "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Nexia._Bogobod_street,_Tashkent,_Uzbekistan_01.jpg",
+   "w": 4483,
+   "h": 2743,
+   "n": 5
+  },
+  {
+   "title": "File:Chevrolet Nexia, Tashkent.jpg",
+   "license": "CC BY 4.0",
+   "author": "Raf24~commonswiki",
+   "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Nexia,_Tashkent.jpg",
+   "w": 4624,
+   "h": 3468,
+   "n": 6
+  }
+ ]
+}

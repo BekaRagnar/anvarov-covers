@@ -1,8 +1,0 @@
-{
- "ok": false,
- "error": "no free photos found",
- "log": [
-  "Nokia 3310: {'pages': 0, 'no_info': 0, 'mime': 0, 'licence': []}",
-  "Nokia: {'pages': 0, 'no_info': 0, 'mime': 0, 'licence': []}"
- ]
-}

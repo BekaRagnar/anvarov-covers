@@ -32,8 +32,13 @@ def info(params, width):
     q = {"action": "query", "format": "json", "formatversion": 2, "prop": "imageinfo",
          "iiprop": "url|size|mime|extmetadata", "iiextmetadatafilter": "LicenseShortName|Artist", "iiurlwidth": width, **params}
     out = []
-    pages = json.loads(get(API + "?" + urllib.parse.urlencode(q))).get("query", {}).get("pages", [])
-    STATS.update(pages=len(pages), no_info=0, mime=0, licence=[])
+    for i in range(3):  # Commons sometimes answers 200 with an error or an empty body when it is busy
+        data = json.loads(get(API + "?" + urllib.parse.urlencode(q)))
+        pages = data.get("query", {}).get("pages", [])
+        if pages or i == 2:
+            break
+        time.sleep(15 * (i + 1))
+    STATS.update(raw="" if pages else json.dumps(data)[:300], pages=len(pages), no_info=0, mime=0, licence=[])
     for p in pages:
         ii = (p.get("imageinfo") or [None])[0]
         if not ii:

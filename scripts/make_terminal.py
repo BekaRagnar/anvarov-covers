@@ -65,7 +65,7 @@ def photo_layer(path):
     col = ImageOps.colorize(ph, black=(4, 10, 8), mid=(20, 110, 80), white=(200, 255, 225), midpoint=140)
     # scrim: strong on the left (text column) and at top/bottom, lighter on the right
     lr = Image.linear_gradient("L").rotate(90, expand=True).resize((S, S))   # 255 at left -> 0 at right
-    lr = lr.point(lambda v: int(45 + v * 0.58))
+    lr = lr.point(lambda v: int(30 + v * 0.35))
     tb = Image.linear_gradient("L").resize((S, S)).point(lambda v: int(max(0, v - 150) * 1.6))  # bottom
     top = Image.linear_gradient("L").rotate(180).resize((S, S)).point(lambda v: int(max(0, v - 170) * 2.2))
     scrim = ImageChops.lighter(ImageChops.lighter(lr, tb), top)
@@ -125,6 +125,30 @@ def render(c, t=1.0, cursor_on=True):
         n = min(len(s), shown)
         shown -= n
         return s[:n], n == len(s)
+
+    if has_photo:  # dark terminal window behind the text so it stays readable over the photo
+        dd = ImageDraw.Draw(img)
+        for size_ in (58, 52, 48, 44, 40):
+            ft_ = mono(size_, True)
+            if len(wrap(dd, title, ft_, S - 2 * pad)) <= 4:
+                break
+        n_t = len(wrap(dd, title, ft_, S - 2 * pad))
+        y0 = 278
+        y1 = 330 + 70 + int(n_t * size_ * 1.25) + 26 + 46 * len(facts) + 34
+        win = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+        wd = ImageDraw.Draw(win)
+        wd.rounded_rectangle((pad - 30, y0, S - pad + 30, y1), 18, fill=(6, 12, 10, 228), outline=(93, 202, 165, 90), width=2)
+        wd.line((pad - 28, y0 + 36, S - pad + 28, y0 + 36), fill=(93, 202, 165, 50), width=1)
+        for k, colr in enumerate(((240, 115, 110), (230, 190, 90), (93, 202, 165))):
+            wd.ellipse((pad - 8 + k * 24, y0 + 12, pad + 6 + k * 24, y0 + 26), fill=colr + (220,))
+        wd.text((S - pad - 10 - wd.textlength("kiber.log", font=mono(18)), y0 + 9), "kiber.log", font=mono(18), fill=(93, 202, 165, 150))
+        # dark band behind the top prompt line
+        top = Image.linear_gradient("L").rotate(180).resize((S, 200)).point(lambda v: int(v * 0.75))
+        band = Image.new("RGBA", (S, 200), BG + (255,))
+        band.putalpha(top)
+        win.alpha_composite(band, (0, 0))
+        img = Image.alpha_composite(img.convert("RGBA"), win).convert("RGB")
+        d = ImageDraw.Draw(img)
 
     fp = mono(30)
     p_txt, p_done = take(prompt)

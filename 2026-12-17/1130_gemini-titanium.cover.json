@@ -1,0 +1,29 @@
+{
+ "tag": "Yangi model",
+ "title": "Google AI: zaifliklarni xakerlardan oldin topadi",
+ "accent": "#4C8DFF",
+ "date": "17.12.2026",
+ "bg": "matrix",
+ "scene": {
+  "type": "stats",
+  "app": "Wiz pentest sinovi, %",
+  "items": [
+   {
+    "label": "Gemini Titanium",
+    "value": 76.2,
+    "text": "76.2",
+    "highlight": true
+   },
+   {
+    "label": "Gemini 4 Neon",
+    "value": 46.0,
+    "text": "46.0"
+   },
+   {
+    "label": "Gemini 4 Carbon",
+    "value": 11.9,
+    "text": "11.9"
+   }
+  ]
+ }
+}

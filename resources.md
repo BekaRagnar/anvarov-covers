@@ -56,3 +56,12 @@
 - Open WebUI · https://github.com/open-webui/open-webui
 - Jan · https://github.com/janhq/jan
 - Unsloth · https://github.com/unslothai/unsloth
+
+## 2026-12-17 · 7 ta vosita: ovoz va AI bilan kompyuter boshqaruvi · пост: https://t.me/anvarov_si/252
+- Freefall · https://github.com/walidboulanouar/freefall
+- Opensky · https://github.com/saadkamal/opensky
+- Cua · https://github.com/trycua/cua
+- Windows-MCP · https://github.com/CursorTouch/Windows-MCP
+- Agent S · https://github.com/simular-ai/Agent-S
+- Handy · https://github.com/cjpais/Handy
+- OpenWhispr · https://github.com/OpenWhispr/openwhispr

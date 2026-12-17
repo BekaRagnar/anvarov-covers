@@ -1,0 +1,67 @@
+{
+ "tag": "Kiberxavfsizlik",
+ "title": "AQSh Adliya vazirligi tizimi buzildi: hujumda AI ishlatilgan",
+ "accent": "#E5484D",
+ "date": "17.12.2026",
+ "alert": "BREACH",
+ "icon": "ai",
+ "bg": "matrix",
+ "lines": [
+  "Favqulodda xabarnoma tizimi",
+  "Vazirlik hodisani tasdiqladi",
+  "Tizim tarmoqdan uzilgan"
+ ],
+ "photo": "photos/2026-12-17_1400_doj-buzildi.jpg",
+ "credit": "Foto: Tyler / Unsplash",
+ "slides": [
+  {
+   "title": "Nima bo'ldi?",
+   "text": "Xakerlar AQSh Adliya vazirligining xodimlarga favqulodda xabar yuboradigan tizimiga kirgan.",
+   "bullets": [
+    "Fayllar 10-dekabrda nusxalangan (Politico)",
+    "Vazirlik: bu foydalanishdan chiqarilayotgan eski tizim",
+    "Tizim tarmoqdan uzildi, tergov ketmoqda",
+    "Xizmatlarda jiddiy uzilish yo'q"
+   ]
+  },
+  {
+   "title": "AI bu yerda nima qilgan?",
+   "text": "Hujum izlarini Isroilning Gambit Security kompaniyasi xakerlar qoldirgan loglardan topdi.",
+   "bullets": [
+    "Loglar ARTEX ishlagan serverda turgan",
+    "ARTEX bir nechta AI modelni hujumga ishlatadi",
+    "Gambit: kirish yo'li — Microsoft platformasidagi zaiflik",
+    "Aynan qaysi zaiflik ekani ochiq aytilmagan"
+   ]
+  },
+  {
+   "title": "Nima hali tasdiqlanmagan?",
+   "text": "Da'vo va faktni ajratib olaylik.",
+   "bullets": [
+    "Gambit fikricha, telefon raqamlari va yozishmalar olingan. Vazirlik buni tasdiqlamadi",
+    "Qancha odamga ta'sir qilgani noma'lum",
+    "Hujum ortida kim turgani aytilmagan"
+   ]
+  },
+  {
+   "title": "Raqamingiz sizib chiqqan bo'lsa",
+   "text": "Telefon raqami firibgarga ishonchli ko'rinadigan xabar yozish uchun yetarli.",
+   "bullets": [
+    "SMS'dagi havolani bosmang, ilovaga o'zingiz kiring",
+    "Tasdiqlash kodini hech kimga aytmang",
+    "«Idoradan» qo'ng'iroq bo'lsa, rasmiy raqamga o'zingiz qayta tering",
+    "Ikki bosqichli himoyani yoqing"
+   ]
+  },
+  {
+   "title": "Windows serveringiz bormi?",
+   "text": "Microsoft IIS serverlari uchun shu tavsiyalarni bergan. Slaydni adminingizga yuboring.",
+   "bullets": [
+    "8- va 10-dekabrdagi yangilanishlarni o'rnating",
+    "Faqat IIS'ni emas, butun serverni qayta yoqing",
+    "Yamoqsiz turgan serverda buzib kirish izlarini qidiring",
+    "Shubha bo'lsa, ASP.NET kalitlarini almashtiring"
+   ]
+  }
+ ]
+}

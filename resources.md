@@ -65,3 +65,12 @@
 - Agent S · https://github.com/simular-ai/Agent-S
 - Handy · https://github.com/cjpais/Handy
 - OpenWhispr · https://github.com/OpenWhispr/openwhispr
+
+## 2026-12-18 · 7 ta bepul test vositasi · пост: https://t.me/anvarov_si/263
+- Tear · https://github.com/anomalyco/tear
+- Playwright · https://github.com/microsoft/playwright
+- Vitest · https://github.com/vitest-dev/vitest
+- pytest · https://github.com/pytest-dev/pytest
+- Bruno · https://github.com/usebruno/bruno
+- k6 · https://github.com/grafana/k6
+- Hurl · https://github.com/Orange-OpenSource/hurl

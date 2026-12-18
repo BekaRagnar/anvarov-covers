@@ -5,7 +5,9 @@
  "kind": "news",
  "draft_for": null,
  "text": "xozir chiqar",
- "status": "new",
+ "status": "done",
  "forward_from": null,
- "urls": []
+ "urls": [],
+ "pending": "pending/2026-12-18_0925_bot_lab-oqish.json",
+ "note": "'xozir chiqar' = publish approved lab-oqish now"
 }

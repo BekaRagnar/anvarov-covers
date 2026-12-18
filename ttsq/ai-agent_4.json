@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Agentga faqat kerakli ilovalarni ulang. Har bir tasdiqdan oldin nima qilinayotganini tekshiring. Yakuniy qaror doim sizda qolsin.",
+ "out": "voice/ai-agent_4.wav"
+}

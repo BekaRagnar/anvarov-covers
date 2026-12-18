@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Muhim harakatlardan oldin, masalan, xarid qilish yoki xabar yuborishda, agent sizdan ruxsat so'raydi. Buning uchun bitta bosish yoki ovozli tasdiq kifoya.",
+ "out": "voice/ai-agent_3.wav"
+}

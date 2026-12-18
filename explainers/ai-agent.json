@@ -1,0 +1,62 @@
+{
+ "slug": "ai-agent",
+ "voice": "Algenib",
+ "scenes": [
+  {
+   "type": "chat",
+   "tag": "YANGILIK",
+   "t1": "AI ENDI",
+   "t2": "O'ZI ISH QILADI",
+   "acc": "#E5484D",
+   "messages": [["me", "Ertangi uchrashuvni kalendarga qo'sh"], ["them", "Qo'shdim. Javob xati qoralamasi ham tayyor."]],
+   "note1": "Google Gemini agenti — 14-dekabr.",
+   "note2": "AQSh, Kanada, Avstraliya va Koreyada, bepul.",
+   "say": "O'n to'rtinchi dekabrda Google Gemini agentini taqdim etdi. Endi sun'iy intellekt faqat javob bermaydi, balki ishni o'zi bajaradi."
+  },
+  {
+   "type": "compare",
+   "tag": "FARQI NIMADA",
+   "t1": "CHAT-BOT",
+   "t2": "VA AGENT",
+   "acc": "#4CC2FF",
+   "left": {"title": "CHAT-BOT", "items": ["Faqat javob beradi", "Ishni o'zingiz qilasiz"]},
+   "right": {"title": "AGENT", "items": ["Vazifani bajaradi", "Ilovalardan foydalanadi"]},
+   "note1": "Agent — javob emas, harakat.",
+   "note2": "Gmail, Calendar va veb orqali ishlaydi.",
+   "say": "Chat-bot savolga javob beradi, ishni esa o'zingiz qilasiz. Agent vazifani o'zi bajaradi: pochtani ko'radi, kalendarni tartiblaydi, narxlarni solishtiradi."
+  },
+  {
+   "type": "steps",
+   "tag": "QANDAY ISHLAYDI",
+   "t1": "BIR SO'ROV —",
+   "t2": "BIR NECHA QADAM",
+   "acc": "#B48CFF",
+   "items": ["Vazifani qadamlarga bo'ladi", "Kerakli ilovani ochadi", "Natijani sizga ko'rsatadi"],
+   "note1": "Bir nechta vazifa parallel bajariladi.",
+   "note2": "Muhim narsa bo'lsa, o'zi eslatadi.",
+   "say": "Agent vazifani qadamlarga bo'ladi, kerakli ilovani ochadi va natijani sizga ko'rsatadi. Bir vaqtda bir nechta vazifani bajara oladi."
+  },
+  {
+   "type": "chat",
+   "tag": "NAZORAT",
+   "t1": "PUL VA XABAR —",
+   "t2": "FAQAT RUXSAT BILAN",
+   "acc": "#FF8A4C",
+   "messages": [["them", "Konsertga chipta topdim. Sotib olaymi?"], ["me", "Tasdiqlayman"]],
+   "note1": "Bitta bosish yoki ovozli tasdiq.",
+   "note2": "Xarid va xabar yuborishdan oldin so'raydi.",
+   "say": "Muhim harakatlardan oldin, masalan, xarid qilish yoki xabar yuborishda, agent sizdan ruxsat so'raydi. Buning uchun bitta bosish yoki ovozli tasdiq kifoya."
+  },
+  {
+   "type": "checklist",
+   "tag": "XULOSA",
+   "t1": "AGENTDAN",
+   "t2": "QANDAY FOYDALANISH?",
+   "acc": "#5DE38A",
+   "items": ["Faqat kerakli ilovalarni ulang", "Tasdiqlashdan oldin tekshiring", "Yakuniy qaror — sizda"],
+   "note1": "Agent — yordamchi, xo'jayin emas.",
+   "note2": "Google: «yaqindan kuzating, kerak bo'lsa to'xtating».",
+   "say": "Agentga faqat kerakli ilovalarni ulang. Har bir tasdiqdan oldin nima qilinayotganini tekshiring. Yakuniy qaror doim sizda qolsin."
+  }
+ ]
+}

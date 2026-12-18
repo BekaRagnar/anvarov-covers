@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "O'n to'rtinchi dekabrda Google Gemini agentini taqdim etdi. Endi sun'iy intellekt faqat javob bermaydi, balki ishni o'zi bajaradi.",
+ "out": "voice/ai-agent_0.wav"
+}

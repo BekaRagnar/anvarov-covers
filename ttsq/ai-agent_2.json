@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Agent vazifani qadamlarga bo'ladi, kerakli ilovani ochadi va natijani sizga ko'rsatadi. Bir vaqtda bir nechta vazifani bajara oladi.",
+ "out": "voice/ai-agent_2.wav"
+}

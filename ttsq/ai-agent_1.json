@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Chat-bot savolga javob beradi, ishni esa o'zingiz qilasiz. Agent vazifani o'zi bajaradi: pochtani ko'radi, kalendarni tartiblaydi, narxlarni solishtiradi.",
+ "out": "voice/ai-agent_1.wav"
+}

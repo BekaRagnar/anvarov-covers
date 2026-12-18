@@ -1,14 +1,14 @@
 [
-{"slug":"avtomarki","rubric":"Авто","topic":"Автомарки, которые начинали не с машин: Lamborghini, Toyota, BMW, Mazda","status":"draft","date":"2026-12-18"},
-{"slug":"brendy-nachalo","rubric":"Бренды","topic":"С чего начинали бренды: Nintendo (карты), Nokia (бумага), Samsung (торговля), LEGO (деревянные игрушки)"},
-{"slug":"uzavto","rubric":"Авто","topic":"Автопром Узбекистана: от Tico, Nexia и Damas до сегодняшних моделей"},
-{"slug":"koreya-sobaki","rubric":"Законы","topic":"Южная Корея: с февраля 2027 полностью вступает в силу запрет торговли собачьим мясом"},
-{"slug":"porsche-911","rubric":"Авто","topic":"Porsche 911: одна модель через десятилетия"},
-{"slug":"telefony","rubric":"Бренды","topic":"Мобильный телефон: от первых моделей до смартфона"},
-{"slug":"new-york-ii","rubric":"Законы","topic":"Нью-Йорк: с 1 января 2027 ИИ-чат-ботам запрещено изображать друзей детей (S9051-B)"},
-{"slug":"corolla","rubric":"Авто","topic":"Toyota Corolla: первое поколение и нынешнее"},
-{"slug":"kompyutery","rubric":"Бренды","topic":"Компьютеры: Apple, IBM и другие, первая модель и сегодняшняя"},
-{"slug":"golf","rubric":"Авто","topic":"Volkswagen Golf: первое поколение и нынешнее"},
-{"slug":"igrovye-pristavki","rubric":"Бренды","topic":"Игровые приставки: первая и нынешняя у Nintendo, Sony, Microsoft"},
-{"slug":"s-class","rubric":"Авто","topic":"Mercedes-Benz S-Class через поколения"}
+{"slug": "avtomarki", "rubric": "Авто", "topic": "Автомарки, которые начинали не с машин: Lamborghini, Toyota, BMW, Mazda", "status": "draft", "date": "2026-12-18"},
+{"slug": "brendy-nachalo", "rubric": "Бренды", "topic": "С чего начинали бренды: Nintendo (карты), Nokia (бумага), Samsung (торговля), LEGO (деревянные игрушки)"},
+{"slug": "uzavto", "rubric": "Авто", "topic": "Автопром Узбекистана: от Tico, Nexia и Damas до сегодняшних моделей"},
+{"slug": "koreya-sobaki", "rubric": "Законы", "topic": "Южная Корея: с февраля 2027 полностью вступает в силу запрет торговли собачьим мясом"},
+{"slug": "porsche-911", "rubric": "Авто", "topic": "Porsche 911: одна модель через десятилетия"},
+{"slug": "telefony", "rubric": "Бренды", "topic": "Мобильный телефон: от первых моделей до смартфона"},
+{"slug": "new-york-ii", "rubric": "Законы", "topic": "Нью-Йорк: с 1 января 2027 ИИ-чат-ботам запрещено изображать друзей детей (S9051-B)", "status": "draft", "date": "2026-12-18"},
+{"slug": "corolla", "rubric": "Авто", "topic": "Toyota Corolla: первое поколение и нынешнее"},
+{"slug": "kompyutery", "rubric": "Бренды", "topic": "Компьютеры: Apple, IBM и другие, первая модель и сегодняшняя"},
+{"slug": "golf", "rubric": "Авто", "topic": "Volkswagen Golf: первое поколение и нынешнее"},
+{"slug": "igrovye-pristavki", "rubric": "Бренды", "topic": "Игровые приставки: первая и нынешняя у Nintendo, Sony, Microsoft"},
+{"slug": "s-class", "rubric": "Авто", "topic": "Mercedes-Benz S-Class через поколения"}
 ]

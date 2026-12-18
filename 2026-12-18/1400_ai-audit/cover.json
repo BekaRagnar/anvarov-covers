@@ -1,0 +1,71 @@
+{
+ "tag": "Qo'llanma",
+ "title": "Yil yakuni: AI vositalaringizni audit qiling",
+ "accent": "#A855F7",
+ "date": "18.12.2026",
+ "bg": "network",
+ "scene": {
+  "type": "settings",
+  "app": "AI audit 2026",
+  "items": [
+   {"label": "Keraksiz obunalar", "hint": "3 oy ochilmagan", "value": false},
+   {"label": "Ulangan ilovalar", "hint": "Gmail, Calendar, Drive", "value": "Tekshirish"},
+   {"label": "Agentlarga kirish", "hint": "Agent access", "value": false},
+   {"label": "AI xotirasi", "hint": "eski ma'lumotlarni o'chirish", "value": 0.4},
+   {"label": "Modelni o'qitish", "hint": "Improve the model", "value": false}
+  ]
+ },
+ "slides": [
+  {
+   "title": "1-qadam: Ro'yxat tuzing",
+   "text": "Qaysi AI xizmatlardan foydalanayotganingizni yozib chiqing: chat-botlar, rasm va video generatorlar, kengaytmalar.",
+   "bullets": [
+    "Pullik obunalarni alohida belgilang",
+    "3 oy ochilmagan xizmatni bekor qiling",
+    "Keraksiz akkauntlarni o'chiring"
+   ]
+  },
+  {
+   "title": "2-qadam: Ulangan ilovalar va agentlar",
+   "text": "Google akkauntida myaccount.google.com/linkedapps sahifasini oching.",
+   "bullets": [
+    "Access to your Google Account: kim kirishi mumkin",
+    "Agent access filtri: agentlar qaysi ilovalardan foydalanadi",
+    "Keraksizini See details → Remove access",
+    "Agent uchun: Stop using"
+   ]
+  },
+  {
+   "title": "3-qadam: Xotira va o'qitish",
+   "text": "ChatGPT: Settings → Data controls → Improve the model for everyone ni o'chiring.",
+   "bullets": [
+    "Xotira (Memory) bo'limida eski va shaxsiy faktlarni o'chiring",
+    "Maxfiy savollar uchun Temporary chat: tarixga tushmaydi, xotira yangilanmaydi"
+   ]
+  },
+  {
+   "title": "4-qadam: Ma'lumotlaringizni saqlang",
+   "text": "Muhim suhbatlarni yo'qotmaslik uchun nusxa oling.",
+   "bullets": [
+    "ChatGPT: sozlamalardan nusxa so'rang",
+    "Free, Go, Plus va Pro uchun mavjud",
+    "Business'da eksportni workspace egasi qiladi"
+   ]
+  },
+  {
+   "title": "5-qadam: AI bilan reja tuzing",
+   "text": "Ro'yxatingizni AI'ga bering va shaxsiy reja oling:",
+   "prompt": "Men quyidagi AI vositalardan foydalanaman: [ro'yxat]. Har biri uchun: 1) u qaysi ma'lumotlarimga kira oladi, 2) qaysi sozlamani tekshirishim kerak, 3) saqlash yoki o'chirish kerakmi. Jadval qilib ber."
+  },
+  {
+   "title": "Saqlab qo'ying",
+   "text": "Auditni har chorakda takrorlang: kamroq kirish — kamroq xavf.",
+   "bullets": [
+    "Obunalar ro'yxati",
+    "Ulangan ilovalar va agentlar",
+    "Xotira va o'qitish",
+    "Eksport va promt"
+   ]
+  }
+ ]
+}

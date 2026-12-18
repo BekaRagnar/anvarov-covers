@@ -1,0 +1,16 @@
+{
+ "tag": "Yangi model",
+ "title": "Mistral 5: ochiq vaznli Nano va Flash chiqdi",
+ "accent": "#7C5CFF",
+ "date": "18.12.2026",
+ "bg": "network",
+ "scene": {
+  "type": "stats",
+  "app": "Artificial Analysis indeksi",
+  "items": [
+   {"label": "DeepSeek (yangi)", "value": 40.6, "text": "40.6"},
+   {"label": "Mistral 5 Flash", "value": 40.4, "text": "40.4", "highlight": true},
+   {"label": "Mistral 5 Nano", "value": 35.6, "text": "35.6", "highlight": true}
+  ]
+ }
+}

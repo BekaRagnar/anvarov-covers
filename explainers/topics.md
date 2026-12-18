@@ -9,7 +9,7 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - [ ] AI yaratgan rasmni qanday aniqlash mumkin: SynthID va C2PA belgilari
 - [x] Kvant kompyuter va Bitcoin: 292 s → 21 s (Google Quantum AI, dekabr 2026)
 - [ ] AI poygasi: ChatGPT, Gemini, Claude — kim tezroq o'syapti (Similarweb)
-- [ ] AI agentlar: chat-bot va agentning farqi (QwenWork, Grok, ChatGPT misolida)
+- [x] AI agentlar: chat-bot va agentning farqi (QwenWork, Grok, ChatGPT misolida)
 
 ## Kiberxavfsizlik (payshanba)
 - [x] Telegram akkaunt qanday o'g'irlanadi ("ovoz bering" havolasi) va bulutli parol
@@ -23,3 +23,4 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - 2026-12-11 · IB · Ovoz klonlash (3 soniya, McAfee) · explainers/ovoz-klon.json
 - 2026-12-15 · AI · Kvant kompyuter va Bitcoin (21 s, Google Quantum AI) · explainers/kvant-bitcoin.json
 - 2026-12-17 · IB · Telegram «chat ko'chdi» fishingi (2 808 holat, Markaziy bank) · explainers/chat-kochdi.json
+- 2026-12-19 · AI · AI agentlar: chat-bot va agent farqi (Google Gemini agenti, 14-dekabr) · explainers/ai-agent.json

@@ -5,7 +5,9 @@
  "kind": "news",
  "draft_for": null,
  "text": "Tasdiqla va chiqar kanlga",
- "status": "new",
+ "status": "done",
  "forward_from": null,
- "urls": []
+ "urls": [],
+ "pending": "pending/2026-12-19_1320_bot_zidane.json",
+ "note": "approval for unconfirmed Zidane news (msg 869401938) -> fact-check draft"
 }

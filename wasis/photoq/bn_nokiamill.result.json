@@ -1,0 +1,8 @@
+{
+ "ok": false,
+ "error": "no free photos found",
+ "log": [
+  "Nokia Ab paper mill: {'raw': '', 'pages': 27, 'no_info': 0, 'mime': 27, 'licence': []}",
+  "Nokia Ab paper: {'raw': '', 'pages': 30, 'no_info': 0, 'mime': 30, 'licence': []}"
+ ]
+}

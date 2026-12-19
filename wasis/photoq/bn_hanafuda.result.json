@@ -1,0 +1,87 @@
+{
+ "ok": true,
+ "sheet": "wasis/photoq/bn_hanafuda.jpg",
+ "items": [
+  {
+   "title": "File:Nintendo Hanafuda.jpg",
+   "license": "CC BY 2.0",
+   "author": "fuzzcat",
+   "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Hanafuda.jpg",
+   "w": 2592,
+   "h": 1944,
+   "n": 1
+  },
+  {
+   "title": "File:Hanafuda Koi-Koi Setup 1.jpg",
+   "license": "CC BY 2.0",
+   "author": "Marcus Richert",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_1.jpg",
+   "w": 4698,
+   "h": 3177,
+   "n": 2
+  },
+  {
+   "title": "File:Mushibana by Nintendo (early Shōwa era).jpg",
+   "license": "Public domain",
+   "author": "Nintendo",
+   "page": "https://commons.wikimedia.org/wiki/File:Mushibana_by_Nintendo_(early_Sh%C5%8Dwa_era).jpg",
+   "w": 6020,
+   "h": 3600,
+   "n": 3
+  },
+  {
+   "title": "File:Pine in Hanafuda.png",
+   "license": "CC BY-SA 4.0",
+   "author": "だ＊ぜ",
+   "page": "https://commons.wikimedia.org/wiki/File:Pine_in_Hanafuda.png",
+   "w": 1040,
+   "h": 1370,
+   "n": 4
+  },
+  {
+   "title": "File:Hanafuda Koi-Koi Setup 2.jpg",
+   "license": "CC BY 2.0",
+   "author": "Marcus Richert",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafuda_Koi-Koi_Setup_2.jpg",
+   "w": 4938,
+   "h": 3294,
+   "n": 5
+  },
+  {
+   "title": "File:Hanafudam11Tanevi.png",
+   "license": "Public domain",
+   "author": "Gemini (Nano Banana 3)",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafudam11Tanevi.png",
+   "w": 800,
+   "h": 1313,
+   "n": 6
+  },
+  {
+   "title": "File:Hanafudam8Tanevi.png",
+   "license": "Public domain",
+   "author": "Gemini (Nano Banana 3)",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafudam8Tanevi.png",
+   "w": 768,
+   "h": 1260,
+   "n": 7
+  },
+  {
+   "title": "File:Hanafudam4Tanevi.png",
+   "license": "Public domain",
+   "author": "Gemini (Nano Banana 3)",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafudam4Tanevi.png",
+   "w": 768,
+   "h": 1260,
+   "n": 8
+  },
+  {
+   "title": "File:Hanafudam8Kasu1vi.png",
+   "license": "Public domain",
+   "author": "Gemini (Nano Banana 3)",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanafudam8Kasu1vi.png",
+   "w": 800,
+   "h": 1313,
+   "n": 9
+  }
+ ]
+}

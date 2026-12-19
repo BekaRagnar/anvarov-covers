@@ -1,0 +1,87 @@
+{
+ "ok": true,
+ "sheet": "wasis/photoq/bn_galaxy.jpg",
+ "items": [
+  {
+   "title": "File:Samsung Galaxy S24 (webtekno) 008.png",
+   "license": "CC BY 3.0",
+   "author": "webtekno",
+   "page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24_(webtekno)_008.png",
+   "w": 3840,
+   "h": 2160,
+   "n": 1
+  },
+  {
+   "title": "File:SAMSUNG Galaxy S24 Ultra.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Dinkun Chen",
+   "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S24_Ultra.jpg",
+   "w": 3908,
+   "h": 6868,
+   "n": 2
+  },
+  {
+   "title": "File:SAMSUNG Galaxy S24 Ultra (5).jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Dinkun Chen",
+   "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S24_Ultra_(5).jpg",
+   "w": 5738,
+   "h": 2730,
+   "n": 3
+  },
+  {
+   "title": "File:SAMSUNG Galaxy S24 Ultra (6).jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Dinkun Chen",
+   "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S24_Ultra_(6).jpg",
+   "w": 2640,
+   "h": 4558,
+   "n": 4
+  },
+  {
+   "title": "File:SAMSUNG Galaxy S24 Ultra (3).jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Dinkun Chen",
+   "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S24_Ultra_(3).jpg",
+   "w": 6283,
+   "h": 2660,
+   "n": 5
+  },
+  {
+   "title": "File:SAMSUNG Galaxy S24 Ultra (4).jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Dinkun Chen",
+   "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S24_Ultra_(4).jpg",
+   "w": 2387,
+   "h": 5795,
+   "n": 6
+  },
+  {
+   "title": "File:Samsung Galaxy S24 01.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Ganesh Mohan T",
+   "page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24_01.jpg",
+   "w": 12240,
+   "h": 16320,
+   "n": 7
+  },
+  {
+   "title": "File:Samsung Galaxy S24 02.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Ganesh Mohan T",
+   "page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24_02.jpg",
+   "w": 12240,
+   "h": 16320,
+   "n": 8
+  },
+  {
+   "title": "File:Samsung Galaxy S24+ 01.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Ganesh Mohan T",
+   "page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24%2B_01.jpg",
+   "w": 9773,
+   "h": 9773,
+   "n": 9
+  }
+ ]
+}

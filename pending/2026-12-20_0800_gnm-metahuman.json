@@ -1,0 +1,8 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-20/0800_gnm-metahuman.mp4",
+ "caption": "🧑‍🎨 Bitta fotodan — tayyor MetaHuman personaj\n\nBir texnik-rassom bitta suratdan Unreal Engine uchun to'liq riglangan MetaHuman yasaydigan vosita qurdi. 3D skan ham, fotogrammetriya ham kerak emas.\n\nQanday ishlaydi:\n➤ Foto → Google'ning ochiq GNM modeli boshni 3D shaklga moslaydi\n➤ Natija MetaHuman topologiyasiga ko'chiriladi va «From Template» orqali tayyor personaj chiqadi\n➤ Lokal veb-vosita Unreal'ni o'zi ishga tushiradi va boshqaradi\n➤ Muallifning aytishicha, bir yuz ~4–5 daqiqa oladi\n\nQiyin joyi: oddiy usul lab va qovoqlarni aralashtirib yuborgan. Muallif har bir MetaHuman nuqtasini to'g'ridan-to'g'ri GNM yuzasiga bog'lab, muammoni hal qilgan.\n\nGNM Head — Google iyul oyida ochgan parametrik bosh modeli: real 3D skanlardan o'rgatilgan, 250 dan ortiq shakl va 380 dan ortiq mimika parametri bor, ko'z, tish va til ham. Litsenziya Apache 2.0 — tijoriy loyihalarda ham ishlatish mumkin.\n\n🔗 GNM: https://github.com/google/GNM\n\n#GameDev #UnrealEngine #AI\n\n@anvarov_si",
+ "approved": true,
+ "publish_at": "2026-12-20T08:00:00+05:00"
+}

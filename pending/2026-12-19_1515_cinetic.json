@@ -1,0 +1,8 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-19/1515_cinetic.mp4",
+ "caption": "🎬 Cinetic: Claude Code va Codex endi motion-dizayner va rejissyor\n\nGitHub'da Cinetic v3 chiqdi — Claude Code, Codex va Cursor uchun ochiq skill. Mahsulot va g'oyani tasvirlaysiz, agent esa reklama roligi, mahsulot taqdimoti yoki logo animatsiyasini o'zi yasaydi.\n\nAgent nima qiladi:\n➤ Ssenariy va kadrlar rejasini yozadi\n➤ Grafika va tipografiyani animatsiya qiladi (273 ta texnikadan iborat kutubxona)\n➤ Ovoz effektlarini kadrlarga sinxronlaydi, xohlasangiz musiqa qo'shadi\n➤ Natijani o'zi tekshiradi: kadrlar varag'i, tasvir va ovoz tahlili, «tanqidchi» bosqichi\n\nNatija — 1080p, 60 FPS video (vertikal 9:16 ham bor) va har bir elementni o'zgartirish mumkin bo'lgan manba kodi. Render kompyuteringizda bajariladi.\n\nO'rnatish: npx skills add Leonxlnx/cinetic\n\n⚠️ Skill MIT litsenziyasida, lekin u standart ravishda Remotion'da ishlaydi. Remotion 4 va undan ko'p xodimli kompaniyalardan alohida litsenziya talab qiladi.\n\n🔗 https://github.com/Leonxlnx/cinetic\n\n#AI #ClaudeCode #OpenSource\n\n@anvarov_si",
+ "approved": true,
+ "publish_at": "2026-12-19T15:15:00+05:00"
+}

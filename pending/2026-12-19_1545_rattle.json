@@ -1,0 +1,8 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "photo",
+ "media": "2026-12-19/1545_rattle.png",
+ "caption": "🐍 Anthropic o'z dasturlash tilini chiqardi — Rattle\n\nAnthropic GitHub'da Rattle'ni ochiq e'lon qildi. Bu — Rust'ga o'xshash, bog'liq tiplarga (dependent types) ega til. Asosiy g'oya: kod nafaqat yoziladi, balki to'g'ri ishlashi matematik isbotlanadi.\n\nNega kerak:\nREADME'da yozilishicha, kodning katta qismini LLM'lar yozadigan dunyoda dasturlarni formal tekshirish xavfsiz dasturlashning asosiy texnologiyasiga aylanadi. AI kod bilan birga uning isbotini ham yozadi, mustaqil tekshiruvchi isbotni tekshiradi, odam esa talablarni nazorat qiladi.\n\nNimalar ko'rsatilgan:\n➤ Lean'ning Mathlib kutubxonasidan 230 mingdan ortiq teorema o'z AnTT tizimiga ko'chirilgan\n➤ Formal x86 modelida Linux yuklangan, GCC, Python, nginx va Doom ishlagan\n➤ Tekshirilgan zlib libdeflate'dan ~1,5 baravar tez (dastlabki test)\n\n⚠️ Bu tadqiqot prevyusi: qo'llab-quvvatlanmaydi, xavfsizlik auditidan o'tmagan, ishlab chiqarishga yaramaydi. Rust'dan 10 baravar tez yig'ish hozircha maqsad, natija emas.\n\n🔗 https://github.com/anthropics/rattle\n\n#Dasturlash #Anthropic #Rust\n\n@anvarov_si",
+ "approved": true,
+ "publish_at": "2026-12-19T15:45:00+05:00"
+}

@@ -1,0 +1,8 @@
+{
+ "ok": false,
+ "error": "no free photos found",
+ "log": [
+  "Nokia antenna base station: {'raw': '', 'pages': 12, 'no_info': 0, 'mime': 12, 'licence': []}",
+  "Nokia antenna base: {'raw': '', 'pages': 14, 'no_info': 0, 'mime': 14, 'licence': []}"
+ ]
+}

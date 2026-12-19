@@ -1,0 +1,8 @@
+{
+ "ok": false,
+ "error": "no free photos found",
+ "log": [
+  "Nokia wood pulp mill 1860s: {'raw': '{\"batchcomplete\": true}', 'pages': 0, 'no_info': 0, 'mime': 0, 'licence': []}",
+  "Nokia wood pulp mill: {'raw': '', 'pages': 4, 'no_info': 0, 'mime': 4, 'licence': []}"
+ ]
+}

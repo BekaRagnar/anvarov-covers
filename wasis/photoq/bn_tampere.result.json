@@ -1,0 +1,8 @@
+{
+ "ok": false,
+ "error": "no free photos found",
+ "log": [
+  "Tammerkoski Idestam mill: {'raw': '{\"batchcomplete\": true}', 'pages': 0, 'no_info': 0, 'mime': 0, 'licence': []}",
+  "Tammerkoski Idestam: {'raw': '{\"batchcomplete\": true}', 'pages': 0, 'no_info': 0, 'mime': 0, 'licence': []}"
+ ]
+}

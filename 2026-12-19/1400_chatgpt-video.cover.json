@@ -1,0 +1,6 @@
+{"tag": "Qo'llanma", "title": "ChatGPT'ga kamerani ko'rsating: jonli video", "accent": "#10A37F", "date": "19.12.2026", "bg": "waves",
+ "scene": {"type": "chat", "app": "ChatGPT · GPT-Live-1.2 · video", "items": [
+  {"role": "user", "text": "Kamerani yoqdim. Bu javonni qanday yig'aman?"},
+  {"role": "ai", "text": "Ko'ryapman: avval yon panellarni pastki taxtaga ulang."},
+  {"role": "user", "text": "Endi ekranimni ham ko'rsataman"},
+  {"role": "ai", "text": "Yaxshi, «+» → Share screen ni bosing"}]}}

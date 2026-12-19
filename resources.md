@@ -74,3 +74,11 @@
 - Bruno · https://github.com/usebruno/bruno
 - k6 · https://github.com/grafana/k6
 - Hurl · https://github.com/Orange-OpenSource/hurl
+
+## 2026-12-19 · 6 ta bepul UI komponent kutubxonasi · пост: https://t.me/anvarov_si/272
+- shadcn/ui · https://github.com/shadcn-ui/ui
+- daisyUI · https://github.com/saadeghi/daisyui
+- Mantine · https://github.com/mantinedev/mantine
+- HeroUI · https://github.com/heroui-inc/heroui
+- Magic UI · https://github.com/magicuidesign/magicui
+- Base UI · https://github.com/mui/base-ui

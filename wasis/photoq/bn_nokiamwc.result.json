@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "sheet": "wasis/photoq/bn_nokiamwc.jpg",
+ "items": [
+  {
+   "title": "File:Sophia Antipolis 04.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Bjoertvedt",
+   "page": "https://commons.wikimedia.org/wiki/File:Sophia_Antipolis_04.jpg",
+   "w": 1536,
+   "h": 2048,
+   "n": 1
+  },
+  {
+   "title": "File:Microsoft 02.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Bjoertvedt",
+   "page": "https://commons.wikimedia.org/wiki/File:Microsoft_02.jpg",
+   "w": 2048,
+   "h": 1536,
+   "n": 2
+  },
+  {
+   "title": "File:Infineon stand at GSMA Barcelona 20080211.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Bjoertvedt",
+   "page": "https://commons.wikimedia.org/wiki/File:Infineon_stand_at_GSMA_Barcelona_20080211.jpg",
+   "w": 2048,
+   "h": 1536,
+   "n": 3
+  }
+ ]
+}

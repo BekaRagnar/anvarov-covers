@@ -1,0 +1,3 @@
+{"tag": "Kiberxavfsizlik", "title": "LiteLLM'da zaiflik: AI API kalitlari xavf ostida", "accent": "#E5484D", "date": "19.12.2026", "alert": "CVE", "icon": "ai", "bg": "matrix",
+ "lines": ["GHSA-6g5v-v6mm-qqfv · kritik", "Provayder API kaliti sizishi mumkin", "Yamoq: 1.114.1 / 1.113.7 / 1.112.9"],
+ "photo": "photos/2026-12-19_1630_litellm.jpg", "credit": "Foto: Mark Boss / Unsplash"}

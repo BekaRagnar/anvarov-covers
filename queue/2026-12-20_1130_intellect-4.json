@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "animation",
+ "media": "2026-12-20/1130_intellect-4.mp4",
+ "caption": "🧠 INTELLECT-4: 284 milliard parametrli ochiq AI-agent\n\nPrime Intellect startapi INTELLECT-4 modelini chiqardi. Bu ochiq vaznli MoE model: jami 284 mlrd parametr, har bir so'rovda 13 mlrd ishlaydi, kontekst — 1 mln token. DeepSeek-V4-Flash bazasida qurilgan.\n\n• Python kodni o'zi yozib ishga tushiradi, vositalarni chaqiradi va kichik vazifalarni boshqa agentlarga topshiradi\n• Kompaniya ma'lumotiga ko'ra, AutomationBench'da 74,5 ball oldi, lekin Terminal-Bench 2.1'da GLM-5.3 Flash'dan ortda (81,0 vs 84,3)\n• Vaznlar Hugging Face'da, OpenRouter'da bepul tarif ham bor\n\n💬 Nega muhim: kuchli agent-modelni endi bepul sinab ko'rish yoki o'z serveringizda ishga tushirish mumkin — yirik kompaniyalar API'siga bog'lanib qolmasdan.\n\n🔗 Prime Intellect: https://www.primeintellect.ai/blog/intellect-4\n\n#AI #OchiqModel #Agentlar\n\n@anvarov_si"
+}

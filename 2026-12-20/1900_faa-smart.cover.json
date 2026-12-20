@@ -1,0 +1,5 @@
+{"tag": "Kechki yangilik", "title": "AQSh osmonida AI marshrut chizmoqda: dispetcher xavotirda", "accent": "#7C5CFF", "date": "20.12.2026", "bg": "globe",
+ "scene": {"type": "chat", "app": "SMART · marshrut tavsiyasi", "items": [
+  {"role": "ai", "text": "Reys uchun yangi marshrut: ob-havo, jadval va aeroport yuklamasi hisobga olindi."},
+  {"role": "user", "text": "Bu yo'nalish ob-havo ogohlantirishi hududidan o'tmaydimi?"},
+  {"role": "ai", "text": "Tavsiyani qabul qilish yoki rad etish — dispetcher qarori."}]}}

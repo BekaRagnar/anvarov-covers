@@ -1,0 +1,5 @@
+{"tag": "Yangi model", "title": "Meta Muse Glimmer 1.5: kuchli AI o'z kompyuteringizda", "accent": "#0866FF", "date": "20.12.2026", "bg": "network",
+ "scene": {"type": "stats", "app": "Terminal-Bench 4.1 (Meta ma'lumoti)", "items": [
+  {"label": "Muse Glimmer 1.5", "value": 34.9, "text": "34,9", "highlight": true},
+  {"label": "Claude Haiku 5.5", "value": 33.3, "text": "33,3"},
+  {"label": "GPT-6 Luna", "value": 12.6, "text": "12,6"}]}}

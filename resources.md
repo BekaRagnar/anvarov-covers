@@ -82,3 +82,12 @@
 - HeroUI · https://github.com/heroui-inc/heroui
 - Magic UI · https://github.com/magicuidesign/magicui
 - Base UI · https://github.com/mui/base-ui
+
+## 2026-12-20 · 7 ta bepul AI kurs · пост: https://t.me/anvarov_si/283
+- Generative AI for Beginners · https://github.com/microsoft/generative-ai-for-beginners
+- AI Agents for Beginners · https://github.com/microsoft/ai-agents-for-beginners
+- AI for Beginners · https://github.com/microsoft/AI-For-Beginners
+- Hugging Face Agents Course · https://github.com/huggingface/agents-course
+- Gemini Cookbook · https://github.com/google-gemini/cookbook
+- MCP for Beginners · https://github.com/microsoft/mcp-for-beginners
+- Hugging Face LLM Course · https://github.com/huggingface/course

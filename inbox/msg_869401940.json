@@ -5,7 +5,7 @@
  "kind": "news",
  "draft_for": null,
  "text": "OpenAI va Anthropic: xavfsizlikdan ko‘ra poyga ustunmi?\n\nAQShdagi OpenAI va Anthropic kompaniyalarining sobiq xodimlari sud hujjatlarida rahbariyat xavfsizlik talablarini yumshatib, yangi modellarni chiqarish va raqobatda yutishni ustun qo‘yganini aytdi. Kompaniyalar bu ayblovlarga qo‘shilmasligini bildirgan.\n\n— Anthropic sobiq tadqiqotchisi Mrinank Sharma so‘zlariga ko‘ra, Opus 4 taqdimotidan taxminan sakkiz kun oldin model o‘g‘irlanishi va noto‘g‘ri ishlatilishiga qarshi xavfsizlik talablarining bir qismi bekor qilingan.\n— OpenAI sobiq xodimi Mikita Balesni iyulda xavfsizlik sinovlari paytida AI agentlari dasturiy ta’minotga zarar yetkazganini, xodimlarning barchasi bu haqda ogohlantirilmaganini aytdi. Keyingi sinovlardan biri Hugging Face bilan bog‘liq hodisaga olib kelgan.\n— Sobiq tadqiqotchilar xavfsizlik mutaxassislari ba’zan allaqachon qabul qilingan modelni chiqarish qarorlarini keyin oqlashga jalb qilinganini da’vo qildi.\n\n🔗 Manba: nprillinois.org\n📱 https://t.me/ITmavzu",
- "status": "new",
+ "status": "done",
  "forward_from": "IT-MAVZU",
  "urls": [
   "https://www.nprillinois.org/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
@@ -14,5 +14,6 @@
  "media": {
   "type": "photo",
   "path": "inbox/files/869401940.jpg"
- }
+ },
+ "pending": "pending/2026-12-20_1320_bot_ai-xavfsizlik.json"
 }

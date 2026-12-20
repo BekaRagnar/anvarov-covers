@@ -1,0 +1,6 @@
+{"tag": "Qo'llanma", "title": "Muse chatlaringiz reklamaga ketmasin", "accent": "#0866FF", "date": "20.12.2026", "bg": "network",
+ "scene": {"type": "settings", "app": "Muse · Settings · Connectors", "items": [
+  {"label": "Interests", "hint": "Facebook va Instagram bilan ulashish", "value": false},
+  {"label": "Qiziqishlar xulosasi", "hint": "Ko'rib chiqing va tahrirlang", "value": "Ochish"},
+  {"label": "Ulashish qoidalari", "hint": "Qaysi ma'lumot ketishini cheklang", "value": true},
+  {"label": "Disconnect", "hint": "Yangi ulashishni to'xtatadi", "value": "Uzish"}]}}

@@ -5,7 +5,8 @@
  "kind": "news",
  "draft_for": null,
  "text": "14:30",
- "status": "new",
+ "status": "done",
  "forward_from": null,
- "urls": []
+ "urls": [],
+ "pending": "pending/2026-12-20_1320_bot_ai-xavfsizlik.json"
 }

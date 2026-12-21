@@ -1,0 +1,7 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-22/2100_chatgpt-token.mp4",
+ "caption": "🧠 ChatGPT javobni «bilmaydi» — u keyingi so'zni taxmin qiladi\n\nQanday ishlaydi:\n➤ Matn tokenlarga — so'z bo'laklariga ajratiladi. «Men bugun ertalab choy ichdim» — 10 token, inglizcha «This morning I drank tea» — 5 token (OpenAI'ning o200k tokenizatorida hisobladik)\n➤ Model ehtimoli yuqori davomni tanlaydi va shu tarzda javobni bo'lak-bo'lak yozadi\n➤ Tanlovda tasodif ham bor, shuning uchun bir savolga har xil javob chiqishi mumkin\n\nNega xato qiladi: imlo qoidalarida aniq qolip bor, kam uchraydigan faktlarda esa yo'q. OpenAI tadqiqotiga ko'ra, odatiy testlar ham modelni «bilmayman» deyishdan ko'ra taxmin qilishga undaydi.\n\n✅ Sana, raqam va ismlarni tekshiring\n✅ Manba so'rang va uni oching\n✅ So'rovga «bilmasang, bilmayman de» deb qo'shing\n\nManba: OpenAI, Georgetown CSET\n\n#AI #ChatGPT #token\n@anvarov_si",
+ "approved": false
+}

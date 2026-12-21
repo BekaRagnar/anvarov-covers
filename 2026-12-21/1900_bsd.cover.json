@@ -1,0 +1,6 @@
+{"tag": "Kechki yangilik", "title": "AI $1 mln lik matematik jumboqni yechdimi?", "accent": "#10A37F", "date": "21.12.2026", "bg": "network",
+ "scene": {"type": "chat", "app": "OpenAI · ichki model", "items": [
+  {"role": "user", "text": "Birch–Svinnerton-Dayer gipotezasi isbotlandimi?"},
+  {"role": "ai", "text": "OpenAI: rang qismi isbotlandi. Asosiy maqola — 900 betga yaqin."},
+  {"role": "user", "text": "Mustaqil olimlar tasdiqladimi?"},
+  {"role": "ai", "text": "Hali yo'q."}]}}

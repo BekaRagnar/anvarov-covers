@@ -1,0 +1,25 @@
+{
+ "tag": "O'yinlar · GameDev",
+ "title": "OpenAI GPT-Ada bilan 2 haftada 2 ta o'yin yasadi",
+ "accent": "#10A37F",
+ "date": "21.12.2026",
+ "bg": "circuit",
+ "scene": {
+  "type": "chat",
+  "app": "GPT-Ada · Unreal Engine",
+  "items": [
+   {
+    "role": "user",
+    "text": "Yog'och o'rdak yasa: urilganda parchalansin"
+   },
+   {
+    "role": "ai",
+    "text": "Tayyor: 16 ta katta bo'lak, 37 ta mayda parcha"
+   },
+   {
+    "role": "user",
+    "text": "Shaharchadagi boshqa buyumlar ham shunday bo'lsin"
+   }
+  ]
+ }
+}

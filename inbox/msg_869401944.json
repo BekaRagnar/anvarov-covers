@@ -5,7 +5,9 @@
  "kind": "news",
  "draft_for": null,
  "text": "chiqar",
- "status": "new",
+ "status": "done",
  "forward_from": null,
- "urls": []
+ "urls": [],
+ "pending": "pending/2026-12-21_1330_bot_labdan-oqish.json",
+ "note": "'chiqar' -> Trump/Melania (msg 869401943), fact-check draft"
 }

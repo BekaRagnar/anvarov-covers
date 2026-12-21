@@ -1,0 +1,65 @@
+{
+ "slug": "chatgpt-token",
+ "voice": "Algenib",
+ "scenes": [
+  {
+   "type": "chat",
+   "tag": "AI QANDAY ISHLAYDI",
+   "t1": "CHATGPT HAR SO'ZNI",
+   "t2": "TAXMIN QILADI",
+   "acc": "#E5484D",
+   "messages": [["me", "O'zbekiston poytaxti qaysi?"], ["them", "O'zbekiston …"], ["them", "O'zbekiston poytaxti …"], ["them", "O'zbekiston poytaxti — Toshkent"]],
+   "note1": "Javob bo'lak-bo'lak tug'iladi.",
+   "note2": "Har qadamda savol bitta: keyingisi nima?",
+   "say": "ChatGPT javobni birdaniga yozmaydi. U har qadamda bitta narsani taxmin qiladi: keyingi so'z qanday bo'lishi mumkin?"
+  },
+  {
+   "type": "stat",
+   "tag": "1-QADAM: TOKENLAR",
+   "t1": "5 TA SO'Z —",
+   "t2": "10 TA TOKEN",
+   "acc": "#4CC2FF",
+   "value": 10,
+   "unit": " token",
+   "label": "Token — so'z bo'lagi",
+   "compare": [["Men bugun ertalab choy ichdim — 10", 10], ["This morning I drank tea — 5", 5]],
+   "note1": "Model matnni bo'laklab o'qiydi.",
+   "note2": "OpenAI o200k tokenizatorida hisoblandi.",
+   "say": "Avval matn tokenlarga, ya'ni so'z bo'laklariga ajratiladi. «Men bugun ertalab choy ichdim» degan gap o'n token bo'ladi. Inglizchasi esa besh token."
+  },
+  {
+   "type": "steps",
+   "tag": "2-QADAM: BASHORAT",
+   "t1": "KEYINGI SO'Z",
+   "t2": "QANDAY TANLANADI?",
+   "acc": "#B48CFF",
+   "items": ["Matnni ko'radi: «Chapga emas, … burildi»", "Variantlar: o'ngga, orqaga", "Birini tanlaydi va davom etadi"],
+   "note1": "Tanlovda tasodif ham bor.",
+   "note2": "Shu sabab bir savolga javoblar farq qiladi.",
+   "say": "Keyin model ehtimoli yuqori davomni qidiradi. Chapga emas, o'ngga burildimi yoki orqaga? Birini tanlaydi va davom etadi. Shuning uchun bir savolga har xil javob chiqishi mumkin."
+  },
+  {
+   "type": "compare",
+   "tag": "NEGA XATO QILADI",
+   "t1": "ISHONCHLI OHANG,",
+   "t2": "NOTO'G'RI JAVOB",
+   "acc": "#FF8A4C",
+   "left": {"title": "QIYIN", "items": ["Kam uchraydigan faktlar", "Birovning tug'ilgan kuni"]},
+   "right": {"title": "OSON", "items": ["Imlo qoidalari", "Ko'p takrorlangan qoliplar"]},
+   "note1": "Bu «gallyutsinatsiya» deyiladi.",
+   "note2": "Manba: OpenAI tadqiqoti.",
+   "say": "Imloda aniq qoliplar bor, shuning uchun xato kam. Kam uchraydigan faktni esa qolipdan topib bo'lmaydi. Shunda model ishonch bilan noto'g'ri javob berishi mumkin."
+  },
+  {
+   "type": "checklist",
+   "tag": "XULOSA",
+   "t1": "JAVOBNI",
+   "t2": "QANDAY TEKSHIRISH?",
+   "acc": "#5DE38A",
+   "items": ["Sana, raqam va ismlarni tekshiring", "Manba so'rang va uni oching", "«Bilmasang, bilmayman de» deb yozing"],
+   "note1": "Ravon matn hali to'g'ri degani emas.",
+   "note2": "Muhim qarordan oldin asl manbani ko'ring.",
+   "say": "Shuning uchun sana, raqam va ismlarni tekshiring. Manba so'rang va uni albatta oching. So'rovga esa «bilmasang, bilmayman de» deb qo'shib qo'ying."
+  }
+ ]
+}

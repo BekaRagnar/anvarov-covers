@@ -91,3 +91,12 @@
 - Gemini Cookbook · https://github.com/google-gemini/cookbook
 - MCP for Beginners · https://github.com/microsoft/mcp-for-beginners
 - Hugging Face LLM Course · https://github.com/huggingface/course
+
+## 2026-12-21 · 7 ta vosita: AI agentingizni himoya qiling · пост: https://t.me/anvarov_si/291
+- SkillSpector · https://github.com/NVIDIA/SkillSpector
+- Promptfoo · https://github.com/promptfoo/promptfoo
+- Trail of Bits Skills · https://github.com/trailofbits/skills
+- Sandbox Runtime · https://github.com/anthropics/sandbox-runtime
+- Agent Scan · https://github.com/snyk/agent-scan
+- Skill Scanner · https://github.com/cisco-ai-defense/skill-scanner
+- MCP Scanner · https://github.com/cisco-ai-defense/mcp-scanner

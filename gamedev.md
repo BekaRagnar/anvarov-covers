@@ -3,3 +3,5 @@
 - 2026-12-16 · HappyOyster 1.5: virtual dunyoni matn bilan boshqaring (Alibaba) · TechNode / Alibaba Cloud · https://t.me/anvarov_si/249
 - 2026-12-18 · Epic Games: GTA darajasidagi o'yinni AI bilan 3–4 oyda yasash mumkin (Daniel Vogel) · PC Gamer / Beebom · https://t.me/anvarov_si/269
 - 2026-12-20 · GitHub'dagi «yechim» — virus: Codex va Claude Code nishonda · BleepingComputer · https://t.me/anvarov_si/288
+
+- 2026-12-21 · OpenAI GPT-Ada bilan 2 haftada 2 ta o'yin yasadi (CRITTERZ, Bite Size Town) · OpenAI · https://t.me/anvarov_si/296

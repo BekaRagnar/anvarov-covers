@@ -4,7 +4,7 @@ Jadval: seshanba va shanba — AI, payshanba — kiberxavfsizlik (IB). Nashr 16:
 Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sha; aks holda ro'yxatdan birinchi ishlatilmaganini ol.
 
 ## AI (seshanba, shanba)
-- [ ] ChatGPT qanday "o'ylaydi": tokenlar va keyingi so'zni bashorat qilish
+- [x] ChatGPT qanday "o'ylaydi": tokenlar va keyingi so'zni bashorat qilish
 - [ ] Nega AI "gallyutsinatsiya" qiladi va javobni qanday tekshirish kerak
 - [ ] AI yaratgan rasmni qanday aniqlash mumkin: SynthID va C2PA belgilari
 - [x] Kvant kompyuter va Bitcoin: 292 s → 21 s (Google Quantum AI, dekabr 2026)
@@ -24,3 +24,4 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - 2026-12-15 · AI · Kvant kompyuter va Bitcoin (21 s, Google Quantum AI) · explainers/kvant-bitcoin.json
 - 2026-12-17 · IB · Telegram «chat ko'chdi» fishingi (2 808 holat, Markaziy bank) · explainers/chat-kochdi.json
 - 2026-12-19 · AI · AI agentlar: chat-bot va agent farqi (Google Gemini agenti, 14-dekabr) · explainers/ai-agent.json
+- 2026-12-22 · AI · ChatGPT qanday «o'ylaydi»: tokenlar va keyingi so'z bashorati · explainers/chatgpt-token.json

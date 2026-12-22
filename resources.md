@@ -100,3 +100,11 @@
 - Agent Scan · https://github.com/snyk/agent-scan
 - Skill Scanner · https://github.com/cisco-ai-defense/skill-scanner
 - MCP Scanner · https://github.com/cisco-ai-defense/mcp-scanner
+
+## 2026-12-22 · 6 ta vosita: loyihangizni o'z VPS'ingizga deploy qiling · пост: https://t.me/anvarov_si/299
+- Coolify · https://github.com/coollabsio/coolify
+- Dokploy · https://github.com/Dokploy/dokploy
+- Dokku · https://github.com/dokku/dokku
+- CapRover · https://github.com/caprover/caprover
+- Kamal · https://github.com/basecamp/kamal
+- Caddy · https://github.com/caddyserver/caddy

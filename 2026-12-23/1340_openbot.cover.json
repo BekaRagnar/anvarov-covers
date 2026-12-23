@@ -1,0 +1,5 @@
+{"tag": "Ochiq kod", "title": "OpenBot: o'zingizning AI-xodimingizni yarating", "accent": "#10B981", "date": "23.12.2026", "bg": "network",
+ "scene": {"type": "chat", "app": "OpenBot", "items": [
+  {"role": "user", "text": "Mijozlar xatlarini saralab, javob tayyorla"},
+  {"role": "ai", "text": "Tayyor. Yuborishdan oldin tasdiqlaysizmi?"},
+  {"role": "user", "text": "Ha, yubor"}]}}

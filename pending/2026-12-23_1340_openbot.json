@@ -1,0 +1,8 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "photo",
+ "media": "2026-12-23/1340_openbot.png",
+ "caption": "🤖 OpenBot: o'z AI-xodimlaringiz uchun ochiq platforma\n\nGrok Bot va Dots kabi yopiq xizmatlarga ochiq muqobil bor. OpenBot'ni CopilotKit va AG-UI yaratuvchilari ishlab chiqqan: botga vazifa berasiz, u ulangan ilovalaringizda ishlaydi, muhim qadamlarni esa siz tasdiqlaysiz.\n\nNimalarni ulash mumkin:\n➤ Modellar: GPT, Claude, Gemini, Grok, Nemotron yoki o'z serveringizdagi model\n➤ Tayyor agentlar: LangGraph, Google ADK, OpenAI Agents SDK, Mastra va boshqalar — AG-UI protokoli orqali\n➤ Ilovalar: Gmail, Google Drive, Notion, GitHub, Slack, ichki tizimlar esa MCP orqali\n\nInterfeysni o'z brendingizga moslab, tizimni o'z serveringizga o'rnatsa bo'ladi (Docker yoki Kubernetes).\n\n💰 O'z kompyuteringizda bepul, bulutda oyiga $5 dan. Kod MIT litsenziyasida.\n📱 Mac, Windows, iOS, Android va brauzer.\n\n⚠️ Model uchun to'lov alohida: o'z obunangiz yoki API kalitingiz kerak bo'ladi.\n\n🔗 https://open.bot\n💻 https://github.com/CopilotKit/OpenBot\n\n#AI #OpenSource #AIAgent\n\n@anvarov_si",
+ "approved": true,
+ "publish_at": "2026-12-23T13:40:00+05:00"
+}

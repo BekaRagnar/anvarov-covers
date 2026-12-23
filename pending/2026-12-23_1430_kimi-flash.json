@@ -1,0 +1,11 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "album",
+ "media": [
+  "2026-12-23/1430_kimi-flash.mp4",
+  "2026-12-23/1430_kimi-flash.png"
+ ],
+ "caption": "⚡️ Kimi K3.2 Flash: flagman darajasidagi ball, narxi esa 8 baravar past\n\nXitoyning Moonshot kompaniyasi birinchi Flash modelini chiqardi — kundalik ishlar va dasturlash uchun tez va arzon versiya. Videodagi parvoz simulyatorini, muallifiga ko'ra, model 18 daqiqada va $0,87 ga yasagan.\n\n➤ API: kirish $0,30, chiqish $1,20 (1 mln token). K3.1 Pro'da — $2 va $10\n➤ 1 mln tokenlik kontekst, rasm va videoni tushunadi\n➤ Mustaqil Artificial Analysis reytingida 43 ball: K3.1 Pro bilan teng, DeepSeek V4.1 Flash'dan 5 ball yuqori\n\n⚠️ Arzon token — arzon ish degani emas: bitta vazifaga o'rtacha 277 ming token sarflaydi, K3.1 Pro esa 81 ming. Murakkab vazifalarda K3.1 Pro hamon kuchliroq, jadvalda ham ko'p testda Claude Opus 5.5 va GPT-6.2 Sol oldinda.\n\n📱 Hozir Kimi ilovasi, Kimi Code va Kimi Work'da (Windows, macOS). API va ochiq vaznlar yaqin haftalarda va'da qilingan.\n\n🔗 https://www.kimi.ai/blog/kimi-k3-2-flash\n\n#AI #Kimi #Dasturlash\n\n@anvarov_si",
+ "approved": true,
+ "publish_at": "2026-12-23T14:30:00+05:00"
+}

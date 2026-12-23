@@ -1,0 +1,67 @@
+{
+ "slug": "oldindan-tolov",
+ "voice": "Algenib",
+ "scenes": [
+  {
+   "type": "stat",
+   "tag": "NOYABR, O'ZBEKISTON",
+   "t1": "BIR OYDA",
+   "t2": "33,1 MLRD SO'M",
+   "acc": "#E5484D",
+   "value": 5183,
+   "unit": "",
+   "label": "ta kiberfiribgarlik murojaati",
+   "compare": [["Zarar: 33,1 mlrd so'm", 33.1], ["Bloklangan o'tkazmalar: 23,5 mlrd so'm", 23.5]],
+   "note1": "Bir oyda — 33,1 mlrd so'm zarar.",
+   "note2": "Markaziy bank, Cardblock ma'lumoti. Gazeta.uz",
+   "say": "Noyabrda o'zbekistonliklar kiberfiribgarlik bo'yicha besh ming bir yuz sakson uchta murojaat qildi. Zarar o'ttiz uch milliard so'mdan oshdi."
+  },
+  {
+   "type": "stat",
+   "tag": "ENG KO'P UCHRAGAN",
+   "t1": "ONLAYN XARID:",
+   "t2": "OLDINDAN TO'LOV",
+   "acc": "#FF8A4C",
+   "value": 808,
+   "unit": "",
+   "label": "kishi oldindan to'lab, tovarsiz qoldi",
+   "compare": [["Oldindan to'lov — 808 kishi", 808], ["Telegram akkaunt — 776 murojaat", 776], ["Zararli ilova — 561 murojaat", 561]],
+   "note1": "Nomi aniq turlar ichida — birinchi.",
+   "note2": "Zarar — qariyb 2,6 mlrd so'm. Kun.uz, Spot.uz",
+   "say": "Nomi aniq turlar ichida eng ko'pi — onlayn xarid uchun oldindan to'lov. Bir oyda sakkiz yuz sakkiz kishi pul o'tkazib, tovarsiz qoldi."
+  },
+  {
+   "type": "steps",
+   "tag": "FIRIBGARLIK SXEMASI",
+   "t1": "PUL QANDAY",
+   "t2": "YO'QOLADI?",
+   "acc": "#4CC2FF",
+   "items": ["Arzon archa yoki sovg'a e'loni", "Sotuvchi oldindan to'lov so'raydi", "Pul o'tgach — sizni bloklaydi", "Sahifa o'chadi, tovar yo'q"],
+   "note1": "Yangi yil oldidan bunday e'lon ko'payadi.",
+   "note2": "Manba: Kiberxavfsizlik markazi ogohlantirishi.",
+   "say": "Sxema oddiy. Ijtimoiy tarmoqda arzon archa yoki sovg'a e'loni chiqadi. Sotuvchi oldindan to'lov so'raydi, pul o'tgach esa sizni bloklab, g'oyib bo'ladi."
+  },
+  {
+   "type": "chat",
+   "tag": "XAVF BELGILARI",
+   "t1": "SOTUVCHI SHUNDAY",
+   "t2": "YOZSA — EHTIYOT",
+   "acc": "#B48CFF",
+   "messages": [["them", "Archa yarim narxda! Faqat bugun"], ["me", "Olib kelganda to'layman"], ["them", "Yo'q, avval kartaga to'liq to'lang"], ["them", "Tez bo'ling, boshqalar ham so'rayapti"]],
+   "note1": "Juda arzon + shoshilish = tuzoq.",
+   "note2": "Yetkazganda to'lashga ko'nmasa — xarid qilmang.",
+   "say": "Xavf belgilari: narx juda past, faqat bugun deyishadi va olib kelganda to'lashga rozi bo'lishmaydi."
+  },
+  {
+   "type": "checklist",
+   "tag": "HIMOYA",
+   "t1": "QANDAY",
+   "t2": "HIMOYALANISH?",
+   "acc": "#5DE38A",
+   "items": ["Notanishga oldindan pul o'tkazmang", "Tovarni olganda to'lang", "Aldansangiz — darhol bankka"],
+   "note1": "Tez xabar bersangiz, pulni to'xtatish mumkin",
+   "note2": "Noyabrda 23,5 mlrd so'm o'tkazma bloklandi.",
+   "say": "Himoya oddiy. Notanish sotuvchiga oldindan pul o'tkazmang, tovarni olganda to'lang. Aldansangiz, darhol bankingizga qo'ng'iroq qiling."
+  }
+ ]
+}

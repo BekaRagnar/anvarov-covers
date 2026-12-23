@@ -108,3 +108,12 @@
 - CapRover · https://github.com/caprover/caprover
 - Kamal · https://github.com/basecamp/kamal
 - Caddy · https://github.com/caddyserver/caddy
+
+## 2026-12-23 · 7 ta ochiq kodli AI kod agenti — terminal uchun · пост: https://t.me/anvarov_si/307
+- OpenCode · https://github.com/anomalyco/opencode
+- Codex CLI · https://github.com/openai/codex
+- Cline · https://github.com/cline/cline
+- goose · https://github.com/aaif-goose/goose
+- Aider · https://github.com/Aider-AI/aider
+- Qwen Code · https://github.com/QwenLM/qwen-code
+- Crush · https://github.com/charmbracelet/crush

@@ -18,6 +18,7 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - [ ] Nega SMS-kodni hech kimga aytmaslik kerak ("bankdan qo'ng'iroq" sxemasi)
 - [ ] Ochiq Wi-Fi xavfi va VPN
 - [ ] Parollar: oddiy parol va uzun ibora qancha vaqtda buziladi
+- [x] Onlayn xaridda oldindan to'lov firibgarligi (noyabr: 808 kishi, Markaziy bank)
 
 ## Chiqarilganlar
 - 2026-12-11 · IB · Ovoz klonlash (3 soniya, McAfee) · explainers/ovoz-klon.json
@@ -25,3 +26,4 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - 2026-12-17 · IB · Telegram «chat ko'chdi» fishingi (2 808 holat, Markaziy bank) · explainers/chat-kochdi.json
 - 2026-12-19 · AI · AI agentlar: chat-bot va agent farqi (Google Gemini agenti, 14-dekabr) · explainers/ai-agent.json
 - 2026-12-22 · AI · ChatGPT qanday «o'ylaydi»: tokenlar va keyingi so'z bashorati · explainers/chatgpt-token.json
+- 2026-12-24 · IB · Onlayn xarid: oldindan to'lov firibgarligi (808 kishi, 33,1 mlrd so'm, Markaziy bank) · explainers/oldindan-tolov.json

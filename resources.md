@@ -117,3 +117,11 @@
 - Aider · https://github.com/Aider-AI/aider
 - Qwen Code · https://github.com/QwenLM/qwen-code
 - Crush · https://github.com/charmbracelet/crush
+
+## 2026-12-24 · 6 ta bepul monitoring vositasi · пост: https://t.me/anvarov_si/319
+- Uptime Kuma · https://github.com/louislam/uptime-kuma
+- Beszel · https://github.com/henrygd/beszel
+- Netdata · https://github.com/netdata/netdata
+- Prometheus · https://github.com/prometheus/prometheus
+- SigNoz · https://github.com/SigNoz/signoz
+- Gatus · https://github.com/TwiN/gatus

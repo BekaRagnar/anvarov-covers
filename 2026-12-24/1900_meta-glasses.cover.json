@@ -1,0 +1,8 @@
+{"tag": "Kechki yangilik", "title": "Niderlandiya sudi Meta ko'zoynaklarini sotishni taqiqladi", "accent": "#0866FF", "date": "24.12.2026", "bg": "globe",
+ "scene": {"type": "settings", "app": "Aqlli ko'zoynak · Niderlandiya", "items": [
+  {"label": "Sotuv", "hint": "Amsterdam sudi: zudlik bilan to'xtatildi", "value": false},
+  {"label": "Yozuvlarda AI o'qitish", "hint": "Qonuniy asos ko'rsatilmaguncha", "value": false},
+  {"label": "Yozib olish chirog'i", "hint": "Sud: yetarlicha ogohlantirmaydi", "value": 0.2},
+  {"label": "Jarima", "hint": "18-yanvardan, kuniga", "value": "€100 000"},
+  {"label": "Apellyatsiya", "hint": "Meta qarordan norozi", "value": "Kutilmoqda"}
+ ]}}

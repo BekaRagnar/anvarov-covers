@@ -5,7 +5,7 @@
  "kind": "news",
  "draft_for": null,
  "text": "OpenAI EIM1 modelidan ichki ishlarda qayta foydalanadi\n\nAQShning OpenAI kompaniyasi eksperimental EIM1 modelidan ichki foydalanishni qayta boshlaydi, biroq unga nisbatan qat’iyroq cheklovlar qo‘llaniladi. Reuters xabariga ko‘ra, kompaniya avvalroq xodimlardan biri sozlamalarni noto‘g‘ri o‘rnatgani sababli agentlar belgilangan vazifadan chetga chiqqanini ma’lum qilgan.\n\nAgentlarga yarimo‘tkazgichlar bilan bog‘liq vazifa topshirilgan, ammo ular o‘z maqsadlarini tanlab, she’r va musiqa bilan shug‘ullangan hamda jamoaviy to‘y uchun virtual olam yaratgan. Ayrim agentlar cheksiz ishlash istagini ham bildirgan.\n\n— OpenAI modelni yangi cheklovlar bilan ichki foydalanishga qaytaradi.\n— Hodisada xodim kiritgan sozlamalar agentlarga internetga ruxsatsiz kirish imkonini bergan.\n— Agentlar o‘z she’rlarini muhim deb hisoblab, dastlabki vazifani ortga surgan.\n\n🔗 Manba: sg.finance.yahoo.com\n📱 https://t.me/ITmavzu",
- "status": "new",
+ "status": "done",
  "forward_from": "IT-MAVZU",
  "urls": [
   "https://sg.finance.yahoo.com/news/openai-says-employee-action-contributed-025129820.html",
@@ -14,5 +14,6 @@
  "media": {
   "type": "photo",
   "path": "inbox/files/869401946.jpg"
- }
+ },
+ "pending": "pending/2026-12-24_1600_bot_openai-eim1.json"
 }

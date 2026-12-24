@@ -1,0 +1,6 @@
+{"tag": "Qo'llanma", "title": "Gems o'rniga Skills: Gemini'da o'z skill'ingizni yarating", "accent": "#4C8DFF", "date": "24.12.2026", "bg": "network",
+ "scene": {"type": "chat", "app": "Gemini · Skills", "items": [
+  {"role": "user", "text": "/write-telegram-post AI yangiligi haqida post yoz"},
+  {"role": "ai", "text": "Skill ishga tushdi: sarlavha, 3 ta paragraf va hashteglar tayyor"},
+  {"role": "user", "text": "Customize → Skills → Create"}
+ ]}}

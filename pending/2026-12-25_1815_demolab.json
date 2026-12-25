@@ -1,0 +1,8 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-25/1815_demolab.mp4",
+ "caption": "🧰 Google'dan Claude Code va Codex uchun 4 ta bepul skill\n\nGemini jamoasining ochiq DemoLab to'plamiga yangi research-visuals qo'shildi (videoda). Endi unda 4 ta skill bor:\n\n➤ research-visuals 🆕 — tadqiqotni grafik, sxema va xaritaga aylantiradi. Aniq raqamlar HTML/SVG'da, rasmlar Nano Banana 3'da chiziladi, jadvallar jadvalligicha qoladi\n➤ deep-research — bir nechta subagent mavzuni parallel o'rganib, manbali hisobot yozadi: t.me/anvarov_si/102\n➤ gemini-frontend-design — sayt kompozitsiyasi, shrift, rang va animatsiya\n➤ nano-banana-parallax — 2.5D chuqurlik effektli saytlar: t.me/anvarov_si/199\n\nO'rnatish (nomini almashtiring):\nnpx skills add google-gemini/demolab --skill research-visuals\n\nCursor va Antigravity'da ham ishlaydi. Litsenziya: Apache 2.0.\n\n⚠️ Skill'lar bepul, lekin subagentlar va rasm yaratish obunangiz limitini yoki API pulini sarflaydi. Ular Gemini 4'da sinalgan, boshqa modellarda natija farq qilishi mumkin.\n\n🔗 https://github.com/google-gemini/demolab\n\n#Dasturlash #AI #OpenSource\n\n@anvarov_si",
+ "approved": true,
+ "publish_at": "2026-12-25T18:15:00+05:00"
+}

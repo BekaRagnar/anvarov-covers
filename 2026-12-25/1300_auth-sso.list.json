@@ -1,0 +1,12 @@
+{"title": "7 ta login va SSO vositasi",
+ "subtitle": "Auth'ni noldan yozmang — ochiq kodli tayyor yechimlar",
+ "date": "25.12.2026", "bg": "hextech", "icon": "password",
+ "items": [
+  {"name": "Keycloak", "desc": "SSO va IAM serveri", "stars": 37700, "badge": "Apache-2.0"},
+  {"name": "Better Auth", "desc": "TypeScript auth freymvork", "stars": 30800, "badge": "MIT"},
+  {"name": "Authelia", "desc": "SSO + 2FA portal", "stars": 29800, "badge": "Apache-2.0"},
+  {"name": "authentik", "desc": "SAML, OIDC, LDAP provayderi", "stars": 26400, "badge": "MIT"},
+  {"name": "ZITADEL", "desc": "IAM platforma", "stars": 15600, "badge": "AGPL-3.0"},
+  {"name": "Logto", "desc": "SaaS va AI ilovalar uchun", "stars": 15000, "badge": "MPL-2.0"},
+  {"name": "Pocket ID", "desc": "Passkey bilan kirish", "stars": 9903, "badge": "BSD-2"}
+ ]}

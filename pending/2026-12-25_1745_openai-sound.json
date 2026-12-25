@@ -1,0 +1,8 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "video",
+ "media": "2026-12-25/1745_openai-sound.mp4",
+ "caption": "🔊 ChatGPT va Codex endi o'yin va animatsiyalar uchun ovoz yaratadi\n\nOpenAI matndan audio yaratadigan yangi modelni ishga tushirdi. Kerakli tovushni va u qachon chiqishini yozasiz — model tayyor stereo audio beradi.\n\nNimalarni yaratadi:\n➤ Tovush effektlari va fon shovqini\n➤ Cholg'u musiqa\n➤ Personaj dialoglari va hikoyachi ovozi (matnni o'zingiz berasiz)\n\nTovushni tayyor loyihaga qo'shish yoki yangi loyihani boshidan ovoz bilan yig'ish mumkin. Keyin oddiy xabar bilan tuzatib borasiz.\n\nCheklovlar:\n• Faqat matndan yaratadi, mavjud yozuvni tahrirlamaydi\n• Zo'ravonlik, shahvoniy ohang va taqiqlangan mavzular bloklanadi\n• Har bir audioga sezilmaydigan SynthID belgisi qo'yiladi — uni AI yaratganini keyin tekshirish mumkin\n\n💰 Pullik tariflarda, Go'dan boshlab.\n\n🎧 Videodagi o'yin prototipi ovozi shu modelda yaratilgan — ovozni yoqib ko'ring.\n\n🔗 https://deploymentsafety.openai.com/sound\n\n#GameDev #AI #ChatGPT\n\n@anvarov_si",
+ "approved": true,
+ "publish_at": "2026-12-25T17:45:00+05:00"
+}

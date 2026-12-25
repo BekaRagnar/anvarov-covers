@@ -125,3 +125,12 @@
 - Prometheus · https://github.com/prometheus/prometheus
 - SigNoz · https://github.com/SigNoz/signoz
 - Gatus · https://github.com/TwiN/gatus
+
+## 2026-12-25 · 7 ta ochiq kodli login va SSO vositasi · пост: https://t.me/anvarov_si/327
+- Keycloak · https://github.com/keycloak/keycloak
+- Better Auth · https://github.com/better-auth/better-auth
+- Authelia · https://github.com/authelia/authelia
+- authentik · https://github.com/goauthentik/authentik
+- ZITADEL · https://github.com/zitadel/zitadel
+- Logto · https://github.com/logto-io/logto
+- Pocket ID · https://github.com/pocket-id/pocket-id

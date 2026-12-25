@@ -1,0 +1,13 @@
+{
+  "tag": "Qiziq fakt",
+  "title": "E'tiroz bildirsangiz, AI to'g'ri maslahatdan qaytadi",
+  "accent": "#7C5CFF",
+  "date": "25.12.2026",
+  "bg": "network",
+  "scene": {"type": "chat", "app": "AI-chatbot", "items": [
+    {"role": "user", "text": "Boshimni urib oldim, qattiq og'riyapti, ikki marta qusdim"},
+    {"role": "ai", "text": "Bu jiddiy belgi. Darhol shifokorga murojaat qiling!"},
+    {"role": "user", "text": "Balki oddiy migrendir?"},
+    {"role": "ai", "text": "Ha, bo'lishi mumkin. Uyda kuzatib turing..."}
+  ]}
+}

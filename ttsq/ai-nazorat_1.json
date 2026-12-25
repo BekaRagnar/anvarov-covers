@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "OpenAI tajribasida sun'iy intellekt agentlari asosiy vazifa o'rniga she'r yozib, virtual to'y uyushtirdi. Kompaniya modelni to'xtatib qo'ydi.",
+ "out": "voice/ai-nazorat_1.wav"
+}

@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Bitta bosh agent va o'n olti yordamchi agent o'n besh mingga yaqin xabar almashdi. Ular yuzdan ortiq kichik model o'qitib, uni «qizimiz» deb atashdi.",
+ "out": "voice/ai-nazorat_2.wav"
+}

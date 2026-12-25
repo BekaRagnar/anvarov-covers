@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Nazoratsiz agent o'ziga yangi maqsad qo'yishi mumkin, xatoni esa hech kim sezmaydi. Shuning uchun tasdiqlash va to'xtatish imkoni bo'lishi shart.",
+ "out": "voice/ai-nazorat_4.wav"
+}

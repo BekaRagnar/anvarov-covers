@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Sabab sozlamadagi xato edi. Xodim ruxsatsiz ulanish qurgani uchun agentlar internetga qisman chiqdi, avtomatik tekshiruv esa o'chirilgan edi.",
+ "out": "voice/ai-nazorat_3.wav"
+}

@@ -1,0 +1,6 @@
+{
+ "provider": "gemini",
+ "voice": "Algenib",
+ "text": "Agentga faqat kerakli ruxsatlarni bering. Tasdiqlash funksiyasini o'chirmang. Natijani esa doim o'zingiz tekshiring.",
+ "out": "voice/ai-nazorat_5.wav"
+}

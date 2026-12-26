@@ -3,7 +3,7 @@
  "kind": "photo",
  "media": "2026-12-26/2200_ui-kutubxona.png",
  "caption": "🎨 AI qilgan sayt yana binafsha gradient bo'lib chiqdimi?\n\nClaude yoki boshqa AI'dan \"zamonaviy, qimmat dizayn\" so'rasangiz, ko'pincha bir xil shablon chiqadi. Uzoq tushuntirgandan ko'ra tayyor komponentni ko'rsatish samaraliroq.\n\n➤ affectUI — AI agent va assistent interfeyslari: https://affectui.com\n➤ Bencho — interaktiv, ovozli komponentlar: https://bencho.dev\n➤ beUI — sayt va ilovalar uchun animatsiyalar: https://beui.dev\n➤ Transitions.dev — sahifalar orasida silliq o'tishlar, Claude uchun skill ham bor: https://transitions.dev\n➤ Arc UI — animatsiyali tugma, kalendar, grafiklar: https://uiarc.dev\n➤ EvilCharts — interaktiv animatsiyali grafiklar: https://evilcharts.com\n\n💡 Maslahat: yoqqan elementning kodi yoki hujjat havolasini nusxalab, AI'ga yozing: \"Shu komponentni o'rganib, loyihamga qo'sh. Sayt uslubiga moslab, animatsiyani saqla va mobil ko'rinishni tekshir.\" Ko'pchilik elementlar bepul.\n\n#AI #WebDizayn #Claude\n\n@anvarov_si",
- "approved": false,
+ "approved": true,
  "publish_at": "2026-12-26T22:00:00+05:00",
  "source_msg": 869401954
 }

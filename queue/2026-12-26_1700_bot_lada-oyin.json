@@ -3,7 +3,7 @@
  "kind": "video",
  "media": "2026-12-26/1700_lada-oyin.mp4",
  "caption": "🚗 Claude bilan «Lada simulyatori»: rus qishlog'i bo'ylab sayohat\n\nX'dagi dasturchi Claude Opus 5.6 yordamida «vaybkoding» qilib o'yin yig'ganini aytdi: eski «Jiguli»da Rossiya qishloqlari bo'ylab yurasiz — loy yo'llar, cherkovlar, «Omsk 55» belgisi, kechki shahar.\n\n➤ Muallifning aytishicha, optimallashtirgach loyihani GitHub'ga joylaydi.\n➤ Hozircha bu faqat muallifning da'vosi: kod ochiq emas, o'yinning qaysi qismini AI yozgani mustaqil tasdiqlanmagan.\n➤ Bunday grafika odatda tayyor dvijok va assetlar bilan quriladi — AI ko'proq kod va logikada yordam beradi.\n\n💡 Xulosa: AI bilan prototip yasash tobora tezlashmoqda, lekin «AI yaratdi» degan videoga emas, ochiq kodga baho bering. GitHub'da chiqsa — ko'rib chiqamiz.\n\n🔗 Muallif posti: https://x.com/disco_tig/status/2136151724129919146\n\n#AI #Claude #GameDev\n\n@anvarov_si",
- "approved": false,
+ "approved": true,
  "publish_at": "2026-12-26T17:00:00+05:00",
  "source_msg": 869401948
 }

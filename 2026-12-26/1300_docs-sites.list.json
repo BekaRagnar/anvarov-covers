@@ -1,0 +1,10 @@
+{"title": "5 ta hujjat sayti generatori",
+ "subtitle": "Markdown yozing — docs sayt tayyor",
+ "date": "26.12.2026", "bg": "hextech", "icon": "ai",
+ "items": [
+  {"name": "Docusaurus", "desc": "React asosida, Meta'dan", "stars": 66900, "badge": "MIT"},
+  {"name": "mdBook", "desc": "Markdown'dan onlayn kitob", "stars": 22400, "badge": "MPL-2.0"},
+  {"name": "VitePress", "desc": "Vite va Vue'da sayt", "stars": 18600, "badge": "MIT"},
+  {"name": "Fumadocs", "desc": "Next.js uchun docs", "stars": 13200},
+  {"name": "Starlight", "desc": "Astro docs freymvork", "stars": 9500, "badge": "MIT"}
+ ]}

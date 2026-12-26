@@ -1,0 +1,13 @@
+{
+  "tag": "Qiziq fakt",
+  "title": "AI odam, maymun va sichqon miyasini bir tilda o'qiydi",
+  "accent": "#FF6A3D",
+  "date": "26.12.2026",
+  "bg": "network",
+  "scene": {"type": "stats", "app": "BrainToken · BAAI", "items": [
+    {"label": "Ma'lumotlar to'plami", "value": 1000, "text": "~1 000"},
+    {"label": "Ishtirokchilar", "value": 860, "text": "86 ming"},
+    {"label": "Yozuvlar, soat", "value": 899, "text": "899 ming"},
+    {"label": "Siqish darajasi", "value": 1150, "text": "~115x", "highlight": true}
+  ]}
+}

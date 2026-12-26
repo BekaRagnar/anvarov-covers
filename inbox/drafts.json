@@ -78,5 +78,13 @@
  {
   "message_id": 124,
   "pending": "pending/2026-12-24_1600_bot_openai-eim1.json"
+ },
+ {
+  "message_id": 132,
+  "pending": "pending/2026-12-26_1700_bot_lada-oyin.json"
+ },
+ {
+  "message_id": 134,
+  "pending": "pending/2026-12-26_1800_bot_gta-hayotda.json"
  }
 ]

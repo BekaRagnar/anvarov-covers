@@ -5,11 +5,12 @@
  "kind": "news",
  "draft_for": null,
  "text": "Мужчинам для счастья много не надо:\n\n@techmedia",
- "status": "new",
+ "status": "done",
  "forward_from": "в IT и выйти",
  "urls": [],
  "media": {
   "type": "video",
   "path": "inbox/files/869401949.mp4"
- }
+ },
+ "pending": "pending/2026-12-26_1800_bot_gta-hayotda.json"
 }

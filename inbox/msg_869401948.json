@@ -1,0 +1,18 @@
+{
+ "update_id": 869401948,
+ "message_id": 128,
+ "date": 1798281687,
+ "kind": "news",
+ "draft_for": null,
+ "text": "Claude Opus 5.6 создал Россию — вайбкодер сделал игру, в которой нужно кататься на убитой Ладе по российской глубинке. Автор обещает выложить проект на Гитхаб, как только оптимизирует. \n\nЧасовой геймплей под вайбовую музыку смотрим здесь.\n\n@techmedia",
+ "status": "new",
+ "forward_from": "в IT и выйти",
+ "urls": [
+  "https://x.com/disco_tig/status/2136151724129919146",
+  "https://www.youtube.com/watch?v=sUa7dLRTl7A"
+ ],
+ "media": {
+  "type": "video",
+  "path": "inbox/files/869401948.mp4"
+ }
+}

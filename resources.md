@@ -134,3 +134,10 @@
 - ZITADEL · https://github.com/zitadel/zitadel
 - Logto · https://github.com/logto-io/logto
 - Pocket ID · https://github.com/pocket-id/pocket-id
+
+## 2026-12-26 · 5 ta bepul hujjat sayti generatori · пост: https://t.me/anvarov_si/338
+- Docusaurus · https://github.com/facebook/docusaurus
+- mdBook · https://github.com/rust-lang/mdBook
+- VitePress · https://github.com/vuejs/vitepress
+- Fumadocs · https://github.com/fuma-nama/fumadocs
+- Starlight · https://github.com/withastro/starlight

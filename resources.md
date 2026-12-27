@@ -141,3 +141,12 @@
 - VitePress · https://github.com/vuejs/vitepress
 - Fumadocs · https://github.com/fuma-nama/fumadocs
 - Starlight · https://github.com/withastro/starlight
+
+## 2026-12-27 · 7 ta AI agent freymvorki · пост: https://t.me/anvarov_si/349
+- CrewAI · https://github.com/crewAIInc/crewAI
+- LangGraph · https://github.com/langchain-ai/langgraph
+- OpenAI Agents SDK · https://github.com/openai/openai-agents-python
+- Mastra · https://github.com/mastra-ai/mastra
+- Pydantic AI · https://github.com/pydantic/pydantic-ai
+- VoltAgent · https://github.com/voltagent/voltagent
+- eve · https://github.com/vercel/eve

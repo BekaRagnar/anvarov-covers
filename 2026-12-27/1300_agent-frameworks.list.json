@@ -1,0 +1,12 @@
+{"title": "7 ta AI agent freymvorki",
+ "subtitle": "O'z AI agentingizni noldan emas, tayyor asosda quring",
+ "date": "27.12.2026", "bg": "network", "icon": "ai",
+ "items": [
+  {"name": "CrewAI", "desc": "Rolli agentlar jamoasi", "stars": 60600, "badge": "MIT"},
+  {"name": "LangGraph", "desc": "Holatli agent oqimlari", "stars": 44000, "badge": "MIT"},
+  {"name": "OpenAI Agents SDK", "desc": "Multi-agent oqimlar", "stars": 30400, "badge": "OpenAI"},
+  {"name": "Mastra", "desc": "TypeScript agent freymvork", "stars": 29400},
+  {"name": "Pydantic AI", "desc": "Tiplangan Python agentlar", "stars": 20900, "badge": "MIT"},
+  {"name": "VoltAgent", "desc": "TypeScript agent platforma", "stars": 11100, "badge": "MIT"},
+  {"name": "eve", "desc": "Fayllar asosidagi agentlar", "stars": 5600, "badge": "Vercel"}
+ ]}

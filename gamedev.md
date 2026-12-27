@@ -6,3 +6,4 @@
 - 2026-12-21 · OpenAI GPT-Ada bilan 2 haftada 2 ta o'yin yasadi (CRITTERZ, Bite Size Town) · OpenAI · https://t.me/anvarov_si/296
 - 2026-12-23 · xQc chiqmagan indi o'yinni AI bilan «qayta yasadi» (Claude Opus 5.6) · Dexerto · https://t.me/anvarov_si/316
 - 2026-12-25 · Capcom: ijodni odam qiladi, AI esa xato qidiradi (Haruhiro Tsujimoto) · Kyodo News / Inven Global · https://t.me/anvarov_si/335
+- 2026-12-27 · Steam'da dasturchi tekshiruvi endi 5 daqiqada (Sumsub) · Inven Global / Business Upturn · https://t.me/anvarov_si/353

@@ -150,3 +150,11 @@
 - Pydantic AI · https://github.com/pydantic/pydantic-ai
 - VoltAgent · https://github.com/voltagent/voltagent
 - eve · https://github.com/vercel/eve
+
+## 2026-12-28 · 6 ta AI kuzatuv vositasi (LLM observability) · пост: https://t.me/anvarov_si/356
+- Langfuse · https://github.com/langfuse/langfuse
+- Opik · https://github.com/comet-ml/opik
+- Phoenix · https://github.com/Arize-ai/phoenix
+- OpenLLMetry · https://github.com/traceloop/openllmetry
+- Laminar · https://github.com/lmnr-ai/lmnr
+- OpenLIT · https://github.com/openlit/openlit

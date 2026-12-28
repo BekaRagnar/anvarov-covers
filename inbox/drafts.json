@@ -98,5 +98,9 @@
  {
   "message_id": 154,
   "pending": "pending/2026-12-28_1325_bot_claude-chatgpt.json"
+ },
+ {
+  "message_id": 160,
+  "pending": "pending/2026-12-28_1655_bot_claude-umber-finch.json"
  }
 ]

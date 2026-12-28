@@ -1,0 +1,11 @@
+{"title": "6 ta AI kuzatuv vositasi",
+ "subtitle": "AI ilovangiz nima qilayotganini, qancha token sarflayotganini ko'ring",
+ "date": "28.12.2026", "bg": "circuit", "icon": "ai",
+ "items": [
+  {"name": "Langfuse", "desc": "Trace, eval, promptlar", "stars": 36100, "badge": "MIT"},
+  {"name": "Opik", "desc": "Trace va avto-baholash", "stars": 23300, "badge": "Comet"},
+  {"name": "Phoenix", "desc": "Kuzatuv va baholash", "stars": 12200, "badge": "Arize"},
+  {"name": "OpenLLMetry", "desc": "OpenTelemetry uchun SDK", "stars": 7500, "badge": "Apache-2.0"},
+  {"name": "Laminar", "desc": "AI agentlar kuzatuvi", "stars": 3600, "badge": "Apache-2.0"},
+  {"name": "OpenLIT", "desc": "Narx va GPU monitoring", "stars": 2900, "badge": "Apache-2.0"}
+ ]}

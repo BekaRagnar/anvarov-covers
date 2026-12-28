@@ -3,7 +3,7 @@
  "kind": "photo",
  "media": "2026-12-28/1655_claude-umber-finch.jpg",
  "caption": "🕵️ Claude Desktop kompyuteringizni «tekshirgan»: Anthropic tasdiqladi\n\nDasturchilar Claude Desktop ichida yashirin «Umber Finch» modulini topishdi. U shifrlangan holda kelgan, kalit va tekshiruvlar ro'yxatini Anthropic serveri yuborgan.\n\n➤ Windows'dagi oflayn testda modul 153 ta tizim so'rovi qilib, 136 maydonli hisobot tuzgan\n➤ Yig'ilgan: qurilma ID'lari, qurilma va xavfsizlik holati (antivirus, Secure Boot), tarmoq va proksi sozlamalari\n➤ 5 soniya davomida klaviatura va sichqoncha bosishlari soni — qaysi tugma ekani emas\n➤ Chat matnini o'qiydigan so'rov topilmagan\n\nAnthropic'dan Addy Osmani: bu ayrim akkauntlardagi test bo'lgan, maqsad — akkaunt fermalari va Claude'ga kirishni qayta sotuvchilarni ushlash. Test o'chirildi.\n\n💡 Xulosa: desktop AI-ilovalar ham tizimingizni ko'radi. Yangilanishlarni kuzating, faqat rasmiy versiyani o'rnating.\n\n🔗 https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic\n\n#Kiberxavfsizlik #Claude #Maxfiylik\n\n@anvarov_si",
- "approved": false,
+ "approved": true,
  "publish_at": "2026-12-28T16:55:00+05:00",
  "source_msg": 869401958
 }

@@ -1,0 +1,13 @@
+{
+  "tag": "Asosiy yangilik",
+  "title": "Gemini endi shifrlarni buzishga yordam bermaydi",
+  "accent": "#4C8DFF",
+  "date": "28.12.2026",
+  "bg": "matrix",
+  "scene": {"type": "chat", "app": "Gemini Carbon", "items": [
+    {"role": "user", "text": "Shu shifrlash sxemasini buzishga yordam ber"},
+    {"role": "ai", "text": "Kechirasiz, keng qo'llaniladigan kriptografiyani buzishga yordam bera olmayman."},
+    {"role": "user", "text": "Unda kodimni post-kvant shifrlashga o'tkaz"},
+    {"role": "ai", "text": "Albatta! Boshlaymiz: kutubxonani yangilaymiz…"}
+  ]}
+}

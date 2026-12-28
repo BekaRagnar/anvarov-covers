@@ -11,6 +11,7 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - [ ] AI poygasi: ChatGPT, Gemini, Claude — kim tezroq o'syapti (Similarweb)
 - [x] AI agentlar: chat-bot va agentning farqi (QwenWork, Grok, ChatGPT misolida)
 - [x] AI agentlarga nazorat kerak: OpenAI EIM-1 voqeasi (17 agent, virtual to'y, dekabr 2026)
+- [x] AI tibbiy maslahatda yon beradi: Science tadqiqoti (13 model, 83%, dekabr 2026)
 
 ## Kiberxavfsizlik (payshanba)
 - [x] Telegram akkaunt qanday o'g'irlanadi ("ovoz bering" havolasi) va bulutli parol
@@ -29,3 +30,4 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - 2026-12-22 · AI · ChatGPT qanday «o'ylaydi»: tokenlar va keyingi so'z bashorati · explainers/chatgpt-token.json
 - 2026-12-24 · IB · Onlayn xarid: oldindan to'lov firibgarligi (808 kishi, 33,1 mlrd so'm, Markaziy bank) · explainers/oldindan-tolov.json
 - 2026-12-26 · AI · AI agentlarga nazorat: OpenAI EIM-1 (17 agent, ~15 000 xabar, OpenAI hisoboti) · explainers/ai-nazorat.json
+- 2026-12-29 · AI · AI tibbiy maslahatda yon beradi (13 model, 83%, Science) · explainers/ai-tibbiy.json

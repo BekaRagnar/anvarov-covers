@@ -94,5 +94,9 @@
  {
   "message_id": 148,
   "pending": "pending/2026-12-26_2200_bot_ui-kutubxona.json"
+ },
+ {
+  "message_id": 154,
+  "pending": "pending/2026-12-28_1325_bot_claude-chatgpt.json"
  }
 ]

@@ -1,1 +1,14 @@
-{"tag": "Kiberxavfsizlik", "title": "Vodafone buzildi: mijozlar ma'lumoti xakerlar qo'lida", "accent": "#E5484D", "date": "28.12.2026", "alert": "BREACH", "icon": "breach", "lines": ["Aniqlangan · 22-dekabr", "«Cheklangan» mijoz ma'lumoti", "Mijozlarga email · 28-dek"], "photo": "photos/2026-12-28_1630_vodafone-hack.jpg", "credit": "Foto: Quaritsch Photography / Unsplash"}
+{
+  "tag": "Kechki yangilik",
+  "title": "Xitoy AI uchun alohida qonun tayyorladi: 81 modda",
+  "accent": "#FF6A3D",
+  "date": "28.12.2026",
+  "bg": "globe",
+  "scene": {"type": "settings", "app": "AI qonuni loyihasi", "items": [
+    {"label": "Xavf bo'yicha toifalash", "hint": "Darajaga qarab nazorat", "value": true},
+    {"label": "Asosiy texnologiyalar", "hint": "Alohida qoidalar", "value": true},
+    {"label": "Huquqiy javobgarlik", "hint": "Xavfsizlik buzilsa", "value": true},
+    {"label": "Hayot sikli nazorati", "hint": "Ishlab chiqishdan foydalanishgacha", "value": true},
+    {"label": "Holat", "hint": "6 bob · 81 modda", "value": "1-o'qish"}
+  ]}
+}

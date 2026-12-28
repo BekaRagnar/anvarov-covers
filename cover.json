@@ -1,11 +1,1 @@
-{
-  "tag": "Kiberxavfsizlik",
-  "title": "Singapurda bank buzildi: 138 mijoz puli o'g'irlandi",
-  "accent": "#E5484D",
-  "date": "28.12.2026",
-  "alert": "BREACH",
-  "icon": "card",
-  "lines": ["Maybank2u SG · web-banking", "~1 160 mijoz zarar ko'rgan", "S$227 000 ruxsatsiz o'tkazma"],
-  "photo": "photos/2026-12-28_1400_maybank-sg2.jpg",
-  "credit": "Foto: Kevin Ache / Unsplash"
-}
+{"tag": "Kiberxavfsizlik", "title": "Vodafone buzildi: mijozlar ma'lumoti xakerlar qo'lida", "accent": "#E5484D", "date": "28.12.2026", "alert": "BREACH", "icon": "breach", "lines": ["Aniqlangan · 22-dekabr", "«Cheklangan» mijoz ma'lumoti", "Mijozlarga email · 28-dek"], "photo": "photos/2026-12-28_1630_vodafone-hack.jpg", "credit": "Foto: Quaritsch Photography / Unsplash"}

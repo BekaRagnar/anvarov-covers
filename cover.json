@@ -1,9 +1,11 @@
 {
- "style": "photo",
- "photo": "photos/2026-12-28_1130_vercel-auto2.jpg",
- "tag": "Vosita",
- "title": "Vercel: endi AI modelni gateway o'zi tanlaydi",
- "accent": "#7C5CFF",
- "date": "28.12.2026",
- "credit": "Foto: İsmail Enes Ayhan / Unsplash"
+  "tag": "Kiberxavfsizlik",
+  "title": "Singapurda bank buzildi: 138 mijoz puli o'g'irlandi",
+  "accent": "#E5484D",
+  "date": "28.12.2026",
+  "alert": "BREACH",
+  "icon": "card",
+  "lines": ["Maybank2u SG · web-banking", "~1 160 mijoz zarar ko'rgan", "S$227 000 ruxsatsiz o'tkazma"],
+  "photo": "photos/2026-12-28_1400_maybank-sg2.jpg",
+  "credit": "Foto: Kevin Ache / Unsplash"
 }

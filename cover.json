@@ -1,13 +1,9 @@
 {
-  "tag": "Qiziq fakt",
-  "title": "Koreyada robot strimerlarga yordamchi bo'ldi",
-  "accent": "#7C5CFF",
-  "date": "27.12.2026",
-  "bg": "circuit",
-  "scene": {"type": "settings", "app": "Supers · gumanoid robot", "items": [
-    {"label": "Efirni kamerada suratga olish", "hint": "Robotga kamera o'rnatilgan", "value": true},
-    {"label": "Donatga raqs bilan javob", "hint": "Star Balloon yuborilganda", "value": true},
-    {"label": "Jang san'ati harakatlari", "hint": "Tomoshabinlar uchun shou", "value": true},
-    {"label": "Oddiy strimerlar uchun", "hint": "Hozircha faqat tadbirlarda", "value": false}
-  ]}
+ "style": "photo",
+ "photo": "photos/2026-12-28_1130_vercel-auto2.jpg",
+ "tag": "Vosita",
+ "title": "Vercel: endi AI modelni gateway o'zi tanlaydi",
+ "accent": "#7C5CFF",
+ "date": "28.12.2026",
+ "credit": "Foto: İsmail Enes Ayhan / Unsplash"
 }

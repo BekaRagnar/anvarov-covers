@@ -158,3 +158,11 @@
 - OpenLLMetry · https://github.com/traceloop/openllmetry
 - Laminar · https://github.com/lmnr-ai/lmnr
 - OpenLIT · https://github.com/openlit/openlit
+
+## 2026-12-29 · 6 ta bepul ma'lumotlar bazasi klienti · пост: https://t.me/anvarov_si/366
+- DBeaver · https://github.com/dbeaver/dbeaver
+- Beekeeper Studio · https://github.com/beekeeper-studio/beekeeper-studio
+- DbGate · https://github.com/dbgate/dbgate
+- Harlequin · https://github.com/tconbeer/harlequin
+- Antares SQL · https://github.com/antares-sql/antares
+- HeidiSQL · https://github.com/HeidiSQL/HeidiSQL

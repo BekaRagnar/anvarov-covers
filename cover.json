@@ -1,15 +1,15 @@
 {
   "tag": "Kiberxavfsizlik",
-  "title": "Citrix bulutida xakerlar mijozlar ma'lumotini o'g'irladi",
+  "title": "Claude Desktop'da yashirin «skaner» topildi",
   "accent": "#E5484D",
   "date": "29.12.2026",
-  "alert": "BREACH",
-  "icon": "breach",
+  "alert": "ALERT",
+  "icon": "ai",
   "lines": [
-    "Endpoint Management cloud",
-    "24-dek · CVE-2026-90436",
-    "token, kalit va sertifikatlar"
+    "Umber Finch · 153 so'rov",
+    "136 maydonli hisobot",
+    "28-dek: yangi build'da yo'q"
   ],
-  "photo": "photos/2026-12-29_1400_citrix-cem2.jpg",
-  "credit": "Foto: Zheng Yang / Unsplash"
+  "photo": "photos/2026-12-29_1630_umber-finch.jpg",
+  "credit": "Foto: Evgen Kuhto / Unsplash"
 }

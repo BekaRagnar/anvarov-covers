@@ -3,7 +3,7 @@
  "kind": "photo",
  "media": "2026-12-29/0930_mobile-testers.png",
  "caption": "📱 Ilovangizni 20 ta AI-tester sinaydi: Claude Code uchun mobile-agent-testers\n\nOchiq loyiha iOS va Android emulyatorlarida 20 tagacha Claude Code agentini parallel ishga tushiradi. Har bir agent ilovadan oddiy foydalanuvchidek foydalanadi: tugmalarni bosadi, ekranlar bo'ylab yuradi va skrinshotli hisobot yozadi.\n\n➤ Turli sharoitlar: iPhone SE eng katta shriftda, iPad nemis tilida, arab interfeysi (o'ngdan chapga)\n➤ Flutter, React Native, Expo, Swift/Kotlin, Capacitor, .NET MAUI\n➤ Demo: 4 agent ~21 daqiqada 11 ta yashirilgan xatodan 9 tasini topdi, model xarajati — $0.87\n➤ Bitta telefon uchun o'rtacha narx ~$0.27\n➤ Mijoz shikoyat qilgan aniq xatoni qayta takrorlashni ham topshirish mumkin\n\nGitHub Actions orqali ishlaydi, MIT litsenziyasi, Claude Code plagini sifatida ham o'rnatiladi.\n\n💡 Xulosa: yolg'iz ilova yozayotganlar uchun arzon QA-jamoa. Lekin AI hisobotlarini baribir qo'lda tekshiring.\n\n🔗 https://github.com/pierridotite/mobile-agent-testers\n\n#Vosita #Claude #Dasturlash\n\n@anvarov_si",
- "approved": false,
+ "approved": true,
  "publish_at": "2026-12-29T09:30:00+05:00",
  "source_msg": 869401960
 }

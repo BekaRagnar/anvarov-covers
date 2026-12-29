@@ -1,0 +1,11 @@
+{"title": "6 ta bepul SQL klient",
+ "subtitle": "Bazaga ulaning, so'rov yozing, jadvallarni ko'ring",
+ "date": "29.12.2026", "bg": "hextech", "icon": "leak",
+ "items": [
+  {"name": "DBeaver", "desc": "100+ bazaga bitta klient", "stars": 52700, "badge": "Apache-2.0"},
+  {"name": "Beekeeper Studio", "desc": "Zamonaviy SQL klient", "stars": 24000, "badge": "GPL-3.0"},
+  {"name": "DbGate", "desc": "SQL va NoSQL, brauzerda ham", "stars": 7400, "badge": "GPL-3.0"},
+  {"name": "Harlequin", "desc": "Terminal uchun SQL IDE", "stars": 6600, "badge": "MIT"},
+  {"name": "Antares SQL", "desc": "Tez va qulay klient", "stars": 2700, "badge": "MIT"},
+  {"name": "HeidiSQL", "desc": "MySQL/MariaDB uchun yengil", "badge": "GPL-2.0"}
+ ]}

@@ -5,7 +5,11 @@
   "date": "29.12.2026",
   "alert": "BREACH",
   "icon": "breach",
-  "lines": ["Endpoint Management cloud", "24-dek · CVE-2026-90436", "token, kalit va sertifikatlar"],
-  "photo": "photos/2026-12-29_1400_citrix-cem.jpg",
-  "credit": "Foto: Kevin Ache / Unsplash"
+  "lines": [
+    "Endpoint Management cloud",
+    "24-dek · CVE-2026-90436",
+    "token, kalit va sertifikatlar"
+  ],
+  "photo": "photos/2026-12-29_1400_citrix-cem2.jpg",
+  "credit": "Foto: Zheng Yang / Unsplash"
 }

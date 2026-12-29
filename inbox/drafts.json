@@ -102,5 +102,9 @@
  {
   "message_id": 160,
   "pending": "pending/2026-12-28_1655_bot_claude-umber-finch.json"
+ },
+ {
+  "message_id": 166,
+  "pending": "pending/2026-12-29_0930_bot_mobile-testers.json"
  }
 ]

@@ -1,34 +1,3 @@
-{
- "tag": "O'yinlar · GameDev",
- "title": "Koreya studiyalari: AI bilan 3D va kod tezlashdi",
- "accent": "#22C55E",
- "date": "28.12.2026",
- "bg": "circuit",
- "scene": {
-  "type": "stats",
-  "app": "AI qo'llanmalari · 4 studiya",
-  "items": [
-   {
-    "label": "3D modellar AI bilan (Mongaaa)",
-    "value": 83,
-    "text": "83%",
-    "highlight": true
-   },
-   {
-    "label": "Ish vaqti qisqardi (Mongaaa)",
-    "value": 64,
-    "text": "64%"
-   },
-   {
-    "label": "Prototip va kod (Easy Fox)",
-    "value": 80,
-    "text": "80%"
-   },
-   {
-    "label": "3D modellash (Easy Fox)",
-    "value": 30,
-    "text": "30%"
-   }
-  ]
- }
-}
+{"tag": "Kiberxavfsizlik", "title": "Mistral AI buzildi: Vibe foydalanuvchilari kodi xavfda", "accent": "#E5484D", "date": "29.12.2026", "alert": "BREACH", "icon": "breach",
+ "lines": ["Vibe sandbox · 3–4-noyabr", "GitHub kodi · fayllar · tarix", "Kalitlarni yangilang"],
+ "photo": "photos/2026-12-29_0900_mistral-vibe.jpg", "credit": "Foto: Tyler / Unsplash"}

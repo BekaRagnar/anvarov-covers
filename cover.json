@@ -1,15 +1,13 @@
 {
-  "tag": "Kiberxavfsizlik",
-  "title": "Claude Desktop'da yashirin «skaner» topildi",
-  "accent": "#E5484D",
+  "tag": "Qiziq fakt",
+  "title": "Robot-«yulduz» NORA: raqsga tushadi va sizni eslaydi",
+  "accent": "#FF6A3D",
   "date": "29.12.2026",
-  "alert": "ALERT",
-  "icon": "ai",
-  "lines": [
-    "Umber Finch · 153 so'rov",
-    "136 maydonli hisobot",
-    "28-dek: yangi build'da yo'q"
-  ],
-  "photo": "photos/2026-12-29_1630_umber-finch.jpg",
-  "credit": "Foto: Evgen Kuhto / Unsplash"
+  "bg": "circuit",
+  "scene": {"type": "chat", "app": "NORA · AGIBOT", "items": [
+    {"role": "user", "text": "NORA, raqsga tusha olasanmi?"},
+    {"role": "ai", "text": "Ha! 30+ uslub: balet, flamenko, vals"},
+    {"role": "user", "text": "Meni eslab qolasanmi?"},
+    {"role": "ai", "text": "Albatta. Oldingi suhbatimizni eslayman va keyingi safar sizni taniyman"}
+  ]}
 }

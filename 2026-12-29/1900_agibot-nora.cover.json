@@ -1,0 +1,13 @@
+{
+  "tag": "Qiziq fakt",
+  "title": "Robot-«yulduz» NORA: raqsga tushadi va sizni eslaydi",
+  "accent": "#FF6A3D",
+  "date": "29.12.2026",
+  "bg": "circuit",
+  "scene": {"type": "chat", "app": "NORA · AGIBOT", "items": [
+    {"role": "user", "text": "NORA, raqsga tusha olasanmi?"},
+    {"role": "ai", "text": "Ha! 30+ uslub: balet, flamenko, vals"},
+    {"role": "user", "text": "Meni eslab qolasanmi?"},
+    {"role": "ai", "text": "Albatta. Oldingi suhbatimizni eslayman va keyingi safar sizni taniyman"}
+  ]}
+}

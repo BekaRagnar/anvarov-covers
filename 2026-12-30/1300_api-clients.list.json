@@ -1,0 +1,10 @@
+{"title": "5 ta bepul API klient",
+ "subtitle": "Postman o'rniga ochiq kodli muqobillar",
+ "date": "30.12.2026", "bg": "network", "icon": "ai",
+ "items": [
+  {"name": "Hoppscotch", "desc": "Brauzer, desktop va CLI", "stars": 81038, "badge": "MIT"},
+  {"name": "Insomnia", "desc": "REST, GraphQL, gRPC", "stars": 40000, "badge": "Apache-2.0"},
+  {"name": "Yaak", "desc": "Tez desktop klient", "stars": 19300, "badge": "MIT"},
+  {"name": "Posting", "desc": "Terminal ichida API klient", "stars": 12700, "badge": "Apache-2.0"},
+  {"name": "ATAC", "desc": "Yengil terminal klient", "stars": 3800, "badge": "MIT"}
+ ]}

@@ -21,6 +21,7 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - [ ] Ochiq Wi-Fi xavfi va VPN
 - [ ] Parollar: oddiy parol va uzun ibora qancha vaqtda buziladi
 - [x] Onlayn xaridda oldindan to'lov firibgarligi (noyabr: 808 kishi, Markaziy bank)
+- [x] Yangi yil «tabrigi» niqobidagi zararli APK-fayllar (18 830 holat, 79,3 mlrd so'm, Markaziy bank)
 
 ## Chiqarilganlar
 - 2026-12-11 · IB · Ovoz klonlash (3 soniya, McAfee) · explainers/ovoz-klon.json
@@ -31,3 +32,4 @@ Avval yangi dolzarb mavzu (oxirgi 7 kun ichidagi muhim yangilik) bo'lsa — o'sh
 - 2026-12-24 · IB · Onlayn xarid: oldindan to'lov firibgarligi (808 kishi, 33,1 mlrd so'm, Markaziy bank) · explainers/oldindan-tolov.json
 - 2026-12-26 · AI · AI agentlarga nazorat: OpenAI EIM-1 (17 agent, ~15 000 xabar, OpenAI hisoboti) · explainers/ai-nazorat.json
 - 2026-12-29 · AI · AI tibbiy maslahatda yon beradi (13 model, 83%, Science) · explainers/ai-tibbiy.json
+- 2026-12-31 · IB · «Tabrik» niqobidagi zararli APK (18 830 holat, 79,3 mlrd so'm, Markaziy bank) · explainers/tabrik-apk.json

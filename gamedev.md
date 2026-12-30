@@ -8,3 +8,4 @@
 - 2026-12-25 · Capcom: ijodni odam qiladi, AI esa xato qidiradi (Haruhiro Tsujimoto) · Kyodo News / Inven Global · https://t.me/anvarov_si/335
 - 2026-12-27 · Steam'da dasturchi tekshiruvi endi 5 daqiqada (Sumsub) · Inven Global / Business Upturn · https://t.me/anvarov_si/353
 - 2026-12-28 · Koreyada indi studiyalar AI bilan o'yin yasash sirlarini ochdi (Gyeonggi Content Agency, 4 qo'llanma) · Inven Global · https://t.me/anvarov_si/362
+- 2026-12-30 · AI bilan o'yinni 20 daqiqada «nusxalash» — 2026 yilning bosh muammosi (SPGP klon $11, SteamDB 44,2% AI) · Inven Global · https://t.me/anvarov_si/377

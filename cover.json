@@ -1,15 +1,9 @@
 {
-  "tag": "Kiberxavfsizlik",
-  "title": "Google buzildi: xakerlar Gemini 4 kodini o'g'irladi",
-  "accent": "#E5484D",
+  "style": "photo",
+  "photo": "photos/2026-12-30_1630_codex-ios-preview.jpg",
+  "tag": "Vosita",
+  "title": "Codex Cloud: iPhone ilovani chatda sinab ko'ring",
+  "accent": "#10A37F",
   "date": "30.12.2026",
-  "alert": "BREACH",
-  "icon": "breach",
-  "lines": [
-    "Gemini 4 Hydrogen + Carbon",
-    "24–25-dek · test muhiti",
-    "SEC 8-K · 29-dek"
-  ],
-  "photo": "photos/2026-12-30_0900_google-gemini.jpg",
-  "credit": "Foto: Kevin Ache / Unsplash"
+  "credit": "Foto: Pakata Goh / Unsplash"
 }

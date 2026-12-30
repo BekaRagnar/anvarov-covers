@@ -1,13 +1,15 @@
 {
-  "tag": "Qiziq fakt",
-  "title": "Robot-«yulduz» NORA: raqsga tushadi va sizni eslaydi",
-  "accent": "#FF6A3D",
-  "date": "29.12.2026",
-  "bg": "circuit",
-  "scene": {"type": "chat", "app": "NORA · AGIBOT", "items": [
-    {"role": "user", "text": "NORA, raqsga tusha olasanmi?"},
-    {"role": "ai", "text": "Ha! 30+ uslub: balet, flamenko, vals"},
-    {"role": "user", "text": "Meni eslab qolasanmi?"},
-    {"role": "ai", "text": "Albatta. Oldingi suhbatimizni eslayman va keyingi safar sizni taniyman"}
-  ]}
+  "tag": "Kiberxavfsizlik",
+  "title": "Google buzildi: xakerlar Gemini 4 kodini o'g'irladi",
+  "accent": "#E5484D",
+  "date": "30.12.2026",
+  "alert": "BREACH",
+  "icon": "breach",
+  "lines": [
+    "Gemini 4 Hydrogen + Carbon",
+    "24–25-dek · test muhiti",
+    "SEC 8-K · 29-dek"
+  ],
+  "photo": "photos/2026-12-30_0900_google-gemini.jpg",
+  "credit": "Foto: Kevin Ache / Unsplash"
 }

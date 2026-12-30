@@ -166,3 +166,10 @@
 - Harlequin · https://github.com/tconbeer/harlequin
 - Antares SQL · https://github.com/antares-sql/antares
 - HeidiSQL · https://github.com/HeidiSQL/HeidiSQL
+
+## 2026-12-30 · 5 ta bepul API klient — Postman o'rniga · пост: https://t.me/anvarov_si/373
+- Hoppscotch · https://github.com/hoppscotch/hoppscotch
+- Insomnia · https://github.com/Kong/insomnia
+- Yaak · https://github.com/mountain-loop/yaak
+- Posting · https://github.com/darrenburns/posting
+- ATAC · https://github.com/Julien-cpsn/ATAC

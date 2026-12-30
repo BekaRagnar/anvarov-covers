@@ -1,0 +1,6 @@
+{
+ "chat_id": "@anvarov_si",
+ "kind": "animation",
+ "media": "2026-12-30/1130_meta-stem-fission.mp4",
+ "caption": "🎵 Meta qo'shiqni 4 ta trekka ajratadigan AI'ni ochiq qildi\n\nMeta Stem Fission modellarini bepul chiqardi: istalgan qo'shiqni vokal, baraban, bas va boshqa cholg'ularga ajratadi. Kod va vaznlar MIT litsenziyasida — tijoratda ham ishlatsa bo'ladi.\n\n• v1-Large — 1 mlrd parametr, ~7 GB video xotira\n• v1-Small — 444 mln parametr, 4 GB, ~40 baravar tezroq\n• dereverb — vokaldagi aks-sadoni (reverb) alohida trekka ajratadi\n\nKompaniya ma'lumotiga ko'ra, MUSDB18-HQ testida o'rtacha 14,97 dB natija berdi, tinglovchilar esa vokalni asl studiya treklari darajasida baholagan.\n\n💬 Nega muhim: karaoke uchun «minus», remiks yoki video uchun toza vokal tayyorlash endi pullik servislarsiz, o'z kompyuteringizda mumkin. Kod GitHub'da (facebookresearch/stem-fission), GPU tavsiya etiladi.\n\n#AI #Meta #Musiqa\n\n@anvarov_si"
+}

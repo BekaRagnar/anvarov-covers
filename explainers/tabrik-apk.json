@@ -1,0 +1,65 @@
+{
+ "slug": "tabrik-apk",
+ "voice": "Algenib",
+ "scenes": [
+  {
+   "type": "chat",
+   "tag": "YANGI YIL FISHINGI",
+   "t1": "«SIZGA TABRIK!»",
+   "t2": "— BU TUZOQ BO'LISHI MUMKIN",
+   "acc": "#E5484D",
+   "messages": [["them", "Yangi yilingiz bilan! Tabrigimni oching"], ["them", "Tabriknoma_2027.apk"], ["me", "Bu rasm emas, ilova-ku?"]],
+   "note1": "Tabrik niqobida — zararli ilova.",
+   "note2": "Hindiston, Dhanbad politsiyasi — 30-dekabr.",
+   "say": "Bayram arafasida tabrik keladi. Lekin bu rasm ham, video ham emas, telefonga o'rnatiladigan ilova. Hindiston politsiyasi o'ttizinchi dekabrda shundan ogohlantirdi."
+  },
+  {
+   "type": "stat",
+   "tag": "O'ZBEKISTON, 9 OY",
+   "t1": "ZARARLI ILOVALAR:",
+   "t2": "79,3 MLRD SO'M",
+   "acc": "#FF8A4C",
+   "value": 18830,
+   "unit": "",
+   "label": "ta zararli ilova o'rnatish holati",
+   "compare": [["Zararli ilovalar: 79,3 mlrd so'm", 79.3], ["Telegram akkauntlar: 21,9 mlrd so'm", 21.9]],
+   "note1": "Nomi aniq turlar ichida eng katta zarar.",
+   "note2": "Markaziy bank, 2026-yil yanvar–sentabr. Kun.uz",
+   "say": "O'zbekistonda to'qqiz oyda zararli ilova o'rnatish bo'yicha o'n sakkiz ming sakkiz yuz o'ttizta holat qayd etildi. Zarar yetmish to'qqiz milliard so'mdan oshdi."
+  },
+  {
+   "type": "steps",
+   "tag": "QANDAY ISHLAYDI",
+   "t1": "BITTA FAYL —",
+   "t2": "BUTUN TELEFON",
+   "acc": "#B48CFF",
+   "items": ["Tabrik niqobida .apk fayl keladi", "O'rnatilsa — telefonga masofadan kirish", "Bank ilovalaridan pul yechiladi", "Fayl kontaktlaringizga tarqaladi"],
+   "note1": "Fayl sizning nomingizdan tarqaladi.",
+   "note2": "Manba: Kun.uz; Dhanbad politsiyasi.",
+   "say": "Faylni o'rnatsangiz, firibgar telefoningizga masofadan kiradi va bank ilovalaridan pul yechadi. Keyin o'sha fayl sizning nomingizdan kontaktlarga yuboriladi."
+  },
+  {
+   "type": "compare",
+   "tag": "FAYLNI TEKSHIRING",
+   "t1": "RASMMI",
+   "t2": "YOKI ILOVA?",
+   "acc": "#4CC2FF",
+   "left": {"title": "OCHMANG", "items": [".apk — Android ilova", ".exe, .scr, .bat", ".zip, .rar arxiv"]},
+   "right": {"title": "ODATDA TABRIK", "items": [".jpg, .png — rasm", ".gif — animatsiya", ".mp4 — video"]},
+   "note1": "Fayl nomining oxiriga qarang.",
+   "note2": "Kiberxavfsizlik markazi tavsiyasi.",
+   "say": "Fayl nomining oxiriga qarang. Tabrik odatda rasm yoki video bo'ladi. Apk, exe yoki arxiv kelsa, ochmang."
+  },
+  {
+   "type": "checklist",
+   "tag": "HIMOYA",
+   "t1": "QANDAY",
+   "t2": "HIMOYALANISH?",
+   "acc": "#5DE38A",
+   "items": ["Notanish .apk faylni o'rnatmang", "Yuborgan tanishga qo'ng'iroq qiling", "O'rnatdingizmi — internetni o'chiring"],
+   "note1": "So'ng ilovani o'chiring, bankka yozing.",
+   "note2": "Payme, Click'da notanish seanslarni yoping.",
+   "say": "Apk faylni o'rnatmang, hatto tanishdan kelsa ham. Avval unga qo'ng'iroq qilib so'rang. O'rnatib qo'ygan bo'lsangiz, darhol internetni o'chiring va bankingizga murojaat qiling."
+  }
+ ]
+}

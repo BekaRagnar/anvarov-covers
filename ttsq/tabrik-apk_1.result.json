@@ -1,0 +1,5 @@
+{
+ "ok": true,
+ "out": "voice/tabrik-apk_1.wav",
+ "model": "gemini-3.8-flash-tts"
+}

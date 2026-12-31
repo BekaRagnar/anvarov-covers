@@ -1,0 +1,11 @@
+{"title": "6 ta bepul ikonka to'plami",
+ "subtitle": "Sayt va ilova uchun tayyor SVG ikonkalar",
+ "date": "31.12.2026", "bg": "hextech", "icon": "ai",
+ "items": [
+  {"name": "Lucide", "desc": "Toza chiziqli ikonkalar", "stars": 25900, "badge": "ISC"},
+  {"name": "Tabler Icons", "desc": "6 800+ SVG ikonka", "stars": 22900, "badge": "MIT"},
+  {"name": "Material Symbols", "desc": "Variable font ikonkalar", "badge": "Google"},
+  {"name": "Simple Icons", "desc": "3 400+ brend logotipi", "stars": 26300, "badge": "CC0"},
+  {"name": "Iconify", "desc": "200+ to'plam, bitta API", "stars": 6400, "badge": "MIT"},
+  {"name": "Font Awesome Free", "desc": "Mashhur ikonka shrifti", "stars": 77000, "badge": "Bepul"}
+ ]}

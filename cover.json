@@ -1,12 +1,1 @@
-{
-  "tag": "Kiberxavfsizlik",
-  "title": "Zoho buzildi: mijozlar ma'lumoti ko'chirib olindi",
-  "accent": "#E5484D",
-  "date": "31.12.2026",
-  "alert": "BREACH",
-  "icon": "breach",
-  "lines": ["2 xodim akkaunti egallandi", "invoys · to'lov · shartnoma", "parol va kartalar tegilmagan"],
-  "photo": "photos/2026-12-31_0900_zoho-breach.jpg",
-  "credit": "Foto: Evgen Kuhto / Unsplash",
-  "bg": "matrix"
-}
+{"style": "photo", "photo": "photos/2026-12-31_1130_xing-flash.jpg", "tag": "Yangi model", "title": "China Telecom 285B parametrli AI'ni ochiq qildi", "accent": "#FF6A3D", "date": "31.12.2026", "credit": "Foto: Taylor Vick / Unsplash"}

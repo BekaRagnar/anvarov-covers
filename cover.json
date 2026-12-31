@@ -1,9 +1,12 @@
 {
-  "style": "photo",
-  "photo": "photos/2026-12-30_1630_codex-ios-preview.jpg",
-  "tag": "Vosita",
-  "title": "Codex Cloud: iPhone ilovani chatda sinab ko'ring",
-  "accent": "#10A37F",
-  "date": "30.12.2026",
-  "credit": "Foto: Pakata Goh / Unsplash"
+  "tag": "Kiberxavfsizlik",
+  "title": "Zoho buzildi: mijozlar ma'lumoti ko'chirib olindi",
+  "accent": "#E5484D",
+  "date": "31.12.2026",
+  "alert": "BREACH",
+  "icon": "breach",
+  "lines": ["2 xodim akkaunti egallandi", "invoys · to'lov · shartnoma", "parol va kartalar tegilmagan"],
+  "photo": "photos/2026-12-31_0900_zoho-breach.jpg",
+  "credit": "Foto: Evgen Kuhto / Unsplash",
+  "bg": "matrix"
 }

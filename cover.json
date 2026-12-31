@@ -1,1 +1,7 @@
-{"tag": "Kiberxavfsizlik", "title": "Soxta «Chrome yangilanishi» Mac parolingizni o'g'irlaydi", "accent": "#E5484D", "date": "31.12.2026", "alert": "SCAM", "icon": "password", "lines": ["RPG Stealer · macOS", "Full Disk Access + Mac paroli", "Claude Code, Codex kalitlari"], "photo": "photos/2026-12-31_1400_rpg-stealer.jpg", "credit": "Foto: Evgen Kuhto / Unsplash"}
+{"tag": "Qiziq fakt", "title": "Uy roboti NEO birinchi xonadonlarga yetib keldi", "accent": "#7C5CFF", "date": "31.12.2026", "bg": "circuit",
+ "scene": {"type": "settings", "app": "NEO · 1X", "items": [
+  {"label": "Yetkazib berish", "hint": "Dekabr · do'stlar va oila", "value": true},
+  {"label": "Avtonom rejim", "hint": "Robot o'zi ishlaydi", "value": true},
+  {"label": "Expert Mode", "hint": "Asosiy mahsulotdan olib tashlandi", "value": false},
+  {"label": "Narx", "hint": "yoki oyiga $499", "value": "$20 000"},
+  {"label": "Dasturchilar", "hint": "Navbatdagi bosqich", "value": "2027"}]}}

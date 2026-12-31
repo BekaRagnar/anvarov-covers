@@ -173,3 +173,11 @@
 - Yaak · https://github.com/mountain-loop/yaak
 - Posting · https://github.com/darrenburns/posting
 - ATAC · https://github.com/Julien-cpsn/ATAC
+
+## 2026-12-31 · 6 ta bepul ikonka to'plami · пост: https://t.me/anvarov_si/381
+- Lucide · https://github.com/lucide-icons/lucide
+- Tabler Icons · https://github.com/tabler/tabler-icons
+- Material Symbols · https://github.com/google/material-design-icons
+- Simple Icons · https://github.com/simple-icons/simple-icons
+- Iconify · https://github.com/iconify/iconify
+- Font Awesome Free · https://github.com/FortAwesome/Font-Awesome

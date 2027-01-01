@@ -8,7 +8,11 @@
    "t1": "TELEGRAM",
    "t2": "O'ZBEKCHA ESHITADI",
    "acc": "#4CC2FF",
-   "labels": ["OVOZ", "OFLAYN", "MATN"],
+   "labels": [
+    "OVOZ",
+    "OFLAYN",
+    "MATN"
+   ],
    "note1": "Ovozni matnga — telefonning o'zida.",
    "note2": "TinyASR modeli, dekabr 2026.",
    "say": "Telegram nutqni matnga aylantiruvchi ochiq modelini chiqardi. Eng muhimi — unda o'zbek tili ham bor va u internetsiz ishlaydi."
@@ -19,8 +23,20 @@
    "t1": "BULUT EMAS,",
    "t2": "QURILMA",
    "acc": "#B48CFF",
-   "left": {"title": "ODDIY USUL", "items": ["Ovoz serverga ketadi", "Internet kerak"]},
-   "right": {"title": "TINYASR", "items": ["Qurilmada ishlaydi", "Internetsiz ham"]},
+   "left": {
+    "title": "ODDIY USUL",
+    "items": [
+     "Ovoz serverga ketadi",
+     "Internet kerak"
+    ]
+   },
+   "right": {
+    "title": "TINYASR",
+    "items": [
+     "Qurilmada ishlaydi",
+     "Internetsiz ham"
+    ]
+   },
    "note1": "Hisob-kitob qurilmaning o'zida.",
    "note2": "Telefon, kompyuter va brauzerda ishlaydi.",
    "say": "Odatda ovozni matnga aylantirish uchun yozuv serverga yuboriladi. TinyASR esa telefon, kompyuter yoki brauzerning o'zida ishlaydi."
@@ -36,7 +52,17 @@
    "label": "bitta til paketi hajmi",
    "note1": "Telefonda 1 soat audio ~1,5 daqiqada.",
    "note2": "Manba: Telegram (Hugging Face), AIM.",
-   "say": "Bitta til paketi atigi o'ttiz besh megabayt atrofida. Model jami yetmish besh tilni taniydi, telefonda esa bir soatlik yozuvni bir yarim daqiqada matnga aylantiradi."
+   "say": "Bitta til paketi atigi o'ttiz besh megabayt atrofida. Model jami yetmish besh tilni taniydi, telefonda esa bir soatlik yozuvni bir yarim daqiqada matnga aylantiradi.",
+   "compare": [
+    [
+     "1 soat audio: telefonda ~92 soniya",
+     92
+    ],
+    [
+     "1 soat audio: kompyuterda ~30 soniya",
+     30
+    ]
+   ]
   },
   {
    "type": "steps",
@@ -44,7 +70,11 @@
    "t1": "O'ZBEKCHA PAKET",
    "t2": "TOSHKENT HISSASI",
    "acc": "#E5484D",
-   "items": ["Kotib AI: ma'lumot yig'di", "Kotib AI: sifatni sinadi", "Telegram: ochiq e'lon qildi"],
+   "items": [
+    "Kotib AI: ma'lumot yig'di",
+    "Kotib AI: sifatni sinadi",
+    "Telegram: ochiq e'lon qildi"
+   ],
    "note1": "Kotib AI — toshkentlik kompaniya.",
    "note2": "Manba: NYU Shanghai RITS, Dealroom.",
    "say": "O'zbekcha paket toshkentlik Kotib AI kompaniyasi yordamida tayyorlangan. Ular ma'lumot yig'ish va sinovda ishtirok etgan."
@@ -55,7 +85,11 @@
    "t1": "BU NIMA",
    "t2": "BERADI?",
    "acc": "#5DE38A",
-   "items": ["Internetsiz ovozni matnga", "Ovoz qurilmada qoladi", "Dasturchilar uchun ochiq kod"],
+   "items": [
+    "Internetsiz ovozni matnga",
+    "Ovoz qurilmada qoladi",
+    "Dasturchilar uchun ochiq kod"
+   ],
    "note1": "Natijani baribir tekshirib o'qing.",
    "note2": "O'zbekcha sifat hali mustaqil sinalmagan.",
    "say": "Ovozni matnga aylantirish uchun endi internet shart emas. Kod ochiq — o'zbek dasturchilari uni o'z ilovalariga qo'sha oladi. Faqat natijani tekshirib o'qing."

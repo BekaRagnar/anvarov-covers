@@ -203,7 +203,7 @@ def d_pipeline(d, s, acc, t, L):
     d.rounded_rectangle(bx, 24, fill=(28, 31, 40), outline=acc, width=3)
     tw = d.textlength("AI", font=font("bold", 80))
     d.text((W // 2 - tw / 2, cy - 52), "AI", font=font("bold", 80), fill=acc)
-    labels = ["TEMBR", "OHANG", "TEZLIK"]
+    labels = s.get("labels", ["TEMBR", "OHANG", "TEZLIK"])[:3]
     for k, lab in enumerate(labels):
         a = ease((t - 0.4 - k * 0.5) / 0.4)
         if a <= 0:

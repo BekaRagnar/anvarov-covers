@@ -1,0 +1,14 @@
+{"title": "6 ta bepul diagramma vositasi",
+ "subtitle": "Arxitektura va sxemalarni matndan yoki qo'lda chizing",
+ "date": "01.01.2027", "bg": "network", "icon": "ai",
+ "tiers": [
+  {"label": "S", "items": [
+    {"name": "Excalidraw", "desc": "Qo'lda chizilgandek doska", "stars": 138410, "badge": "MIT"},
+    {"name": "Mermaid", "desc": "Markdown'dan diagramma", "stars": 91733, "badge": "MIT"}]},
+  {"label": "A", "items": [
+    {"name": "draw.io Desktop", "desc": "Oflayn diagramma muharriri", "stars": 64701, "badge": "Bepul"},
+    {"name": "D2", "desc": "Matndan diagramma, MCP", "stars": 26336, "badge": "MPL-2.0"}]},
+  {"label": "B", "items": [
+    {"name": "PlantUML", "desc": "UML va Gantt matndan", "stars": 13501, "badge": "Bepul"},
+    {"name": "Kroki", "desc": "Barcha formatlarga bitta API", "stars": 4455, "badge": "MIT"}]}
+ ]}

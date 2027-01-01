@@ -1,25 +1,2 @@
-{
- "tag": "Qiziq fakt",
- "title": "AI data-markazlari koinotga: 88 ming sun'iy yo'ldoshga ruxsat",
- "accent": "#76B900",
- "date": "01.01.2027",
- "bg": "globe",
- "scene": {
-  "type": "chat",
-  "app": "Orbital AI",
-  "items": [
-   {
-    "role": "user",
-    "text": "Nega AI serverlarini koinotga chiqarish kerak?"
-   },
-   {
-    "role": "ai",
-    "text": "Orbitada quyosh deyarli doim bor — energiya yetarli bo'ladi."
-   },
-   {
-    "role": "ai",
-    "text": "FCC Starcloud'ga 88 000 tagacha sun'iy yo'ldoshga ruxsat berdi. Joylashtirish 2033-yilgacha boshlanadi."
-   }
-  ]
- }
-}
+{"tag": "O'yinlar · GameDev", "title": "Epic boshlig'i: AI'ga moslashishga yillar emas, oylar qoldi", "accent": "#22C55E", "date": "01.01.2027", "bg": "circuit",
+ "scene": {"type": "code", "app": "GameplayLogic.verse", "items": ["# AI: Blueprint → Verse", "blueprints := 20000", "verse_lines := 3_000_000", "", "studio_mode := \"AI bilan\"", "adapt_time := \"oylar\"", "# yillar emas", "", "Status: tekshirilmoqda..."]}}

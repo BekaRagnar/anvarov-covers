@@ -1,0 +1,14 @@
+{
+  "tag": "Qo'llanma",
+  "title": "Android'ni kvant davri himoyasiga tayyorlang",
+  "accent": "#A855F7",
+  "date": "01.01.2027",
+  "bg": "circuit",
+  "scene": {"type": "settings", "app": "Android Settings", "items": [
+    {"label": "Android version", "hint": "12 yoki yuqori", "value": "12+"},
+    {"label": "Software updates", "hint": "Barchasini o'rnating", "value": true},
+    {"label": "Google Play system update", "hint": "Yanvar yangilanishi", "value": true},
+    {"label": "Chrome va ilovalar", "hint": "Google Play'da yangilang", "value": true},
+    {"label": "Post-kvant TLS", "hint": "X25519MLKEM768", "value": 1.0}
+  ]}
+}

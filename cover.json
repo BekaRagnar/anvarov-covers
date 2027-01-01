@@ -1,15 +1,25 @@
 {
- "tag": "Kiberxavfsizlik",
- "title": "iPhone'dagi Safari zaifligi hujumda: hoziroq yangilang",
- "accent": "#E5484D",
+ "tag": "Qiziq fakt",
+ "title": "AI data-markazlari koinotga: 88 ming sun'iy yo'ldoshga ruxsat",
+ "accent": "#76B900",
  "date": "01.01.2027",
- "alert": "CVE",
- "lines": [
-  "iOS 27.0 – 27.2.1 xavf ostida",
-  "Kod chiqqach 14 soatda hujum",
-  "Yechim: iOS 27.3.1+"
- ],
- "icon": "phone",
- "photo": "photos/2027-01-01_1630_ios-exploit3.jpg",
- "credit": "Foto: Manuel / Unsplash"
+ "bg": "globe",
+ "scene": {
+  "type": "chat",
+  "app": "Orbital AI",
+  "items": [
+   {
+    "role": "user",
+    "text": "Nega AI serverlarini koinotga chiqarish kerak?"
+   },
+   {
+    "role": "ai",
+    "text": "Orbitada quyosh deyarli doim bor — energiya yetarli bo'ladi."
+   },
+   {
+    "role": "ai",
+    "text": "FCC Starcloud'ga 88 000 tagacha sun'iy yo'ldoshga ruxsat berdi. Joylashtirish 2033-yilgacha boshlanadi."
+   }
+  ]
+ }
 }

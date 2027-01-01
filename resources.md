@@ -181,3 +181,11 @@
 - Simple Icons · https://github.com/simple-icons/simple-icons
 - Iconify · https://github.com/iconify/iconify
 - Font Awesome Free · https://github.com/FortAwesome/Font-Awesome
+
+## 2027-01-01 · 6 ta bepul diagramma vositasi · пост: https://t.me/anvarov_si/387
+- Excalidraw · https://github.com/excalidraw/excalidraw
+- Mermaid · https://github.com/mermaid-js/mermaid
+- draw.io Desktop · https://github.com/jgraph/drawio-desktop
+- D2 · https://github.com/d2lang/d2
+- PlantUML · https://github.com/plantuml/plantuml
+- Kroki · https://github.com/yuzutech/kroki

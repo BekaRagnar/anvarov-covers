@@ -189,3 +189,11 @@
 - D2 · https://github.com/d2lang/d2
 - PlantUML · https://github.com/plantuml/plantuml
 - Kroki · https://github.com/yuzutech/kroki
+
+## 2027-01-02 · 6 ta sirlarni himoyalash vositasi · пост: https://t.me/anvarov_si/394
+- Infisical · https://github.com/Infisical/infisical
+- OpenBao · https://github.com/openbao/openbao
+- SOPS · https://github.com/getsops/sops
+- dotenvx · https://github.com/dotenvx/dotenvx
+- age · https://github.com/FiloSottile/age
+- Vaultwarden · https://github.com/dani-garcia/vaultwarden

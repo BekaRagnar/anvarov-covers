@@ -1,9 +1,15 @@
 {
- "style": "photo",
- "photo": "photos/2027-01-02_1130_arcee-neo.jpg",
- "tag": "Yangi model",
- "title": "Arcee 426B ochiq modelni 19 kunda o'qitdi",
- "accent": "#7C5CFF",
+ "tag": "Kiberxavfsizlik",
+ "title": "Claude chat sarlavhalari begona firmaga ketgan",
+ "accent": "#E5484D",
  "date": "02.01.2027",
- "credit": "Foto: Taylor Vick / Unsplash"
+ "alert": "LEAK",
+ "icon": "leak",
+ "lines": [
+  "Sarlavhalar → Sift",
+  "2024-iyun – 2026-dekabr",
+  "Yechim: 1.260709+ versiya"
+ ],
+ "photo": "photos/2027-01-02_1400_claude-sift.jpg",
+ "credit": "Foto: Evgen Kuhto / Unsplash"
 }
